@@ -1,0 +1,92 @@
+/// One row per status change, written by the status flow.
+table StageHistory
+	lineageTag: efffc509-f793-532f-94e5-7d28e7310693
+
+	column 'Request ID'
+		dataType: string
+		lineageTag: 652667b1-e901-5229-bcfc-8f43ac1e6b75
+		summarizeBy: none
+		sourceColumn: Request ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Step
+		dataType: int64
+		formatString: 0
+		lineageTag: 8613ea73-bbb3-531d-9d05-301a00ce346d
+		summarizeBy: none
+		sourceColumn: Step
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'From Status'
+		dataType: string
+		lineageTag: 8d35fd6a-021c-5b70-b01e-6a06301b5050
+		summarizeBy: none
+		sourceColumn: From Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'To Status'
+		dataType: string
+		lineageTag: 458eb923-b4b8-5d3b-8a09-7429b55ea7c9
+		summarizeBy: none
+		sourceColumn: To Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Changed At'
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		lineageTag: b4c4e9cb-f49a-5f12-adae-303f2219b098
+		summarizeBy: none
+		sourceColumn: Changed At
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Changed By Type'
+		dataType: string
+		lineageTag: 1d1c92ee-bbe3-56ce-872a-347861ac30ee
+		summarizeBy: none
+		sourceColumn: Changed By Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Changed By'
+		dataType: string
+		lineageTag: 05848039-0deb-5600-af5a-2ed9df216ada
+		summarizeBy: none
+		sourceColumn: Changed By
+
+		annotation SummarizationSetBy = Automatic
+
+	column Action
+		dataType: string
+		lineageTag: caa6a1df-f4ac-5a0e-b4b9-85933b559786
+		summarizeBy: none
+		sourceColumn: Action
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Days In From Status'
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 2ea8704f-2f6c-5b79-8a2e-9a6312cd3feb
+		summarizeBy: none
+		sourceColumn: Days In From Status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition StageHistory = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("stage_history"),
+				    Renamed = Table.RenameColumns(Source, {{"request_id", "Request ID"}, {"step", "Step"}, {"from_status", "From Status"}, {"to_status", "To Status"}, {"changed_at", "Changed At"}, {"changed_by_type", "Changed By Type"}, {"changed_by", "Changed By"}, {"action", "Action"}, {"days_in_from_status", "Days In From Status"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Request ID", type text}, {"Step", Int64.Type}, {"From Status", type text}, {"To Status", type text}, {"Changed At", type datetime}, {"Changed By Type", type text}, {"Changed By", type text}, {"Action", type text}, {"Days In From Status", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

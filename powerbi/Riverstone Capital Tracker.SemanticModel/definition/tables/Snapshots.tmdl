@@ -1,0 +1,87 @@
+/// Weekly snapshot of the request list, written by the snapshot flow.
+table Snapshots
+	lineageTag: 04e3ee3c-d919-584a-b75a-f3dc9f5524be
+
+	column 'Snapshot Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 9dc6d0b4-3390-5b46-bdae-ba6d0ce01325
+		summarizeBy: none
+		sourceColumn: Snapshot Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Season
+		dataType: string
+		lineageTag: ac1ce484-00f0-5c60-9bc8-4e09607d2e63
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Requests In List'
+		dataType: int64
+		formatString: 0
+		lineageTag: c7e03cd8-1326-5b73-b449-147492ca45d6
+		summarizeBy: none
+		sourceColumn: Requests In List
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'List Total Ask'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 4966dea2-9489-59e9-8a95-82418d860c5b
+		summarizeBy: sum
+		sourceColumn: List Total Ask
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'List Avg Vetting %'
+		dataType: double
+		formatString: 0%
+		lineageTag: 56bc19b2-7f7f-55b0-b96d-5f8041782ab3
+		summarizeBy: none
+		sourceColumn: List Avg Vetting %
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'List Fully Approved'
+		dataType: int64
+		formatString: 0
+		lineageTag: aeb3a476-3a93-5552-9478-ee5b94b777bc
+		summarizeBy: none
+		sourceColumn: List Fully Approved
+
+		annotation SummarizationSetBy = Automatic
+
+	column Overdue
+		dataType: int64
+		formatString: 0
+		lineageTag: fd437bfd-95d9-5763-a40a-a82fcdd0fe0e
+		summarizeBy: none
+		sourceColumn: Overdue
+
+		annotation SummarizationSetBy = Automatic
+
+	column Source
+		dataType: string
+		lineageTag: 3644c2d4-5396-50bc-8391-09807bf7eabb
+		summarizeBy: none
+		sourceColumn: Source
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Snapshots = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("snapshots"),
+				    Renamed = Table.RenameColumns(Source, {{"snapshot_date", "Snapshot Date"}, {"season", "Season"}, {"requests", "Requests In List"}, {"total_ask", "List Total Ask"}, {"avg_vetting_pct", "List Avg Vetting %"}, {"fully_approved", "List Fully Approved"}, {"overdue", "Overdue"}, {"source", "Source"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Snapshot Date", type date}, {"Season", type text}, {"Requests In List", Int64.Type}, {"List Total Ask", type number}, {"List Avg Vetting %", type number}, {"List Fully Approved", Int64.Type}, {"Overdue", Int64.Type}, {"Source", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

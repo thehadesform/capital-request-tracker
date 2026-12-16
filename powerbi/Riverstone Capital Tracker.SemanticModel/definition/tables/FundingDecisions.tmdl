@@ -1,0 +1,76 @@
+/// Funding decision per request and source.
+table FundingDecisions
+	lineageTag: bcc0aaa3-a699-5e63-83e5-ff36dca11e5d
+
+	column 'Request ID'
+		dataType: string
+		lineageTag: 595f3c5f-ff82-5794-bb5c-22034154b3a7
+		summarizeBy: none
+		sourceColumn: Request ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Season
+		dataType: string
+		lineageTag: fda51c1b-4668-5e43-ab19-7b5cfd626574
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Funding Source'
+		dataType: string
+		lineageTag: 3ab90b19-c488-5258-84ae-b72f6cf61f31
+		summarizeBy: none
+		sourceColumn: Funding Source
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Amount Requested'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 2a92ba82-69aa-5b62-b8b8-876605ad932f
+		summarizeBy: sum
+		sourceColumn: Amount Requested
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Amount Allocated'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 412bd286-eb2b-5227-8a67-22430dec6fb7
+		summarizeBy: sum
+		sourceColumn: Amount Allocated
+
+		annotation SummarizationSetBy = Automatic
+
+	column Decision
+		dataType: string
+		lineageTag: 057a2801-fb13-588f-894e-67ad8e8290ed
+		summarizeBy: none
+		sourceColumn: Decision
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Decision Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 09ccd493-1fee-5ead-86ec-94d50ef44574
+		summarizeBy: none
+		sourceColumn: Decision Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition FundingDecisions = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("funding_decisions"),
+				    Renamed = Table.RenameColumns(Source, {{"request_id", "Request ID"}, {"season", "Season"}, {"funding_source", "Funding Source"}, {"amount_requested", "Amount Requested"}, {"amount_allocated", "Amount Allocated"}, {"decision", "Decision"}, {"decision_date", "Decision Date"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Request ID", type text}, {"Season", type text}, {"Funding Source", type text}, {"Amount Requested", type number}, {"Amount Allocated", type number}, {"Decision", type text}, {"Decision Date", type date}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

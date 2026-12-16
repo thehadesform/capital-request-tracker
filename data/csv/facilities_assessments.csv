@@ -1,0 +1,54 @@
+request_id,facilities_team,work_type,requested_date,estimate,quick_estimate,completed_date,days_to_complete
+CR-1148,Facilities Operations,Minor Works,2023-06-02,14010.0,No,2023-06-19,17
+CR-1068,Facilities Operations,Minor Works,2023-06-24,23540.0,No,2023-07-27,33
+CR-1061,Facilities Operations,Minor Works,2023-08-25,18550.0,No,2023-09-05,11
+CR-1040,Facilities Operations,Minor Works,2023-06-22,4010.0,No,2023-07-10,18
+CR-1020,Facilities Operations,Facilities Estimate Request,2023-07-19,96490.0,No,2023-08-04,16
+CR-1071,Tower Facilities,Facilities Estimate Request,2023-08-09,223320.0,No,2023-09-11,33
+CR-1129,Facilities Operations,Minor Works,2023-08-01,8860.0,No,2023-08-11,10
+CR-1024,Facilities Operations,Minor Works,2023-09-06,5180.0,No,2023-09-26,20
+CR-1120,Facilities Operations,Facilities Estimate Request,2023-09-16,240120.0,No,2023-12-09,84
+CR-1102,Facilities Operations,Minor Works,2023-09-10,16060.0,No,2023-10-13,33
+CR-1080,Facilities Operations,Facilities Estimate Request,2023-09-21,46310.0,No,2023-12-10,80
+CR-1124,Facilities Operations,Minor Works,2023-10-25,10930.0,No,2023-11-14,20
+CR-1095,Facilities Operations,Facilities Estimate Request,2023-10-02,117180.0,No,2023-12-24,83
+CR-1123,Facilities Operations,Facilities Estimate Request,2023-10-07,39920.0,No,2023-11-24,48
+CR-1111,Facilities Operations,Minor Works,2023-10-19,9200.0,No,2023-11-17,29
+CR-1049,Tower Facilities,Facilities Estimate Request,2023-10-10,278990.0,No,2023-12-24,75
+CR-1063,Facilities Operations,Minor Works,2023-11-17,16870.0,No,2023-12-08,21
+CR-1105,Facilities Operations,Minor Works,2023-11-15,13530.0,No,2023-12-04,19
+CR-1315,Tower Facilities,Minor Works,2024-06-23,1120.0,No,2024-07-15,22
+CR-1228,Facilities Operations,Facilities Estimate Request,2024-07-24,404800.0,No,2024-08-19,26
+CR-1307,Facilities Operations,Facilities Estimate Request,2024-08-06,64690.0,No,2024-10-02,57
+CR-1211,Facilities Operations,Minor Works,2024-08-04,14710.0,No,2024-08-12,8
+CR-1222,Facilities Operations,Facilities Estimate Request,2024-08-18,490850.0,Yes,2024-09-15,28
+CR-1244,Facilities Operations,Facilities Estimate Request,2024-07-31,34150.0,Yes,2024-09-13,44
+CR-1313,Facilities Operations,Facilities Estimate Request,2024-10-14,140530.0,No,2024-11-30,47
+CR-1312,Facilities Operations,Minor Works,2024-08-28,7590.0,No,2024-09-12,15
+CR-1281,Facilities Operations,Facilities Estimate Request,2024-10-01,186450.0,No,2024-11-12,42
+CR-1268,Facilities Operations,Facilities Estimate Request,2024-09-24,162560.0,No,2024-11-23,60
+CR-1283,Tower Facilities,Facilities Estimate Request,2024-10-09,121580.0,No,2024-12-11,63
+CR-1249,Facilities Operations,Minor Works,2024-10-16,17550.0,No,2024-11-09,24
+CR-1480,Facilities Operations,Facilities Estimate Request,2025-06-25,120220.0,No,2025-11-14,142
+CR-1477,Tower Facilities,Facilities Estimate Request,2025-07-05,50470.0,No,2025-10-17,104
+CR-1450,Facilities Operations,Facilities Estimate Request,2025-07-13,42440.0,No,2025-09-02,51
+CR-1448,Facilities Operations,Facilities Estimate Request,2025-06-26,122680.0,No,2025-09-07,73
+CR-1486,Facilities Operations,Minor Works,2025-06-23,14460.0,No,2025-07-08,15
+CR-1441,Facilities Operations,Minor Works,2025-07-16,4370.0,No,2025-08-01,16
+CR-1475,Facilities Operations,Minor Works,2025-08-29,11710.0,No,2025-09-12,14
+CR-1420,Tower Facilities,Minor Works,2025-08-03,3800.0,No,2025-08-28,25
+CR-1495,Facilities Operations,Facilities Estimate Request,2025-10-20,130910.0,No,,
+CR-1377,Facilities Operations,Facilities Estimate Request,2025-08-10,93170.0,No,2025-10-24,75
+CR-1384,Facilities Operations,Minor Works,2025-07-12,15550.0,No,2025-07-25,13
+CR-1452,Tower Facilities,Facilities Estimate Request,2025-09-30,420390.0,No,2025-12-02,63
+CR-1467,Facilities Operations,Facilities Estimate Request,2025-09-12,130200.0,No,2025-10-15,33
+CR-1416,Facilities Operations,Facilities Estimate Request,2025-09-07,42010.0,No,2025-11-17,71
+CR-1422,Facilities Operations,Facilities Estimate Request,2025-09-13,75240.0,No,2025-10-19,36
+CR-1484,Facilities Operations,Facilities Estimate Request,2025-09-08,73880.0,No,2025-12-01,84
+CR-1392,Facilities Operations,Facilities Estimate Request,2025-10-11,65010.0,Yes,2025-12-03,53
+CR-1459,Facilities Operations,Facilities Estimate Request,2025-10-21,42200.0,No,,
+CR-1410,Facilities Operations,Minor Works,2025-09-19,6380.0,No,2025-09-30,11
+CR-1446,Facilities Operations,Minor Works,2025-11-05,9330.0,No,2025-11-16,11
+CR-1470,Facilities Operations,Facilities Estimate Request,2025-11-10,145510.0,No,,
+CR-1396,Facilities Operations,Facilities Estimate Request,2025-10-03,263910.0,No,2025-11-03,31
+CR-1460,Tower Facilities,Facilities Estimate Request,2025-11-24,129780.0,No,,

@@ -1,0 +1,94 @@
+/// One row per request per support team sign-off.
+table Approvals
+	lineageTag: e42756c8-e747-588a-b646-b818f847496b
+
+	column 'Request ID'
+		dataType: string
+		lineageTag: 16d1ae33-3f5f-54a9-8ca5-1eda64a3659c
+		summarizeBy: none
+		sourceColumn: Request ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Team
+		dataType: string
+		lineageTag: 88016e6d-cbee-5483-a695-b281ac1624d4
+		summarizeBy: none
+		sourceColumn: Team
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Requested Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: a529e238-c0ab-54f5-9d74-02b992168849
+		summarizeBy: none
+		sourceColumn: Requested Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Response Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 579ee804-3ffa-565d-a7c7-d991133fb625
+		summarizeBy: none
+		sourceColumn: Response Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Response
+		dataType: string
+		lineageTag: 672ca363-9c1e-587d-949d-4c8a4a0a2767
+		summarizeBy: none
+		sourceColumn: Response
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Target Business Days'
+		dataType: int64
+		formatString: 0
+		lineageTag: 4494c227-ab51-5a9a-9883-c7675ae6e487
+		summarizeBy: none
+		sourceColumn: Target Business Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Turnaround Business Days'
+		dataType: int64
+		formatString: 0
+		lineageTag: c1b97fa5-c03b-57d5-80f4-69275c56d2a8
+		summarizeBy: none
+		sourceColumn: Turnaround Business Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Within Target'
+		dataType: string
+		lineageTag: 88028de5-ae1c-58ae-a023-709523de440c
+		summarizeBy: none
+		sourceColumn: Within Target
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Is Answered' = IF ( Approvals[Response] <> "Pending", "Answered", "Waiting" )
+		dataType: string
+		lineageTag: df509cdc-aa88-56c3-937b-d5abb5d14ab5
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Approvals = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("approvals"),
+				    Renamed = Table.RenameColumns(Source, {{"request_id", "Request ID"}, {"team", "Team"}, {"requested_date", "Requested Date"}, {"response_date", "Response Date"}, {"response", "Response"}, {"target_business_days", "Target Business Days"}, {"turnaround_business_days", "Turnaround Business Days"}, {"within_target", "Within Target"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Request ID", type text}, {"Team", type text}, {"Requested Date", type date}, {"Response Date", type date}, {"Response", type text}, {"Target Business Days", Int64.Type}, {"Turnaround Business Days", Int64.Type}, {"Within Target", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

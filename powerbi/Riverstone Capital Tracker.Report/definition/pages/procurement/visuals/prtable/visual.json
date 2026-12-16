@@ -1,0 +1,168 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "prtable",
+  "position": {
+    "x": 20,
+    "y": 465,
+    "z": 1200,
+    "width": 1240,
+    "height": 235,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Procurement"
+                    }
+                  },
+                  "Property": "Request ID"
+                }
+              },
+              "queryRef": "Procurement.Request ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Procurement"
+                    }
+                  },
+                  "Property": "PO Number"
+                }
+              },
+              "queryRef": "Procurement.PO Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Procurement"
+                    }
+                  },
+                  "Property": "PO Date"
+                }
+              },
+              "queryRef": "Procurement.PO Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Procurement"
+                    }
+                  },
+                  "Property": "Lead Time Days"
+                }
+              },
+              "queryRef": "Procurement.Lead Time Days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Procurement"
+                    }
+                  },
+                  "Property": "ETA Current"
+                }
+              },
+              "queryRef": "Procurement.ETA Current"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Procurement"
+                    }
+                  },
+                  "Property": "ETA Slipped"
+                }
+              },
+              "queryRef": "Procurement.ETA Slipped"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Procurement"
+                    }
+                  },
+                  "Property": "3-Way Match"
+                }
+              },
+              "queryRef": "Procurement.3-Way Match"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Procurement"
+                    }
+                  },
+                  "Property": "Procurement Stage"
+                }
+              },
+              "queryRef": "Procurement.Procurement Stage"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Procurement"
+                  }
+                },
+                "Property": "ETA Current"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Open procurement items'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

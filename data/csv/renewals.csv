@@ -1,0 +1,81 @@
+renewal_id,department,program,site_code,item,contract_type,vendor,annual_cost,term_years,current_end_date,renewal_due_date,renewal_status,operating_budget_check,funding_source
+RN-2001,Adult ICU,Critical Care,RGH,Service contract - Steam Sterilizer,Service contract,ClearView Monitoring,121950.0,1,2026-06-09,2026-03-11,Not started,Not started,Department Operating Budget
+RN-2002,Rehabilitation,Rehab and Community,RGH,Service contract - Ventilator fleet,Service contract,Orion Lab Systems,18330.0,2,2027-02-12,2026-11-14,Not started,Not started,Department Operating Budget
+RN-2003,Anesthesia,Surgical Services,RGH,Software licence - Digital Slide Scanner,Software licence,Cedarline Furniture Medical,32460.0,3,2026-03-22,2025-12-22,Not started,Not started,Department Operating Budget
+RN-2004,Neonatal ICU,Critical Care,LMC,Software licence - Gait Analysis System,Software licence,Summit Surgical,47080.0,1,2026-06-22,2026-03-24,Not started,Not started,Department Operating Budget
+RN-2005,Ambulatory Clinics,Rehab and Community,NCH,Subscription - Fetal monitoring central station,Subscription,Northwind Imaging,48960.0,2,2026-06-22,2026-03-24,Not started,Not started,Department Operating Budget
+RN-2006,Rehabilitation,Rehab and Community,RGH,Software licence - Gait Analysis System,Software licence,Meridian Infusion,54800.0,3,2026-03-27,2025-12-27,Not started,Not started,Department Operating Budget
+RN-2007,Anesthesia,Surgical Services,RGH,Service contract - Ventilator fleet,Service contract,ClearView Monitoring,32360.0,1,2026-09-19,2026-06-21,Not started,Not started,Department Operating Budget
+RN-2008,Cardiology,Medicine,RCH,Service contract - Ultrasound fleet,Service contract,Meridian Infusion,99010.0,1,2026-04-06,2026-01-06,Not started,Not started,Department Operating Budget
+RN-2009,Medical Inpatients,Medicine,RGH,Service contract - Ultrasound fleet,Service contract,ClearView Monitoring,6010.0,2,2026-10-17,2026-07-19,Not started,Not started,Department Operating Budget
+RN-2010,Operating Rooms,Surgical Services,RCH,Service contract - Chemistry Analyzer,Service contract,Cedarline Furniture Medical,61740.0,1,2026-10-12,2026-07-14,Not started,Not started,Department Operating Budget
+RN-2011,Radiology,Medical Imaging,RCH,Software licence - Holter System,Software licence,ClearView Monitoring,20840.0,2,2026-07-14,2026-04-15,Not started,Not started,Department Operating Budget
+RN-2012,Mental Health,Rehab and Community,NCH,Service contract - Patient monitor fleet,Service contract,BluePeak Respiratory,85630.0,1,2026-01-03,2025-10-05,Renewed,Approved,Department Operating Budget
+RN-2013,Medical Inpatients,Medicine,RGH,Service contract - Infusion pump fleet,Service contract,Orion Lab Systems,77010.0,2,2026-06-18,2026-03-20,Not started,Not started,Department Operating Budget
+RN-2014,Ultrasound,Medical Imaging,RCH,Service contract - Steam Sterilizer,Service contract,Northwind Imaging,73280.0,3,2026-04-14,2026-01-14,Not started,Not started,Department Operating Budget
+RN-2015,Operating Rooms,Surgical Services,RGH,Service contract - Ventilator fleet,Service contract,Harbor Rehab Technologies,115550.0,2,2026-02-16,2025-11-18,In review,Pending,Department Operating Budget
+RN-2016,Mental Health,Rehab and Community,NCH,Service contract - Patient monitor fleet,Service contract,Apex Medical Systems,45290.0,1,2027-02-15,2026-11-17,Not started,Not started,Department Operating Budget
+RN-2017,Pathology,Diagnostics,RGH,Software licence - Holter System,Software licence,Apex Medical Systems,51120.0,2,2025-12-26,2025-09-27,Renewed,Approved,Department Operating Budget
+RN-2018,Laboratory,Diagnostics,RGH,Software licence - Digital Slide Scanner,Software licence,Harbor Rehab Technologies,39830.0,3,2026-10-02,2026-07-04,Not started,Not started,Department Operating Budget
+RN-2019,Pediatric Medicine,Pediatrics,RCH,Service contract - Ventilator fleet,Service contract,Harbor Rehab Technologies,162680.0,1,2026-05-11,2026-02-10,Not started,Not started,Department Operating Budget
+RN-2020,Operating Rooms,Surgical Services,RGH,Subscription - Dose tracking software,Subscription,Helix Diagnostics,33840.0,2,2027-01-31,2026-11-02,Not started,Not started,Department Operating Budget
+RN-2021,Pediatric ICU,Critical Care,RCH,Service contract - Ultrasound fleet,Service contract,Helix Diagnostics,115820.0,1,2026-01-29,2025-10-31,Renewed,Approved,Department Operating Budget
+RN-2022,Labour and Delivery,Women and Newborn,LMC,Subscription - Dose tracking software,Subscription,Helix Diagnostics,33840.0,3,2026-05-04,2026-02-03,Not started,Not started,Department Operating Budget
+RN-2023,Labour and Delivery,Women and Newborn,LMC,Subscription - Fetal monitoring central station,Subscription,BluePeak Respiratory,48080.0,1,2027-02-17,2026-11-19,Not started,Not started,Department Operating Budget
+RN-2024,Day Surgery,Surgical Services,RGH,Service contract - Ultrasound fleet,Service contract,ClearView Monitoring,92810.0,2,2026-05-19,2026-02-18,Not started,Not started,Department Operating Budget
+RN-2025,Radiology,Medical Imaging,RGH,Subscription - Fetal monitoring central station,Subscription,Cedarline Furniture Medical,13520.0,2,2027-02-09,2026-11-11,Not started,Not started,Department Operating Budget
+RN-2026,Respiratory Therapy,Medicine,RGH,Service contract - Ventilator fleet,Service contract,Summit Surgical,90430.0,2,2026-09-21,2026-06-23,Not started,Not started,Department Operating Budget
+RN-2027,Ultrasound,Medical Imaging,LMC,Service contract - Ventilator fleet,Service contract,Summit Surgical,33650.0,1,2026-04-28,2026-01-28,Not started,Not started,Department Operating Budget
+RN-2028,Radiology,Medical Imaging,RCH,Service contract - Patient monitor fleet,Service contract,Northwind Imaging,123200.0,1,2027-03-28,2026-12-28,Not started,Not started,Department Operating Budget
+RN-2029,Labour and Delivery,Women and Newborn,LMC,Service contract - Patient monitor fleet,Service contract,Apex Medical Systems,154480.0,3,2027-01-03,2026-10-05,Not started,Not started,Department Operating Budget
+RN-2030,Antepartum and Postpartum,Women and Newborn,LMC,Service contract - CT Scanner,Service contract,BluePeak Respiratory,169880.0,1,2027-02-20,2026-11-22,Not started,Not started,Department Operating Budget
+RN-2031,Cardiology,Medicine,RGH,Service contract - Infusion pump fleet,Service contract,BluePeak Respiratory,160300.0,2,2026-05-16,2026-02-15,Not started,Not started,Department Operating Budget
+RN-2032,Pediatric ICU,Critical Care,RCH,Service contract - Ultrasound fleet,Service contract,Apex Medical Systems,151270.0,2,2026-02-12,2025-11-14,In review,Pending,Department Operating Budget
+RN-2033,Pediatric ICU,Critical Care,RCH,Service contract - Patient monitor fleet,Service contract,Northwind Imaging,69430.0,3,2026-12-13,2026-09-14,Not started,Not started,Department Operating Budget
+RN-2034,Ultrasound,Medical Imaging,RGH,Subscription - Dose tracking software,Subscription,BluePeak Respiratory,11440.0,1,2026-02-20,2025-11-22,Renewed,Approved,Department Operating Budget
+RN-2035,Operating Rooms,Surgical Services,RCH,Service contract - Steam Sterilizer,Service contract,Cedarline Furniture Medical,86150.0,1,2025-11-12,2025-08-14,Renewed,Approved,Department Operating Budget
+RN-2036,Operating Rooms,Surgical Services,RGH,Software licence - Gait Analysis System,Software licence,Harbor Rehab Technologies,47180.0,3,2026-09-03,2026-06-05,Not started,Not started,Department Operating Budget
+RN-2037,Respiratory Therapy,Medicine,RGH,Service contract - Patient monitor fleet,Service contract,Northwind Imaging,166240.0,1,2026-08-30,2026-06-01,Not started,Not started,Department Operating Budget
+RN-2038,Operating Rooms,Surgical Services,RGH,Subscription - Dose tracking software,Subscription,Cedarline Furniture Medical,32640.0,1,2025-12-04,2025-09-05,Renewed,Approved,Department Operating Budget
+RN-2039,Medical Inpatients,Medicine,RGH,Service contract - Patient monitor fleet,Service contract,BluePeak Respiratory,134010.0,1,2026-03-17,2025-12-17,Not started,Not started,Department Operating Budget
+RN-2040,Ultrasound,Medical Imaging,LMC,Service contract - CT Scanner,Service contract,Harbor Rehab Technologies,177010.0,1,2026-04-14,2026-01-14,Not started,Not started,Department Operating Budget
+RN-2041,Operating Rooms,Surgical Services,RGH,Service contract - Ultrasound fleet,Service contract,ClearView Monitoring,28570.0,1,2027-01-02,2026-10-04,Not started,Not started,Department Operating Budget
+RN-2042,Trauma Bay,Emergency and Trauma,RGH,Subscription - Dose tracking software,Subscription,Orion Lab Systems,30690.0,3,2026-07-12,2026-04-13,Not started,Not started,Department Operating Budget
+RN-2043,Pediatric Clinics,Pediatrics,RCH,Subscription - Dose tracking software,Subscription,Helix Diagnostics,31860.0,2,2027-03-08,2026-12-08,Not started,Not started,Department Operating Budget
+RN-2044,Trauma Bay,Emergency and Trauma,RGH,Service contract - Infusion pump fleet,Service contract,BluePeak Respiratory,40440.0,1,2026-09-05,2026-06-07,Not started,Not started,Department Operating Budget
+RN-2045,Respiratory Therapy,Medicine,RCH,Subscription - Fetal monitoring central station,Subscription,Helix Diagnostics,44960.0,1,2025-11-08,2025-08-10,Renewed,Approved,Department Operating Budget
+RN-2046,Emergency,Emergency and Trauma,RCH,Software licence - Holter System,Software licence,Summit Surgical,23270.0,1,2026-08-04,2026-05-06,Not started,Not started,Department Operating Budget
+RN-2047,Ultrasound,Medical Imaging,RGH,Service contract - Chemistry Analyzer,Service contract,Helix Diagnostics,101510.0,2,2027-03-26,2026-12-26,Not started,Not started,Department Operating Budget
+RN-2048,Labour and Delivery,Women and Newborn,LMC,Subscription - Fetal monitoring central station,Subscription,Northwind Imaging,40350.0,2,2027-03-14,2026-12-14,Not started,Not started,Department Operating Budget
+RN-2049,Laboratory,Diagnostics,RCH,Subscription - Dose tracking software,Subscription,Meridian Infusion,29180.0,3,2026-07-06,2026-04-07,Not started,Not started,Department Operating Budget
+RN-2050,Medical Inpatients,Medicine,RGH,Service contract - CT Scanner,Service contract,Meridian Infusion,17050.0,1,2026-05-28,2026-02-27,Not started,Not started,Department Operating Budget
+RN-2051,Adult ICU,Critical Care,RGH,Service contract - Ventilator fleet,Service contract,Orion Lab Systems,81850.0,1,2025-10-11,2025-07-13,Renewed,Approved,Department Operating Budget
+RN-2052,Antepartum and Postpartum,Women and Newborn,LMC,Service contract - Chemistry Analyzer,Service contract,Helix Diagnostics,35160.0,1,2025-12-12,2025-09-13,Renewed,Approved,Department Operating Budget
+RN-2053,Ambulatory Clinics,Rehab and Community,NCH,Service contract - Patient monitor fleet,Service contract,BluePeak Respiratory,58700.0,3,2026-09-19,2026-06-21,Not started,Not started,Department Operating Budget
+RN-2054,Pediatric Clinics,Pediatrics,RCH,Service contract - Infusion pump fleet,Service contract,Cedarline Furniture Medical,72640.0,1,2026-08-16,2026-05-18,Not started,Not started,Department Operating Budget
+RN-2055,Adult ICU,Critical Care,RGH,Service contract - Patient monitor fleet,Service contract,Cedarline Furniture Medical,14040.0,3,2026-05-09,2026-02-08,Not started,Not started,Department Operating Budget
+RN-2056,Labour and Delivery,Women and Newborn,LMC,Service contract - Patient monitor fleet,Service contract,Orion Lab Systems,52060.0,1,2026-10-24,2026-07-26,Not started,Not started,Department Operating Budget
+RN-2057,Sterile Core,Surgical Services,RGH,Service contract - Ultrasound fleet,Service contract,Harbor Rehab Technologies,37090.0,2,2026-12-17,2026-09-18,Not started,Not started,Department Operating Budget
+RN-2058,Respiratory Therapy,Medicine,RGH,Software licence - Holter System,Software licence,Meridian Infusion,33960.0,1,2026-06-23,2026-03-25,Not started,Not started,Department Operating Budget
+RN-2059,Medical Inpatients,Medicine,RGH,Software licence - Gait Analysis System,Software licence,Orion Lab Systems,59410.0,3,2026-01-02,2025-10-04,In review,Pending,Department Operating Budget
+RN-2060,Sterile Core,Surgical Services,RCH,Software licence - Digital Slide Scanner,Software licence,Northwind Imaging,14160.0,1,2026-11-17,2026-08-19,Not started,Not started,Department Operating Budget
+RN-2061,Ambulatory Clinics,Rehab and Community,NCH,Service contract - CT Scanner,Service contract,Meridian Infusion,173010.0,1,2026-04-06,2026-01-06,Not started,Not started,Department Operating Budget
+RN-2062,Adult ICU,Critical Care,RGH,Software licence - Holter System,Software licence,Meridian Infusion,43220.0,2,2026-03-18,2025-12-18,Not started,Not started,Department Operating Budget
+RN-2063,Antepartum and Postpartum,Women and Newborn,LMC,Subscription - Dose tracking software,Subscription,Northwind Imaging,23030.0,3,2026-04-07,2026-01-07,Not started,Not started,Department Operating Budget
+RN-2064,Mental Health,Rehab and Community,RCH,Service contract - Ultrasound fleet,Service contract,Summit Surgical,73240.0,1,2026-08-26,2026-05-28,Not started,Not started,Department Operating Budget
+RN-2065,Operating Rooms,Surgical Services,RGH,Service contract - Patient monitor fleet,Service contract,Summit Surgical,142860.0,1,2026-03-20,2025-12-20,Not started,Not started,Department Operating Budget
+RN-2066,Radiology,Medical Imaging,RGH,Software licence - Holter System,Software licence,Northwind Imaging,59470.0,3,2026-01-14,2025-10-16,Renewed,Approved,Department Operating Budget
+RN-2067,Laboratory,Diagnostics,RCH,Service contract - CT Scanner,Service contract,Orion Lab Systems,38060.0,3,2027-01-18,2026-10-20,Not started,Not started,Department Operating Budget
+RN-2068,Pediatric Medicine,Pediatrics,RCH,Service contract - Steam Sterilizer,Service contract,Apex Medical Systems,151270.0,3,2026-07-11,2026-04-12,Not started,Not started,Department Operating Budget
+RN-2069,Pediatric ICU,Critical Care,RCH,Software licence - Digital Slide Scanner,Software licence,Orion Lab Systems,15090.0,3,2026-01-06,2025-10-08,Renewed,Approved,Department Operating Budget
+RN-2070,Pediatric Medicine,Pediatrics,RCH,Software licence - Digital Slide Scanner,Software licence,Summit Surgical,22220.0,2,2025-11-16,2025-08-18,Renewed,Approved,Department Operating Budget
+RN-2071,Day Surgery,Surgical Services,NCH,Service contract - Ventilator fleet,Service contract,Summit Surgical,38420.0,1,2026-10-24,2026-07-26,Not started,Not started,Department Operating Budget
+RN-2072,Labour and Delivery,Women and Newborn,LMC,Service contract - Patient monitor fleet,Service contract,Orion Lab Systems,171470.0,3,2026-10-15,2026-07-17,Not started,Not started,Department Operating Budget
+RN-2073,Pediatric Medicine,Pediatrics,RCH,Software licence - Digital Slide Scanner,Software licence,ClearView Monitoring,34620.0,2,2027-02-11,2026-11-13,Not started,Not started,Department Operating Budget
+RN-2074,Emergency,Emergency and Trauma,RCH,Service contract - Patient monitor fleet,Service contract,Apex Medical Systems,87570.0,3,2026-03-24,2025-12-24,Not started,Not started,Department Operating Budget
+RN-2075,Adult ICU,Critical Care,RGH,Service contract - Patient monitor fleet,Service contract,Summit Surgical,151850.0,1,2026-08-09,2026-05-11,Not started,Not started,Department Operating Budget
+RN-2076,Ambulatory Clinics,Rehab and Community,NCH,Subscription - Fetal monitoring central station,Subscription,Meridian Infusion,53340.0,3,2026-10-26,2026-07-28,Not started,Not started,Department Operating Budget
+RN-2077,Operating Rooms,Surgical Services,RCH,Software licence - Gait Analysis System,Software licence,Meridian Infusion,11300.0,2,2027-03-25,2026-12-25,Not started,Not started,Department Operating Budget
+RN-2078,Mental Health,Rehab and Community,NCH,Service contract - Ultrasound fleet,Service contract,Apex Medical Systems,58740.0,1,2026-04-23,2026-01-23,Not started,Not started,Department Operating Budget
+RN-2079,Operating Rooms,Surgical Services,RCH,Software licence - Digital Slide Scanner,Software licence,Orion Lab Systems,37780.0,3,2027-03-28,2026-12-28,Not started,Not started,Department Operating Budget
+RN-2080,Labour and Delivery,Women and Newborn,LMC,Software licence - Digital Slide Scanner,Software licence,Helix Diagnostics,45480.0,1,2025-10-17,2025-07-19,Renewed,Approved,Department Operating Budget

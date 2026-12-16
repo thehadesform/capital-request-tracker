@@ -1,0 +1,124 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "dtappr",
+  "position": {
+    "x": 20,
+    "y": 230,
+    "z": 300,
+    "width": 610,
+    "height": 470,
+    "tabOrder": 300
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Approvals"
+                    }
+                  },
+                  "Property": "Team"
+                }
+              },
+              "queryRef": "Approvals.Team"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Approvals"
+                    }
+                  },
+                  "Property": "Response"
+                }
+              },
+              "queryRef": "Approvals.Response"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Approvals"
+                    }
+                  },
+                  "Property": "Requested Date"
+                }
+              },
+              "queryRef": "Approvals.Requested Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Approvals"
+                    }
+                  },
+                  "Property": "Response Date"
+                }
+              },
+              "queryRef": "Approvals.Response Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Approvals"
+                    }
+                  },
+                  "Property": "Turnaround Business Days"
+                }
+              },
+              "queryRef": "Approvals.Turnaround Business Days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Approvals"
+                    }
+                  },
+                  "Property": "Within Target"
+                }
+              },
+              "queryRef": "Approvals.Within Target"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Support team sign-offs'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

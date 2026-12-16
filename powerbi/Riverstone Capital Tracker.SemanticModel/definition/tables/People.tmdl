@@ -1,0 +1,49 @@
+/// Capital team members and their request capacity.
+table People
+	lineageTag: cc568e98-c67b-5e49-803c-dc63e9cf7bf3
+
+	column Person
+		dataType: string
+		lineageTag: 4faf29ed-188d-5170-92c2-446f00e3e7ae
+		summarizeBy: none
+		sourceColumn: Person
+
+		annotation SummarizationSetBy = Automatic
+
+	column Role
+		dataType: string
+		lineageTag: 957f6bcc-54a2-5268-87f7-6f4d926fbb57
+		summarizeBy: none
+		sourceColumn: Role
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Weekly Request Hours'
+		dataType: int64
+		formatString: 0
+		lineageTag: 588559f0-74b2-5b2e-8ef9-ecd6d203cfa0
+		summarizeBy: none
+		sourceColumn: Weekly Request Hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Season Capacity Hours'
+		dataType: int64
+		formatString: 0
+		lineageTag: 2ecee627-342e-5a3f-9a39-43d300dcd713
+		summarizeBy: none
+		sourceColumn: Season Capacity Hours
+
+		annotation SummarizationSetBy = Automatic
+
+	partition People = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("people"),
+				    Renamed = Table.RenameColumns(Source, {{"person", "Person"}, {"role", "Role"}, {"weekly_request_hours", "Weekly Request Hours"}, {"season_capacity_hours", "Season Capacity Hours"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Person", type text}, {"Role", type text}, {"Weekly Request Hours", Int64.Type}, {"Season Capacity Hours", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

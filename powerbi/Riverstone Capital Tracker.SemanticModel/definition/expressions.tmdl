@@ -1,0 +1,64 @@
+expression SourceType = "Excel" meta [IsParameterQuery=true, List={"Excel", "PostgreSQL", "Snowflake"}, DefaultValue="Excel", Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 09445ad4-7d5b-55f7-a2cd-0efd16a9b6f1
+
+	annotation PBI_ResultType = Text
+
+	annotation PBI_NavigationStepName = Navigation
+
+expression ExcelPath = "C:\Riverstone\capital-request-tracker\data\excel\Riverstone_Capital_Data.xlsx" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 83af4536-6afd-5740-954c-eb4b5e04b2d6
+
+	annotation PBI_ResultType = Text
+
+expression PgServer = "localhost:5432" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 16b4b907-4580-59b8-93f0-47824c6bb0b0
+
+	annotation PBI_ResultType = Text
+
+expression PgDatabase = "riverstone" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 312cab5a-4080-54c0-b9bb-95fcc3a3e2f0
+
+	annotation PBI_ResultType = Text
+
+expression SfServer = "your_account.snowflakecomputing.com" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: ecad1f8b-0dc8-582b-a1f1-d67dfd041163
+
+	annotation PBI_ResultType = Text
+
+expression SfWarehouse = "RIVERSTONE_WH" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 7d5b7862-2805-5ba8-a07d-af0aaae641f3
+
+	annotation PBI_ResultType = Text
+
+expression SfDatabase = "RIVERSTONE" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: f61d16dd-fbb1-5c69-9b73-3dda1448dff7
+
+	annotation PBI_ResultType = Text
+
+expression SfSchema = "CAPITAL" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 10015c02-1f3c-5e8f-8e3d-2348bbe36b8f
+
+	annotation PBI_ResultType = Text
+
+/// Returns one source table with lower-case column names, from Excel, PostgreSQL or Snowflake.
+expression fnGetTable =
+		(TableName as text) as table =>
+		let
+		    Result =
+		        if SourceType = "Excel" then
+		            Excel.Workbook(File.Contents(ExcelPath), null, true){[Item = "tbl_" & TableName, Kind = "Table"]}[Data]
+		        else if SourceType = "PostgreSQL" then
+		            PostgreSQL.Database(PgServer, PgDatabase){[Schema = "riverstone", Item = TableName]}[Data]
+		        else if SourceType = "Snowflake" then
+		            Snowflake.Databases(SfServer, SfWarehouse)
+		                {[Name = SfDatabase, Kind = "Database"]}[Data]
+		                {[Name = SfSchema, Kind = "Schema"]}[Data]
+		                {[Name = Text.Upper(TableName), Kind = "Table"]}[Data]
+		        else
+		            error "SourceType must be Excel, PostgreSQL or Snowflake",
+		    LowerNames = Table.TransformColumnNames(Result, Text.Lower)
+		in
+		    LowerNames
+	lineageTag: b8e2df90-fe69-5ab4-aa11-ab78a094eaa5
+
+	annotation PBI_ResultType = Function

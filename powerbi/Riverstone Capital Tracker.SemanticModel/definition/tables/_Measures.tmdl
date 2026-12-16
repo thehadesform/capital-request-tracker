@@ -1,0 +1,637 @@
+/// All report measures, grouped into display folders.
+table _Measures
+	lineageTag: d3b5c910-df05-547c-9c36-b51742b324a7
+
+	measure 'As Of Date' = DATE ( 2025, 12, 15 )
+		formatString: mmm d, yyyy
+		displayFolder: 0 Labels
+		lineageTag: 570e2808-31c2-50ee-af13-922c1ee691d4
+
+	measure 'Selected Season' = SELECTEDVALUE ( Seasons[Season], "All seasons" )
+		displayFolder: 0 Labels
+		lineageTag: 23e9df27-93c6-54af-be08-1d35849ef577
+
+	measure 'Report Subtitle' = "Data as of " & FORMAT ( [As Of Date], "mmm d, yyyy" ) & "  |  " & [Selected Season]
+		displayFolder: 0 Labels
+		lineageTag: 65b67c5c-56f5-5714-9e03-6d0bd9f00e33
+
+	measure 'Days To Season Close' =
+			VAR CloseDate = CALCULATE ( MAX ( Milestones[Finish Date] ), Milestones[Phase] = "Closing" )
+			RETURN IF ( NOT ISBLANK ( CloseDate ), DATEDIFF ( [As Of Date], CloseDate, DAY ) )
+		formatString: #,0
+		displayFolder: 0 Labels
+		lineageTag: 113898de-06f0-5382-8883-aea7d3f6aa12
+
+	measure 'Request Count' = COUNTROWS ( Requests )
+		formatString: #,0
+		displayFolder: 1 Pipeline
+		lineageTag: 02884cc7-5ef6-5b04-8e84-f14dd58cb55e
+
+	measure 'Total Ask' = SUM ( Requests[Total Cost] )
+		formatString: \$#,0
+		displayFolder: 1 Pipeline
+		lineageTag: 4b96bcfe-2f24-5e4f-9b8a-6a2551da325a
+
+	measure 'Avg Request Cost' = DIVIDE ( [Total Ask], [Request Count] )
+		formatString: \$#,0
+		displayFolder: 1 Pipeline
+		lineageTag: 70d2e8f2-84c9-5cef-afa4-a40af4d0ceb1
+
+	measure 'Avg Vetting %' = AVERAGE ( Requests[Vetting %] )
+		formatString: 0.0%
+		displayFolder: 1 Pipeline
+		lineageTag: 1517de6f-0adc-59ca-9dc9-327e356dcee6
+
+	measure 'Fully Approved' = CALCULATE ( [Request Count], Requests[Vetting %] >= 1 )
+		formatString: #,0
+		displayFolder: 1 Pipeline
+		lineageTag: 2bfa57c2-9c8b-5f4c-afdd-d52249fdefc8
+
+	measure '% Fully Approved' = DIVIDE ( [Fully Approved], [Request Count] )
+		formatString: 0.0%
+		displayFolder: 1 Pipeline
+		lineageTag: f26e7ab6-b3b7-548f-95aa-c2d5311acf1b
+
+	measure 'Open Requests' = CALCULATE ( [Request Count], NOT Requests[Status] IN { "Approved- Senior Leadership", "Cancelled" } )
+		formatString: #,0
+		displayFolder: 1 Pipeline
+		lineageTag: b08b4e02-d0ef-5d4b-8bb7-0c2ef7454637
+
+	measure 'On Hold' = CALCULATE ( [Request Count], Requests[Status] = "On Hold" )
+		formatString: #,0
+		displayFolder: 1 Pipeline
+		lineageTag: 54a3b7ec-7f66-57c7-92b4-a549ab858bce
+
+	measure 'Ask On Hold' = CALCULATE ( [Total Ask], Requests[Status] = "On Hold" )
+		formatString: \$#,0
+		displayFolder: 1 Pipeline
+		lineageTag: 4b3f987f-701e-541c-8df9-b925dcf5fd21
+
+	measure 'Overdue Requests' = CALCULATE ( [Request Count], Requests[SLA Status] = "Overdue" )
+		formatString: #,0
+		displayFolder: 1 Pipeline
+		lineageTag: 04fc9303-7cd8-5baa-9496-4e0f34ed72c6
+
+	measure '% Overdue' = DIVIDE ( [Overdue Requests], [Open Requests] )
+		formatString: 0.0%
+		displayFolder: 1 Pipeline
+		lineageTag: c1f5cdc6-7d23-57f9-8823-ec7f94ad5623
+
+	measure 'Late In Current Stage' = CALCULATE ( [Request Count], Requests[Late In Stage] = "Yes" )
+		formatString: #,0
+		displayFolder: 1 Pipeline
+		lineageTag: 625dca02-96f4-59cd-bf3d-6d4bd82e589c
+
+	measure 'Avg Days Open' = AVERAGE ( Requests[Days Open] )
+		formatString: #,0
+		displayFolder: 1 Pipeline
+		lineageTag: abab61e5-006d-5414-bbf4-3fe3d6d113d8
+
+	measure 'Median Days To Approve' = MEDIAN ( Requests[Days To Approve] )
+		formatString: #,0
+		displayFolder: 1 Pipeline
+		lineageTag: 85e8f86e-ef4b-5e93-9c9c-7b044c701c84
+
+	measure 'Fast Track %' = DIVIDE ( CALCULATE ( [Request Count], Requests[Fast Track] = "Yes" ), [Request Count] )
+		formatString: 0.0%
+		displayFolder: 1 Pipeline
+		lineageTag: 0bde2ee4-3242-506b-bdf6-8bcf57e2917a
+
+	measure 'Final Quote %' = DIVIDE ( CALCULATE ( [Request Count], Requests[Has Final Quote] = "Yes" ), [Request Count] )
+		formatString: 0.0%
+		displayFolder: 1 Pipeline
+		lineageTag: 6fc11a71-2afb-5639-b148-2b3e02010d5c
+
+	measure 'Vendor Docs Complete %' = DIVIDE ( SUM ( Checklist[Vendor Docs Received] ), SUM ( Checklist[Vendor Docs Required] ) )
+		formatString: 0.0%
+		displayFolder: 1 Pipeline
+		lineageTag: 3213b1fc-0a7e-5fb7-a5e8-c2c422f96342
+
+	measure 'Incomplete Vendor Packages' = COUNTROWS ( FILTER ( Checklist, Checklist[Vendor Docs Received] < Checklist[Vendor Docs Required] ) )
+		formatString: #,0
+		displayFolder: 1 Pipeline
+		lineageTag: 42a773d5-7203-5c56-a9e5-73ec18ed595e
+
+	measure 'Status Changes' = COUNTROWS ( StageHistory )
+		formatString: #,0
+		displayFolder: 1 Pipeline
+		lineageTag: 6dcc4284-0e03-514c-b71c-7f4e3555cb83
+
+	measure 'Avg Days In Stage' = AVERAGE ( StageHistory[Days In From Status] )
+		formatString: #,0.0
+		displayFolder: 1 Pipeline
+		lineageTag: 73f88869-7392-5e91-8590-3af111fc2512
+
+	measure 'Automated Moves %' = DIVIDE ( CALCULATE ( [Status Changes], StageHistory[Changed By Type] = "Flow" ), [Status Changes] )
+		formatString: 0.0%
+		displayFolder: 1 Pipeline
+		lineageTag: a56f1bc0-506a-5675-9d0a-86023dd428b1
+
+	measure 'Carry Forwards' = CALCULATE ( [Request Count], Requests[Is Carry Forward] = "Yes" )
+		formatString: #,0
+		displayFolder: 1 Pipeline
+		lineageTag: da23e6fa-5ba2-5bd7-b6d0-65efd1dc24ce
+
+	measure 'Avg Times Carried' = CALCULATE ( AVERAGE ( Requests[Carry Forward Count] ), Requests[Is Carry Forward] = "Yes" )
+		formatString: #,0.0
+		displayFolder: 1 Pipeline
+		lineageTag: f3406b9d-ca27-5304-85fc-90e2d175fa91
+
+	measure 'SLA Color' =
+			SWITCH ( SELECTEDVALUE ( Requests[SLA Status] ),
+			    "Overdue", "#D64550", "On hold", "#E8A33D", "Done", "#2E9E6A", "#8A94A6" )
+		displayFolder: 1 Pipeline
+		lineageTag: a0f8ac67-d7d8-5d4c-8367-0853297bf6b3
+
+	measure 'Sign-offs' = COUNTROWS ( Approvals )
+		formatString: #,0
+		displayFolder: 2 Support Teams
+		lineageTag: 22496766-86a9-5417-a086-8aa539fc5ae5
+
+	measure 'Sign-offs Outstanding' = CALCULATE ( [Sign-offs], Approvals[Response] = "Pending" )
+		formatString: #,0
+		displayFolder: 2 Support Teams
+		lineageTag: 572c40c9-439b-5a00-97b0-7c2c6afcb3fd
+
+	measure 'Sign-offs Declined' = CALCULATE ( [Sign-offs], Approvals[Response] = "Reject" )
+		formatString: #,0
+		displayFolder: 2 Support Teams
+		lineageTag: 6ab39b34-d042-542c-9e73-1865a5f10c92
+
+	measure 'Avg Turnaround Days' = AVERAGE ( Approvals[Turnaround Business Days] )
+		formatString: #,0.0
+		displayFolder: 2 Support Teams
+		lineageTag: 0fee2ed1-3941-5d6c-96f5-077503a773b6
+
+	measure 'Target Days' = AVERAGE ( SupportTeams[Target Business Days] )
+		formatString: #,0
+		displayFolder: 2 Support Teams
+		lineageTag: 65fe8efd-5cb9-5cf6-b3c8-290e4425a78b
+
+	measure 'Turnaround vs Target' = [Avg Turnaround Days] - [Target Days]
+		formatString: +#,0.0;-#,0.0;0
+		displayFolder: 2 Support Teams
+		lineageTag: 4cea00eb-1372-5bd6-bebf-bc762f7ee915
+
+	measure 'Within Target %' =
+			DIVIDE (
+			    CALCULATE ( [Sign-offs], Approvals[Within Target] = "Yes" ),
+			    CALCULATE ( [Sign-offs], Approvals[Is Answered] = "Answered" )
+			)
+		formatString: 0.0%
+		displayFolder: 2 Support Teams
+		lineageTag: 09d4c76a-2e42-5e5a-a709-d278dbe48a49
+
+	measure 'Within Target Color' =
+			VAR p = [Within Target %]
+			RETURN SWITCH ( TRUE (), ISBLANK ( p ), "#8A94A6", p >= 0.8, "#2E9E6A", p >= 0.6, "#E8A33D", "#D64550" )
+		displayFolder: 2 Support Teams
+		lineageTag: bf82579e-a651-5b59-a2f6-1ae704e532d8
+
+	measure 'IT Path Requests' = CALCULATE ( [Request Count], Requests[IT Path] = "Yes" )
+		formatString: #,0
+		displayFolder: 3 Dependencies
+		lineageTag: eab1326d-4b87-502e-a0e5-6d0eb0ec9607
+
+	measure 'Facilities Path Requests' = CALCULATE ( [Request Count], Requests[Facilities Path] = "Yes" )
+		formatString: #,0
+		displayFolder: 3 Dependencies
+		lineageTag: 4ed9cae3-c2d1-546c-8778-fd91b0a84202
+
+	measure 'Avg IT Assessment Days' = AVERAGE ( ITAssessments[Days To Complete] )
+		formatString: #,0
+		displayFolder: 3 Dependencies
+		lineageTag: ef99e203-02b1-512b-ac98-767ad3eee5f0
+
+	measure 'Avg Facilities Days' = AVERAGE ( FacilitiesAssessments[Days To Complete] )
+		formatString: #,0
+		displayFolder: 3 Dependencies
+		lineageTag: 35fe6303-0274-5272-9bcf-041ce20a0764
+
+	measure 'IT Cost Total' = SUM ( Requests[IT Cost] )
+		formatString: \$#,0
+		displayFolder: 3 Dependencies
+		lineageTag: e1ee7226-9b63-56d5-90de-cfcf421aafa3
+
+	measure 'Facilities Cost Total' = SUM ( Requests[Facilities Cost] )
+		formatString: \$#,0
+		displayFolder: 3 Dependencies
+		lineageTag: 52dd418a-c552-5dbb-bba9-e49e1f88a96b
+
+	measure 'Privacy Reviews' = CALCULATE ( COUNTROWS ( ITAssessments ), ITAssessments[Privacy Review] = "Yes" )
+		formatString: #,0
+		displayFolder: 3 Dependencies
+		lineageTag: 92d61086-d69e-52d3-bda1-726c38040e3f
+
+	measure 'Imaging Requests' = CALCULATE ( [Request Count], Requests[Is Imaging] = "Yes" )
+		formatString: #,0
+		displayFolder: 3 Dependencies
+		lineageTag: 45ec10d1-7405-5a67-ac0d-0c569f224955
+
+	measure 'Assets Scored' = COUNTROWS ( BiomedRiskList )
+		formatString: #,0
+		displayFolder: 4 Biomed
+		lineageTag: 4d9e6f7a-f5e6-5532-b0b1-edb4a9267d71
+
+	measure 'Recommended Assets' = CALCULATE ( [Assets Scored], BiomedRiskList[Recommended] = "Yes" )
+		formatString: #,0
+		displayFolder: 4 Biomed
+		lineageTag: 1c6f2634-f6d8-5d20-8613-db6bfb9c2e8f
+
+	measure 'Recommended With Request' = CALCULATE ( [Assets Scored], BiomedRiskList[Recommended] = "Yes", BiomedRiskList[Has Request] = "Yes" )
+		formatString: #,0
+		displayFolder: 4 Biomed
+		lineageTag: 65fdd564-db95-555a-8db7-2890441e47bc
+
+	measure 'Biomed Conversion %' = DIVIDE ( [Recommended With Request], [Recommended Assets] )
+		formatString: 0.0%
+		displayFolder: 4 Biomed
+		lineageTag: 78d6784f-1a0b-5f63-89fb-b7675bc2145c
+
+	measure 'Avg Asset Age' = AVERAGE ( BiomedRiskList[Age Years] )
+		formatString: #,0.0
+		displayFolder: 4 Biomed
+		lineageTag: a748b2b6-1f66-5d8b-a993-fff28ea0530e
+
+	measure 'Replacement Cost Flagged' = CALCULATE ( SUM ( BiomedRiskList[Replacement Cost] ), BiomedRiskList[Recommended] = "Yes" )
+		formatString: \$#,0
+		displayFolder: 4 Biomed
+		lineageTag: 57e93f61-0ecc-54ab-8a3c-160ba49250f8
+
+	measure 'Funding Requested' = SUM ( FundingDecisions[Amount Requested] )
+		formatString: \$#,0
+		displayFolder: 5 Funding
+		lineageTag: 44c1bf69-56c7-56be-aab5-193da2968131
+
+	measure 'Amount Funded' = SUM ( FundingDecisions[Amount Allocated] )
+		formatString: \$#,0
+		displayFolder: 5 Funding
+		lineageTag: 8b6430e6-8098-52e8-a815-4b6f6dfc5734
+
+	measure 'Funded %' =
+			DIVIDE ( [Amount Funded],
+			    CALCULATE ( [Funding Requested], FundingDecisions[Decision] <> "Submitted" ) )
+		formatString: 0.0%
+		displayFolder: 5 Funding
+		lineageTag: 8175488f-a6da-5587-83c9-bf820dfc1fe0
+
+	measure 'Funded Requests' = CALCULATE ( DISTINCTCOUNT ( FundingDecisions[Request ID] ), FundingDecisions[Decision] IN { "Funded", "Partially Funded" } )
+		formatString: #,0
+		displayFolder: 5 Funding
+		lineageTag: 1d8f46b5-3c26-5288-a8de-f27cb67a2a0f
+
+	measure 'Deferred Requests' = CALCULATE ( DISTINCTCOUNT ( FundingDecisions[Request ID] ), FundingDecisions[Decision] = "Deferred" )
+		formatString: #,0
+		displayFolder: 5 Funding
+		lineageTag: 6e534920-d6b0-52d3-a1f3-8789155043af
+
+	measure 'Deferred With Reason %' =
+			DIVIDE (
+			    CALCULATE ( [Request Count], Requests[Funding Status] = "Deferred", Requests[Deferral Reason] <> "" ),
+			    CALCULATE ( [Request Count], Requests[Funding Status] = "Deferred" )
+			)
+		formatString: 0.0%
+		displayFolder: 5 Funding
+		lineageTag: 42f19a8f-dca8-5245-961d-d088f63a68c2
+
+	measure 'Province Share %' = DIVIDE ( CALCULATE ( [Amount Funded], FundingSources[Source Type] = "Province" ), [Amount Funded] )
+		formatString: 0.0%
+		displayFolder: 5 Funding
+		lineageTag: df8b7ac4-7463-5a49-8993-84af1ef25de1
+
+	measure 'Season Envelope' =
+			VAR s = SELECTEDVALUE ( Seasons[Season] )
+			RETURN
+			    SWITCH ( s,
+			        "FY2024-25", SUM ( FundingSources[Envelope FY2024-25] ),
+			        "FY2025-26", SUM ( FundingSources[Envelope FY2025-26] ),
+			        "FY2026-27", SUM ( FundingSources[Envelope FY2026-27] ),
+			        SUM ( FundingSources[Envelope FY2024-25] ) + SUM ( FundingSources[Envelope FY2025-26] ) + SUM ( FundingSources[Envelope FY2026-27] ) )
+		formatString: \$#,0
+		displayFolder: 5 Funding
+		lineageTag: f50ac2be-aa85-50f1-8c6d-ebb01892c0a4
+
+	measure 'Envelope Used %' = DIVIDE ( [Amount Funded], [Season Envelope] )
+		formatString: 0.0%
+		displayFolder: 5 Funding
+		lineageTag: 861bc79b-4b5a-5dac-ba94-7a4b3151d2fd
+
+	measure 'Urgent Requests Funded' = CALCULATE ( [Request Count], Requests[Stream] = "Urgent replacement", Requests[Funding Status] IN { "Funded", "Partially Funded" } )
+		formatString: #,0
+		displayFolder: 5 Funding
+		lineageTag: 47e6fb9c-3575-51cd-9c2f-8af60146bef1
+
+	measure 'Past Seasons Still Waiting' = CALCULATE ( [Request Count], Requests[Is Carry Forward] = "Yes", Requests[Funding Status] IN { "Submitted", "Not submitted" } )
+		formatString: #,0
+		displayFolder: 5 Funding
+		lineageTag: 8761e014-16bf-5a55-8432-28252b579d17
+
+	measure 'Total Ask Prior Season' =
+			VAR i = SELECTEDVALUE ( Seasons[Season Index] )
+			RETURN
+			    IF ( NOT ISBLANK ( i ), CALCULATE ( [Total Ask], REMOVEFILTERS ( Seasons ), Seasons[Season Index] = i - 1 ) )
+		formatString: \$#,0
+		displayFolder: 6 Season Over Season
+		lineageTag: 3b32e158-5a8b-5cde-a1e9-a0e3230f0597
+
+	measure 'Ask Growth %' = DIVIDE ( [Total Ask] - [Total Ask Prior Season], [Total Ask Prior Season] )
+		formatString: 0.0%
+		displayFolder: 6 Season Over Season
+		lineageTag: 0be58a22-419b-53a9-98dd-1e285379db75
+
+	measure 'Funded Prior Season' =
+			VAR i = SELECTEDVALUE ( Seasons[Season Index] )
+			RETURN
+			    IF ( NOT ISBLANK ( i ), CALCULATE ( [Amount Funded], REMOVEFILTERS ( Seasons ), Seasons[Season Index] = i - 1 ) )
+		formatString: \$#,0
+		displayFolder: 6 Season Over Season
+		lineageTag: 442dbfa6-6119-53ed-be76-de505933a39e
+
+	measure 'Extra Funding Won' = IF ( NOT ISBLANK ( [Funded Prior Season] ), [Amount Funded] - [Funded Prior Season] )
+		formatString: \$#,0
+		displayFolder: 6 Season Over Season
+		lineageTag: 99546bee-bde0-5103-ad9c-a4fdd96290c4
+
+	measure 'Requests Prior Season' =
+			VAR i = SELECTEDVALUE ( Seasons[Season Index] )
+			RETURN
+			    IF ( NOT ISBLANK ( i ), CALCULATE ( [Request Count], REMOVEFILTERS ( Seasons ), Seasons[Season Index] = i - 1 ) )
+		formatString: #,0
+		displayFolder: 6 Season Over Season
+		lineageTag: 3d275415-354e-54a3-acd8-63081aed8af0
+
+	measure 'Submissions FYTD' = CALCULATE ( [Request Count], DATESYTD ( 'Date'[Date], "3/31" ) )
+		formatString: #,0
+		displayFolder: 6 Season Over Season
+		lineageTag: 87c84dad-aaeb-596c-a144-b2afbb0204a9
+
+	measure 'Equipment Total' = SUM ( Requests[Equipment Cost] )
+		formatString: \$#,0
+		displayFolder: 7 Cost
+		lineageTag: e6cdaea1-7185-55b9-a3be-f3f8b84cffba
+
+	measure 'Service Agreement Total' = SUM ( Requests[Service Agreement Cost] )
+		formatString: \$#,0
+		displayFolder: 7 Cost
+		lineageTag: 1c621fc1-7573-5d10-91fd-aad28d0b9e95
+
+	measure 'Contingency Total' = SUM ( Requests[Contingency] )
+		formatString: \$#,0
+		displayFolder: 7 Cost
+		lineageTag: 296ac1cb-5e5e-59c2-8a88-2f55fee37d5e
+
+	measure 'Annual Running Cost' = SUM ( Requests[Annual Opex] )
+		formatString: \$#,0
+		displayFolder: 7 Cost
+		lineageTag: d03cdde9-c988-516f-b377-b1102518ab9f
+
+	measure 'Net New Running Cost Pending' = CALCULATE ( [Annual Running Cost], Requests[Opex Type] = "Net new, pending" )
+		formatString: \$#,0
+		displayFolder: 7 Cost
+		lineageTag: 13915d66-15d9-59d3-aebe-a073c76c1510
+
+	measure 'Renewal Count' = COUNTROWS ( Renewals )
+		formatString: #,0
+		displayFolder: 7 Cost
+		lineageTag: 16a9f599-1004-503b-9c97-5069f49b6a80
+
+	measure 'Renewal Annual Cost' = SUM ( Renewals[Annual Cost] )
+		formatString: \$#,0
+		displayFolder: 7 Cost
+		lineageTag: 51ee2d86-2a0c-593e-8e31-72dd09c799f8
+
+	measure 'Renewals Due In 180 Days' = CALCULATE ( [Renewal Count], Renewals[Renewal Due Date] <= [As Of Date] + 180, Renewals[Renewal Status] <> "Renewed" )
+		formatString: #,0
+		displayFolder: 7 Cost
+		lineageTag: 101fad51-0566-5a5b-a753-05f407fe0d4c
+
+	measure 'Funded Items In Procurement' = COUNTROWS ( Procurement )
+		formatString: #,0
+		displayFolder: 8 Procurement
+		lineageTag: f98f437c-849e-5c18-a743-510f79828c45
+
+	measure 'POs Issued' = CALCULATE ( [Funded Items In Procurement], NOT ISBLANK ( Procurement[PO Date] ) )
+		formatString: #,0
+		displayFolder: 8 Procurement
+		lineageTag: f648e6fb-9783-55d2-9be9-66a6e5685640
+
+	measure 'PO Value' = SUM ( Procurement[PO Amount] )
+		formatString: \$#,0
+		displayFolder: 8 Procurement
+		lineageTag: 26c0b18d-c2de-5297-9089-462c3aabaad7
+
+	measure 'Avg Funding To PO Days' = AVERAGE ( Procurement[Funding To PO Days] )
+		formatString: #,0
+		displayFolder: 8 Procurement
+		lineageTag: cee58864-a2fb-5f6f-8603-7f5f6fe2ecdc
+
+	measure 'Avg PO To Delivery Days' = AVERAGE ( Procurement[PO To Delivery Days] )
+		formatString: #,0
+		displayFolder: 8 Procurement
+		lineageTag: 0f85f5d1-a556-5083-9a5f-31f4bc409ed5
+
+	measure 'Avg Delivery To Payment Days' = AVERAGE ( Procurement[Delivery To Payment Days] )
+		formatString: #,0
+		displayFolder: 8 Procurement
+		lineageTag: 90d41ac9-9103-5a97-98c4-780721415c21
+
+	measure 'ETA At Risk' = CALCULATE ( [Funded Items In Procurement], Procurement[ETA Slipped] = "Yes", ISBLANK ( Procurement[Delivered Date] ) )
+		formatString: #,0
+		displayFolder: 8 Procurement
+		lineageTag: 72e81d10-8bb5-5409-b803-fda07e5ec007
+
+	measure 'ETA Slipped %' = DIVIDE ( CALCULATE ( [POs Issued], Procurement[ETA Slipped] = "Yes" ), [POs Issued] )
+		formatString: 0.0%
+		displayFolder: 8 Procurement
+		lineageTag: b1c9544a-e9bc-5f9a-ae1f-81e335af7e73
+
+	measure 'Invoices Past 25 Days' =
+			COUNTROWS ( FILTER ( Procurement,
+			    NOT ISBLANK ( Procurement[Invoice Date] )
+			        && COALESCE ( Procurement[Paid Date], [As Of Date] ) - Procurement[Invoice Date] > 25 ) )
+		formatString: #,0
+		displayFolder: 8 Procurement
+		lineageTag: 124be170-8b50-5de1-960e-4bfa7ed1fc6f
+
+	measure '3-Way Match Pass %' =
+			DIVIDE (
+			    CALCULATE ( [Funded Items In Procurement], Procurement[3-Way Match] = "Pass" ),
+			    CALCULATE ( [Funded Items In Procurement], Procurement[3-Way Match] <> "" )
+			)
+		formatString: 0.0%
+		displayFolder: 8 Procurement
+		lineageTag: ca9c975d-bf12-5675-a3c8-4894040602ab
+
+	measure 'PO Value By PO Date' =
+			CALCULATE ( [PO Value],
+			    USERELATIONSHIP ( Procurement[PO Date], 'Date'[Date] ),
+			    CROSSFILTER ( Requests[Submitted Date], 'Date'[Date], NONE ) )
+		formatString: \$#,0
+		displayFolder: 8 Procurement
+		lineageTag: d01ff7d4-fec9-59b0-91f7-06a86fbaefdc
+
+	measure 'PO Value FYTD' = CALCULATE ( [PO Value By PO Date], DATESYTD ( 'Date'[Date], "3/31" ) )
+		formatString: \$#,0
+		displayFolder: 8 Procurement
+		lineageTag: c789cbba-bc0e-5bf2-8460-da1e13160e2a
+
+	measure 'Baseline On POs' = CALCULATE ( SUM ( Procurement[Baseline Amount] ), NOT ISBLANK ( Procurement[PO Amount] ) )
+		formatString: \$#,0
+		displayFolder: 9 Savings
+		lineageTag: 564a05fe-239b-5ac5-9aaf-d44d731e6c36
+
+	measure 'Net Savings' = SUM ( Procurement[Savings Amount] )
+		formatString: \$#,0
+		displayFolder: 9 Savings
+		lineageTag: 8ab7c21d-20d2-5b47-a547-52de1aa5c525
+
+	measure 'Savings %' = DIVIDE ( [Net Savings], [Baseline On POs] )
+		formatString: 0.0%
+		displayFolder: 9 Savings
+		lineageTag: 426e7594-4047-5b48-8f1f-615989665cd3
+
+	measure 'Negotiated Discounts' = SUM ( Procurement[Negotiated Discount] )
+		formatString: \$#,0
+		displayFolder: 9 Savings
+		lineageTag: 997702f0-4004-5880-ac41-4d4af8bbe5a0
+
+	measure 'Trade-in Credits' = SUM ( Procurement[Trade In Credit] )
+		formatString: \$#,0
+		displayFolder: 9 Savings
+		lineageTag: 6dc270d3-7b49-5c0e-92d9-43daa67497d2
+
+	measure 'Bundling Discounts' = SUM ( Procurement[Bundling Discount] )
+		formatString: \$#,0
+		displayFolder: 9 Savings
+		lineageTag: ef158604-9d9e-5a6e-b962-4f42c3835528
+
+	measure Overruns = SUM ( Procurement[Overrun] )
+		formatString: \$#,0
+		displayFolder: 9 Savings
+		lineageTag: b2bd0f3c-935d-56b1-b4b5-4de7093c8528
+
+	measure 'Effort Hours Total' = SUM ( Requests[Effort Hours] )
+		formatString: #,0
+		displayFolder: 10 Workload
+		lineageTag: 238c971f-1ed8-57db-8b2e-33ba8b43e917
+
+	measure 'Capacity Hours' = CALCULATE ( SUM ( People[Season Capacity Hours] ), People[Role] = "Capital Coordinator" ) * COUNTROWS ( VALUES ( Seasons[Season] ) )
+		formatString: #,0
+		displayFolder: 10 Workload
+		lineageTag: b2646977-099b-5e5d-b57d-0ff8de045b11
+
+	measure 'Utilization %' = DIVIDE ( [Effort Hours Total], [Capacity Hours] )
+		formatString: 0.0%
+		displayFolder: 10 Workload
+		lineageTag: c98dbd96-e71f-58a5-9425-9b6ac7c89366
+
+	measure 'Plan Tasks' = COUNTROWS ( Milestones )
+		formatString: #,0
+		displayFolder: 10 Workload
+		lineageTag: 77d6b3b6-9574-5eff-95c6-dcac19ad4cf6
+
+	measure 'Plan % Complete' = AVERAGE ( Milestones[% Complete] )
+		formatString: 0.0%
+		displayFolder: 10 Workload
+		lineageTag: b43b4f58-e8e8-5bda-880e-5994608a3441
+
+	measure 'Late Milestones' = COUNTROWS ( FILTER ( Milestones, Milestones[Forecast Finish Date] > Milestones[Finish Date] ) )
+		formatString: #,0
+		displayFolder: 10 Workload
+		lineageTag: db6da420-6c6f-5614-8ab4-c103b291af9e
+
+	measure 'Snapshot Ask' = SUM ( Snapshots[List Total Ask] )
+		formatString: \$#,0
+		displayFolder: 10 Workload
+		lineageTag: c72ce50b-b246-5fbb-9d18-9a77f7cf45fa
+
+	measure 'Snapshot Overdue' = SUM ( Snapshots[Overdue] )
+		formatString: #,0
+		displayFolder: 10 Workload
+		lineageTag: 25d52280-66b5-5314-bebb-8602891c24ee
+
+	measure 'Snapshot Avg Vetting %' = AVERAGE ( Snapshots[List Avg Vetting %] )
+		formatString: 0.0%
+		displayFolder: 10 Workload
+		lineageTag: 83e8aa03-1543-5e24-a8e5-688e7960703c
+
+	measure 'Budget Envelope Value' = SELECTEDVALUE ( BudgetEnvelope[Budget Envelope], 20000000 )
+		formatString: \$#,0
+		displayFolder: 11 What-If
+		lineageTag: c80d7c33-844d-5f29-a9ca-f463326a15d5
+
+	measure 'Cumulative Ask By Rank' =
+			VAR CurrentRank = MAX ( Requests[Priority Rank] )
+			VAR CurrentSeason = SELECTEDVALUE ( Requests[Season], "FY2026-27" )
+			RETURN
+			    IF ( NOT ISBLANK ( CurrentRank ),
+			        CALCULATE ( [Total Ask],
+			            ALLSELECTED ( Requests ),
+			            Requests[Priority Rank] <= CurrentRank,
+			            Requests[Season] = CurrentSeason ) )
+		formatString: \$#,0
+		displayFolder: 11 What-If
+		lineageTag: 0115b6b0-9c67-5669-aadd-b5c19fe1e1ea
+
+	measure 'Fits Budget' =
+			IF ( ISBLANK ( [Cumulative Ask By Rank] ), BLANK (),
+			    IF ( [Cumulative Ask By Rank] <= [Budget Envelope Value], "Fits", "Drops out" ) )
+		displayFolder: 11 What-If
+		lineageTag: cfc8a790-24c1-5d8d-ab5e-f2511fa6f2f0
+
+	measure 'Fits Budget Color' = IF ( [Fits Budget] = "Fits", "#2E9E6A", "#D64550" )
+		displayFolder: 11 What-If
+		lineageTag: 24dbb1e5-b2f0-5675-b9f4-72c722b94301
+
+	measure 'Ranked Ask' = CALCULATE ( [Total Ask], NOT ISBLANK ( Requests[Priority Rank] ) )
+		formatString: \$#,0
+		displayFolder: 11 What-If
+		lineageTag: 9df893f4-6815-5c5c-bdfe-7be365fa13c7
+
+	measure 'Ask That Fits' =
+			SUMX (
+			    FILTER ( VALUES ( Requests[Request ID] ),
+			        VAR c = [Cumulative Ask By Rank] RETURN NOT ISBLANK ( c ) && c <= [Budget Envelope Value] ),
+			    [Total Ask] )
+		formatString: \$#,0
+		displayFolder: 11 What-If
+		lineageTag: b7e14475-72c3-5bc7-98f8-8252a719dd9d
+
+	measure 'Requests That Fit' =
+			COUNTROWS ( FILTER ( VALUES ( Requests[Request ID] ),
+			    VAR c = [Cumulative Ask By Rank] RETURN NOT ISBLANK ( c ) && c <= [Budget Envelope Value] ) )
+		formatString: #,0
+		displayFolder: 11 What-If
+		lineageTag: 6cdd1028-35f1-51de-a763-f42df9d898e2
+
+	measure 'Ranked Requests' = CALCULATE ( [Request Count], NOT ISBLANK ( Requests[Priority Rank] ) )
+		formatString: #,0
+		displayFolder: 11 What-If
+		lineageTag: 4049642f-2079-50b3-a1e2-18b1ff27718e
+
+	measure 'Requests That Drop Out' = [Ranked Requests] - [Requests That Fit]
+		formatString: #,0
+		displayFolder: 11 What-If
+		lineageTag: 2701f57d-2d3a-580c-b8d3-c3292ce84cd8
+
+	measure 'Ask That Drops Out' = [Ranked Ask] - [Ask That Fits]
+		formatString: \$#,0
+		displayFolder: 11 What-If
+		lineageTag: ba72a367-0fda-5a69-8da0-aadcaac5045a
+
+	column Placeholder
+		dataType: int64
+		isNameInferred
+		isHidden
+		formatString: 0
+		lineageTag: 1ea8dfac-b225-5a4e-98e5-a2566fb4e20a
+		summarizeBy: none
+		sourceColumn: [Placeholder]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "Placeholder", 0 )
+
+	annotation PBI_Id = b19ebfee1b08506d93875fd825e53971

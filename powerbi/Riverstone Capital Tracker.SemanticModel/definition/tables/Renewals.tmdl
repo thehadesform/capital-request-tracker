@@ -1,0 +1,135 @@
+/// Service contract, licence and subscription renewals paid from operating budgets.
+table Renewals
+	lineageTag: 16039565-ad0f-5f09-a5f8-649c868a026d
+
+	column 'Renewal ID'
+		dataType: string
+		lineageTag: 8fadf986-2529-5317-99e3-6da29fa048c9
+		summarizeBy: none
+		sourceColumn: Renewal ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Department
+		dataType: string
+		lineageTag: 79bdaf4a-e394-5c8d-9b0e-350e8a3564ea
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = Automatic
+
+	column Program
+		dataType: string
+		lineageTag: 91b8e8e7-7ac8-5323-b171-74218d69e88b
+		summarizeBy: none
+		sourceColumn: Program
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Site Code'
+		dataType: string
+		lineageTag: e2921f54-f0fe-5a75-9117-10987573afdb
+		summarizeBy: none
+		sourceColumn: Site Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Item
+		dataType: string
+		lineageTag: 0d633eba-612c-55dd-8773-b74d99a5a9e6
+		summarizeBy: none
+		sourceColumn: Item
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Contract Type'
+		dataType: string
+		lineageTag: b9a77e9e-d301-5166-8d72-5f0bf9c5089e
+		summarizeBy: none
+		sourceColumn: Contract Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Vendor
+		dataType: string
+		lineageTag: 4536cbe4-80df-54fd-a133-c7acbfe0946d
+		summarizeBy: none
+		sourceColumn: Vendor
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Annual Cost'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 6b0a46a0-ca6e-5c51-8537-cbba118f0295
+		summarizeBy: sum
+		sourceColumn: Annual Cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Term Years'
+		dataType: int64
+		formatString: 0
+		lineageTag: ca6e8e63-3e99-58f2-9b26-ee78fad4ab96
+		summarizeBy: none
+		sourceColumn: Term Years
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Current End Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 8f62fa27-149a-5971-a3a5-382e60ffd479
+		summarizeBy: none
+		sourceColumn: Current End Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Renewal Due Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 04ebfa1b-7241-521f-86d2-6a2274444c6d
+		summarizeBy: none
+		sourceColumn: Renewal Due Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Renewal Status'
+		dataType: string
+		lineageTag: 45b91327-8f9f-5269-94ba-462cc3ca6969
+		summarizeBy: none
+		sourceColumn: Renewal Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Operating Budget Check'
+		dataType: string
+		lineageTag: 3d0887a1-6cee-5633-98cd-97ada5e130e0
+		summarizeBy: none
+		sourceColumn: Operating Budget Check
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Funding Source'
+		dataType: string
+		lineageTag: 22e9fc0c-02fa-5869-b52f-b741e9a80044
+		summarizeBy: none
+		sourceColumn: Funding Source
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Renewals = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("renewals"),
+				    Renamed = Table.RenameColumns(Source, {{"renewal_id", "Renewal ID"}, {"department", "Department"}, {"program", "Program"}, {"site_code", "Site Code"}, {"item", "Item"}, {"contract_type", "Contract Type"}, {"vendor", "Vendor"}, {"annual_cost", "Annual Cost"}, {"term_years", "Term Years"}, {"current_end_date", "Current End Date"}, {"renewal_due_date", "Renewal Due Date"}, {"renewal_status", "Renewal Status"}, {"operating_budget_check", "Operating Budget Check"}, {"funding_source", "Funding Source"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Renewal ID", type text}, {"Department", type text}, {"Program", type text}, {"Site Code", type text}, {"Item", type text}, {"Contract Type", type text}, {"Vendor", type text}, {"Annual Cost", type number}, {"Term Years", Int64.Type}, {"Current End Date", type date}, {"Renewal Due Date", type date}, {"Renewal Status", type text}, {"Operating Budget Check", type text}, {"Funding Source", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

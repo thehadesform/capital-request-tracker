@@ -1,0 +1,40 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["SourceType", "ExcelPath", "PgServer", "PgDatabase", "SfServer", "SfWarehouse", "SfDatabase", "SfSchema", "fnGetTable", "Requests", "StageHistory", "Approvals", "Checklist", "ITAssessments", "FacilitiesAssessments", "BiomedRiskList", "FundingDecisions", "Procurement", "Renewals", "Milestones", "Snapshots", "Sites", "Programs", "Departments", "People", "SupportTeams", "FundingSources", "Vendors"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Requests
+ref table StageHistory
+ref table Approvals
+ref table Checklist
+ref table ITAssessments
+ref table FacilitiesAssessments
+ref table BiomedRiskList
+ref table FundingDecisions
+ref table Procurement
+ref table Renewals
+ref table Milestones
+ref table Snapshots
+ref table Sites
+ref table Programs
+ref table Departments
+ref table People
+ref table SupportTeams
+ref table FundingSources
+ref table Vendors
+ref table Date
+ref table Seasons
+ref table BudgetEnvelope
+ref table _Measures
+
+ref cultureInfo en-US
+

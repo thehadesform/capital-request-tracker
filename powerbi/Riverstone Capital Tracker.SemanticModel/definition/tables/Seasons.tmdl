@@ -1,0 +1,69 @@
+/// The three funding seasons (fiscal years April 1 to March 31).
+table Seasons
+	lineageTag: 4bb7bb2f-53e2-5439-90b4-1172efd6f40f
+
+	column Season
+		dataType: string
+		isNameInferred
+		lineageTag: f1f6f7bd-5147-5341-83f5-04d68ce43b7f
+		summarizeBy: none
+		sourceColumn: [Season]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Season Index'
+		dataType: int64
+		isNameInferred
+		formatString: 0
+		lineageTag: cb5ebc05-d148-5e2a-bafd-e1700ddc2ff9
+		summarizeBy: none
+		sourceColumn: [Season Index]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Season Start'
+		dataType: dateTime
+		isNameInferred
+		formatString: yyyy-mm-dd
+		lineageTag: 86fcca05-8b8f-56b5-b082-ab9446d98fc6
+		summarizeBy: none
+		sourceColumn: [Season Start]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Season End'
+		dataType: dateTime
+		isNameInferred
+		formatString: yyyy-mm-dd
+		lineageTag: 3b1d882b-af2b-5d76-a68a-680ef7bc2679
+		summarizeBy: none
+		sourceColumn: [Season End]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Season Status'
+		dataType: string
+		isNameInferred
+		lineageTag: 0bba2a12-33f2-5d10-8b15-f55aa260d402
+		summarizeBy: none
+		sourceColumn: [Season Status]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Seasons = calculated
+		mode: import
+		source =
+				DATATABLE (
+				    "Season", STRING,
+				    "Season Index", INTEGER,
+				    "Season Start", DATETIME,
+				    "Season End", DATETIME,
+				    "Season Status", STRING,
+				    {
+				        { "FY2024-25", 1, "2024-04-01", "2025-03-31", "Closed" },
+				        { "FY2025-26", 2, "2025-04-01", "2026-03-31", "Closed" },
+				        { "FY2026-27", 3, "2026-04-01", "2027-03-31", "Current" }
+				    }
+				)
+
+	annotation PBI_Id = 2c5df56257b05df58520a76fb158473e

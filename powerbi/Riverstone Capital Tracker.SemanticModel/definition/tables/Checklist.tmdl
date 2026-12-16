@@ -1,0 +1,79 @@
+/// Coordinator checklist and vendor package per request.
+table Checklist
+	lineageTag: 619d9dc2-e1e9-5572-9dbe-2e7e3c7da69c
+
+	column 'Request ID'
+		dataType: string
+		lineageTag: 9898e337-64db-5afb-ab3b-2eea2c997594
+		summarizeBy: none
+		sourceColumn: Request ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Vendor Docs Received'
+		dataType: int64
+		formatString: 0
+		lineageTag: 23784fb0-2dc2-541a-a3d1-8be3775df3f6
+		summarizeBy: none
+		sourceColumn: Vendor Docs Received
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Vendor Docs Required'
+		dataType: int64
+		formatString: 0
+		lineageTag: 08c54499-b57b-5d30-9288-bbf900a2e8bc
+		summarizeBy: none
+		sourceColumn: Vendor Docs Required
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Year 1 Consumables'
+		dataType: string
+		lineageTag: 819d5ae4-adc7-5af6-9b1d-f25d64c622de
+		summarizeBy: none
+		sourceColumn: Year 1 Consumables
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Opex Type'
+		dataType: string
+		lineageTag: bf4f5ade-80fe-5f0f-a8b6-04069e4a6a6d
+		summarizeBy: none
+		sourceColumn: Opex Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Reviewed By Lead Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 7968fe9e-6d48-556b-a7c2-0d0434daf674
+		summarizeBy: none
+		sourceColumn: Reviewed By Lead Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Signed By Director Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 22cded7b-8fdc-5aa9-8a7a-aa3755d894ef
+		summarizeBy: none
+		sourceColumn: Signed By Director Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Checklist = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("checklist"),
+				    Renamed = Table.RenameColumns(Source, {{"request_id", "Request ID"}, {"vendor_docs_received", "Vendor Docs Received"}, {"vendor_docs_required", "Vendor Docs Required"}, {"year1_consumables", "Year 1 Consumables"}, {"opex_type", "Opex Type"}, {"reviewed_by_lead_date", "Reviewed By Lead Date"}, {"signed_by_director_date", "Signed By Director Date"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Request ID", type text}, {"Vendor Docs Received", Int64.Type}, {"Vendor Docs Required", Int64.Type}, {"Year 1 Consumables", type text}, {"Opex Type", type text}, {"Reviewed By Lead Date", type date}, {"Signed By Director Date", type date}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

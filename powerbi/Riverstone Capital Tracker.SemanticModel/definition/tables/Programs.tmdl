@@ -1,0 +1,39 @@
+/// Clinical programs, their Program Manager and coordinator.
+table Programs
+	lineageTag: 6e40ded7-6fad-5d0d-a476-e2c3db51868c
+
+	column Program
+		dataType: string
+		lineageTag: 0ebb1386-494d-59d9-87bf-f4d1d5e7e224
+		summarizeBy: none
+		sourceColumn: Program
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Program Manager'
+		dataType: string
+		lineageTag: 91d9ceda-1c2d-5fe8-aeab-1541afe968fa
+		summarizeBy: none
+		sourceColumn: Program Manager
+
+		annotation SummarizationSetBy = Automatic
+
+	column Coordinator
+		dataType: string
+		lineageTag: 65077d3e-c98f-599d-ace7-0b80f2fee89a
+		summarizeBy: none
+		sourceColumn: Coordinator
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Programs = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("programs"),
+				    Renamed = Table.RenameColumns(Source, {{"program", "Program"}, {"program_manager", "Program Manager"}, {"coordinator", "Coordinator"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Program", type text}, {"Program Manager", type text}, {"Coordinator", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

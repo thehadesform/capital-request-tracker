@@ -1,0 +1,364 @@
+request_id,season,funding_source,amount_requested,amount_allocated,decision,decision_date
+CR-1046,FY2024-25,Carryover Reserve,80320.0,80320.0,Funded,2023-07-09
+CR-1066,FY2024-25,Carryover Reserve,364690.0,229680.0,Partially Funded,2023-11-16
+CR-1022,FY2024-25,Province Year-End Fund,10030.0,10030.0,Funded,2024-04-15
+CR-1030,FY2024-25,Province Year-End Fund,8670.0,8670.0,Funded,2024-04-15
+CR-1006,FY2024-25,Riverstone Foundation Donor Fund,110450.0,110450.0,Funded,2024-04-15
+CR-1011,FY2024-25,Province Year-End Fund,90110.0,90110.0,Funded,2024-04-15
+CR-1018,FY2024-25,Riverstone Foundation Donor Fund,81020.0,81020.0,Funded,2024-04-15
+CR-1035,FY2024-25,Province Year-End Fund,10330.0,10330.0,Funded,2024-04-15
+CR-1025,FY2024-25,Children's Foundation Annual Grant,224660.0,224660.0,Funded,2024-04-15
+CR-1002,FY2024-25,Province Minor Capital,63990.0,63990.0,Funded,2024-04-15
+CR-1001,FY2024-25,Province Major Capital,271280.0,271280.0,Funded,2024-04-15
+CR-1021,FY2024-25,Province Year-End Fund,73480.0,73480.0,Funded,2024-04-15
+CR-1009,FY2024-25,Province Year-End Fund,50830.0,50830.0,Funded,2024-04-15
+CR-1026,FY2024-25,Province Year-End Fund,9860.0,9860.0,Funded,2024-04-15
+CR-1146,FY2024-25,Children's Foundation Annual Grant,72980.0,72980.0,Funded,2024-04-15
+CR-1114,FY2024-25,Province Year-End Fund,127450.0,127450.0,Funded,2024-04-15
+CR-1115,FY2024-25,Riverstone Foundation Donor Fund,13020.0,13020.0,Funded,2024-04-15
+CR-1139,FY2024-25,Children's Foundation Annual Grant,66100.0,66100.0,Funded,2024-04-15
+CR-1034,FY2024-25,Province Year-End Fund,30950.0,30950.0,Funded,2024-04-15
+CR-1003,FY2024-25,Province Year-End Fund,63650.0,63650.0,Funded,2024-04-15
+CR-1020,FY2024-25,Province Major Capital,511640.0,511640.0,Funded,2024-04-15
+CR-1084,FY2024-25,Children's Foundation Annual Grant,60010.0,60010.0,Funded,2024-04-15
+CR-1069,FY2024-25,Province Minor Capital,98610.0,98610.0,Funded,2024-04-15
+CR-1014,FY2024-25,Children's Foundation Annual Grant,53680.0,53680.0,Funded,2024-04-15
+CR-1044,FY2024-25,Province Year-End Fund,68680.0,68680.0,Funded,2024-04-15
+CR-1037,FY2024-25,Province Minor Capital,89610.0,89610.0,Funded,2024-04-15
+CR-1028,FY2024-25,Riverstone Foundation Donor Fund,141590.0,141590.0,Funded,2024-04-15
+CR-1005,FY2024-25,Province Minor Capital,213380.0,213380.0,Funded,2024-04-15
+CR-1016,FY2024-25,Province Year-End Fund,19340.0,19340.0,Funded,2024-04-15
+CR-1015,FY2024-25,Children's Foundation Annual Grant,145520.0,145520.0,Funded,2024-04-15
+CR-1141,FY2024-25,Children's Foundation Annual Grant,31730.0,31730.0,Funded,2024-04-15
+CR-1027,FY2024-25,Riverstone Foundation Donor Fund,216940.0,216940.0,Funded,2024-04-15
+CR-1108,FY2024-25,Children's Foundation Annual Grant,115750.0,115750.0,Funded,2024-04-15
+CR-1041,FY2024-25,Province Year-End Fund,99500.0,99500.0,Funded,2024-04-15
+CR-1088,FY2024-25,Province Major Capital,1245470.0,1245470.0,Funded,2024-04-15
+CR-1098,FY2024-25,Children's Foundation Annual Grant,84460.0,84460.0,Funded,2024-04-15
+CR-1061,FY2024-25,Province Year-End Fund,75060.0,75060.0,Funded,2024-04-15
+CR-1123,FY2024-25,Province Major Capital,183390.0,183390.0,Funded,2024-04-15
+CR-1134,FY2024-25,Riverstone Foundation Donor Fund,62310.0,62310.0,Funded,2024-04-15
+CR-1047,FY2024-25,Province Year-End Fund,39960.0,39960.0,Funded,2024-04-15
+CR-1054,FY2024-25,Province Year-End Fund,51350.0,51350.0,Funded,2024-04-15
+CR-1032,FY2024-25,Province Year-End Fund,70930.0,70930.0,Funded,2024-04-15
+CR-1113,FY2024-25,Province Year-End Fund,72220.0,72220.0,Funded,2024-04-15
+CR-1126,FY2024-25,Province Major Capital,192230.0,192230.0,Funded,2024-04-15
+CR-1142,FY2024-25,Children's Foundation Annual Grant,282660.0,282660.0,Funded,2024-04-15
+CR-1111,FY2024-25,Riverstone Foundation Donor Fund,38690.0,38690.0,Funded,2024-04-15
+CR-1091,FY2024-25,Province Year-End Fund,65120.0,65120.0,Funded,2024-04-15
+CR-1064,FY2024-25,Province Major Capital,327520.0,327520.0,Funded,2024-04-15
+CR-1023,FY2024-25,Province Minor Capital,83390.0,83390.0,Funded,2024-04-15
+CR-1120,FY2024-25,Province Major Capital,1035690.0,1035690.0,Funded,2024-04-15
+CR-1087,FY2024-25,Province Year-End Fund,102330.0,102330.0,Funded,2024-04-15
+CR-1019,FY2024-25,Province Year-End Fund,16030.0,16030.0,Funded,2024-04-15
+CR-1042,FY2024-25,Province Year-End Fund,157660.0,157660.0,Funded,2024-04-15
+CR-1092,FY2024-25,Province Year-End Fund,238840.0,174460.0,Partially Funded,2024-04-15
+CR-1138,FY2024-25,Riverstone Foundation Donor Fund,17760.0,17760.0,Funded,2024-04-15
+CR-1050,FY2024-25,Riverstone Foundation Donor Fund,68180.0,68180.0,Funded,2024-04-15
+CR-1059,FY2024-25,Riverstone Foundation Donor Fund,120880.0,120880.0,Funded,2024-04-15
+CR-1063,FY2024-25,Riverstone Foundation Donor Fund,88720.0,88720.0,Funded,2024-04-15
+CR-1058,FY2024-25,Province Major Capital,626130.0,626130.0,Funded,2024-04-15
+CR-1105,FY2024-25,Province Major Capital,186530.0,186530.0,Funded,2024-04-15
+CR-1116,FY2024-25,Riverstone Foundation Donor Fund,41980.0,41980.0,Funded,2024-04-15
+CR-1136,FY2024-25,Riverstone Foundation Donor Fund,58680.0,58680.0,Funded,2024-04-15
+CR-1124,FY2024-25,Province Minor Capital,76860.0,76860.0,Funded,2024-04-15
+CR-1070,FY2024-25,Province Major Capital,513850.0,380120.0,Partially Funded,2024-04-15
+CR-1078,FY2024-25,Riverstone Foundation Donor Fund,236810.0,236810.0,Funded,2024-04-15
+CR-1036,FY2024-25,Children's Foundation Annual Grant,102500.0,102500.0,Funded,2024-04-15
+CR-1090,FY2024-25,Province Major Capital,671140.0,0.0,Deferred,2024-04-15
+CR-1072,FY2024-25,Riverstone Foundation Donor Fund,21220.0,21220.0,Funded,2024-04-15
+CR-1119,FY2024-25,Riverstone Foundation Donor Fund,91990.0,45750.0,Partially Funded,2024-04-15
+CR-1102,FY2024-25,Province Year-End Fund,111970.0,0.0,Deferred,2024-04-15
+CR-1052,FY2024-25,Province Year-End Fund,23180.0,0.0,Deferred,2024-04-15
+CR-1039,FY2024-25,Province Minor Capital,12400.0,12400.0,Funded,2024-04-15
+CR-1040,FY2024-25,Province Year-End Fund,34300.0,0.0,Deferred,2024-04-15
+CR-1073,FY2024-25,Province Minor Capital,488800.0,488800.0,Funded,2024-04-15
+CR-1086,FY2024-25,Lakeview Foundation,129440.0,129440.0,Funded,2024-04-15
+CR-1085,FY2024-25,Riverstone Foundation Donor Fund,78180.0,0.0,Deferred,2024-04-15
+CR-1062,FY2024-25,Children's Foundation Annual Grant,102180.0,102180.0,Funded,2024-04-15
+CR-1137,FY2024-25,Province Year-End Fund,69940.0,0.0,Deferred,2024-04-15
+CR-1055,FY2024-25,Province Major Capital,290070.0,0.0,Deferred,2024-04-15
+CR-1048,FY2024-25,Children's Foundation Annual Grant,30060.0,30060.0,Funded,2024-04-15
+CR-1077,FY2024-25,Children's Foundation Annual Grant,117540.0,53710.0,Partially Funded,2024-04-15
+CR-1093,FY2024-25,Riverstone Foundation Donor Fund,81290.0,0.0,Deferred,2024-04-15
+CR-1081,FY2024-25,Province Major Capital,322030.0,0.0,Deferred,2024-04-15
+CR-1051,FY2024-25,Province Year-End Fund,60260.0,0.0,Deferred,2024-04-15
+CR-1131,FY2024-25,Province Year-End Fund,145450.0,0.0,Deferred,2024-04-15
+CR-1082,FY2024-25,Province Major Capital,745220.0,0.0,Deferred,2024-04-15
+CR-1080,FY2024-25,Children's Foundation Annual Grant,332600.0,0.0,Deferred,2024-04-15
+CR-1056,FY2024-25,Province Major Capital,288540.0,0.0,Deferred,2024-04-15
+CR-1083,FY2024-25,Province Digital Fund,72320.0,72320.0,Funded,2024-04-15
+CR-1127,FY2024-25,Province Year-End Fund,26290.0,0.0,Deferred,2024-04-15
+CR-1144,FY2024-25,Province Year-End Fund,9100.0,0.0,Deferred,2024-04-15
+CR-1094,FY2024-25,Province Year-End Fund,22030.0,0.0,Deferred,2024-04-15
+CR-1129,FY2024-25,Children's Foundation Annual Grant,70130.0,0.0,Deferred,2024-04-15
+CR-1112,FY2024-25,Children's Foundation Annual Grant,97530.0,0.0,Deferred,2024-04-15
+CR-1145,FY2024-25,Children's Foundation Annual Grant,139080.0,0.0,Deferred,2024-04-15
+CR-1128,FY2024-25,Riverstone Foundation Donor Fund,139260.0,0.0,Deferred,2024-04-15
+CR-1067,FY2024-25,Riverstone Foundation Donor Fund,14710.0,0.0,Deferred,2024-04-15
+CR-1049,FY2024-25,Province Major Capital,1563410.0,0.0,Deferred,2024-04-15
+CR-1148,FY2024-25,Riverstone Foundation Donor Fund,124760.0,0.0,Deferred,2024-04-15
+CR-1101,FY2024-25,Province Minor Capital,25300.0,25300.0,Funded,2024-04-15
+CR-1107,FY2024-25,Children's Foundation Annual Grant,303390.0,0.0,Deferred,2024-04-15
+CR-1106,FY2024-25,Province Major Capital,327370.0,0.0,Deferred,2024-04-15
+CR-1122,FY2024-25,Children's Foundation Annual Grant,74350.0,0.0,Deferred,2024-04-15
+CR-1109,FY2024-25,Province Minor Capital,166750.0,166750.0,Funded,2024-04-15
+CR-1125,FY2024-25,Province Major Capital,402070.0,0.0,Deferred,2024-04-15
+CR-1135,FY2024-25,Province Year-End Fund,17710.0,0.0,Deferred,2024-04-15
+CR-1045,FY2024-25,Riverstone Foundation Donor Fund,30900.0,0.0,Deferred,2024-04-15
+CR-1130,FY2024-25,Province Minor Capital,83380.0,83380.0,Funded,2024-04-15
+CR-1057,FY2024-25,Province Year-End Fund,71210.0,0.0,Deferred,2024-04-15
+CR-1100,FY2024-25,Riverstone Foundation Donor Fund,279450.0,0.0,Deferred,2024-04-15
+CR-1089,FY2024-25,Province Major Capital,461360.0,0.0,Deferred,2024-04-15
+CR-1263,FY2025-26,Carryover Reserve,58810.0,58810.0,Funded,2024-11-17
+CR-1280,FY2025-26,Carryover Reserve,61540.0,61540.0,Funded,2024-08-16
+CR-1208,FY2025-26,Province Year-End Fund,7940.0,7940.0,Funded,2025-04-15
+CR-1211,FY2025-26,Children's Foundation Annual Grant,100360.0,100360.0,Funded,2025-04-15
+CR-1245,FY2025-26,Province Year-End Fund,107480.0,107480.0,Funded,2025-04-15
+CR-1240,FY2025-26,Children's Foundation Annual Grant,78450.0,78450.0,Funded,2025-04-15
+CR-1222,FY2025-26,Province Major Capital,3057520.0,3057520.0,Funded,2025-04-15
+CR-1238,FY2025-26,Children's Foundation Annual Grant,13710.0,13710.0,Funded,2025-04-15
+CR-1237,FY2025-26,Children's Foundation Annual Grant,49630.0,49630.0,Funded,2025-04-15
+CR-1233,FY2025-26,Province Major Capital,408810.0,408810.0,Funded,2025-04-15
+CR-1236,FY2025-26,Province Year-End Fund,29100.0,29100.0,Funded,2025-04-15
+CR-1246,FY2025-26,Province Year-End Fund,153790.0,153790.0,Funded,2025-04-15
+CR-1172,FY2025-26,Province Major Capital,2188340.0,2188340.0,Funded,2025-04-15
+CR-1232,FY2025-26,Province Year-End Fund,12590.0,12590.0,Funded,2025-04-15
+CR-1155,FY2025-26,Children's Foundation Annual Grant,16780.0,16780.0,Funded,2025-04-15
+CR-1210,FY2025-26,Province Year-End Fund,15130.0,15130.0,Funded,2025-04-15
+CR-1212,FY2025-26,Province Minor Capital,62930.0,62930.0,Funded,2025-04-15
+CR-1254,FY2025-26,Province Year-End Fund,23050.0,23050.0,Funded,2025-04-15
+CR-1241,FY2025-26,Riverstone Foundation Donor Fund,29210.0,0.0,Deferred,2025-04-15
+CR-1215,FY2025-26,Riverstone Foundation Donor Fund,374420.0,374420.0,Funded,2025-04-15
+CR-1182,FY2025-26,Riverstone Foundation Donor Fund,518980.0,518980.0,Funded,2025-04-15
+CR-1235,FY2025-26,Province Minor Capital,66220.0,66220.0,Funded,2025-04-15
+CR-1207,FY2025-26,Riverstone Foundation Donor Fund,311550.0,311550.0,Funded,2025-04-15
+CR-1230,FY2025-26,Province Minor Capital,19570.0,19570.0,Funded,2025-04-15
+CR-1224,FY2025-26,Province Major Capital,186420.0,0.0,Deferred,2025-04-15
+CR-1221,FY2025-26,Province Year-End Fund,69000.0,69000.0,Funded,2025-04-15
+CR-1239,FY2025-26,Province Year-End Fund,377750.0,377750.0,Funded,2025-04-15
+CR-1267,FY2025-26,Riverstone Foundation Donor Fund,68280.0,68280.0,Funded,2025-04-15
+CR-1250,FY2025-26,Riverstone Foundation Donor Fund,412590.0,412590.0,Funded,2025-04-15
+CR-1261,FY2025-26,Riverstone Foundation Donor Fund,60950.0,60950.0,Funded,2025-04-15
+CR-1276,FY2025-26,Children's Foundation Annual Grant,62680.0,62680.0,Funded,2025-04-15
+CR-1231,FY2025-26,Province Year-End Fund,342990.0,342990.0,Funded,2025-04-15
+CR-1177,FY2025-26,Riverstone Foundation Donor Fund,320920.0,0.0,Deferred,2025-04-15
+CR-1170,FY2025-26,Province Year-End Fund,19110.0,19110.0,Funded,2025-04-15
+CR-1180,FY2025-26,Province Minor Capital,155100.0,155100.0,Funded,2025-04-15
+CR-1309,FY2025-26,Children's Foundation Annual Grant,271140.0,271140.0,Funded,2025-04-15
+CR-1218,FY2025-26,Lakeview Foundation,11970.0,11970.0,Funded,2025-04-15
+CR-1209,FY2025-26,Province Minor Capital,72130.0,72130.0,Funded,2025-04-15
+CR-1243,FY2025-26,Riverstone Foundation Donor Fund,91800.0,51230.0,Partially Funded,2025-04-15
+CR-1166,FY2025-26,Province Year-End Fund,24080.0,24080.0,Funded,2025-04-15
+CR-1205,FY2025-26,Province Major Capital,956800.0,0.0,Deferred,2025-04-15
+CR-1168,FY2025-26,Province Major Capital,1473640.0,0.0,Deferred,2025-04-15
+CR-1297,FY2025-26,Riverstone Foundation Donor Fund,239450.0,0.0,Deferred,2025-04-15
+CR-1206,FY2025-26,Province Minor Capital,50540.0,50540.0,Funded,2025-04-15
+CR-1219,FY2025-26,Riverstone Foundation Donor Fund,103170.0,0.0,Deferred,2025-04-15
+CR-1249,FY2025-26,Riverstone Foundation Donor Fund,77750.0,0.0,Deferred,2025-04-15
+CR-1266,FY2025-26,Children's Foundation Annual Grant,117240.0,117240.0,Funded,2025-04-15
+CR-1252,FY2025-26,Province Year-End Fund,131090.0,131090.0,Funded,2025-04-15
+CR-1184,FY2025-26,Province Year-End Fund,9190.0,9190.0,Funded,2025-04-15
+CR-1226,FY2025-26,Province Major Capital,179740.0,0.0,Deferred,2025-04-15
+CR-1295,FY2025-26,Province Minor Capital,64130.0,64130.0,Funded,2025-04-15
+CR-1152,FY2025-26,Riverstone Foundation Donor Fund,110890.0,0.0,Deferred,2025-04-15
+CR-1223,FY2025-26,Province Year-End Fund,52580.0,52580.0,Funded,2025-04-15
+CR-1262,FY2025-26,Province Year-End Fund,24840.0,24840.0,Funded,2025-04-15
+CR-1228,FY2025-26,Province Major Capital,2744340.0,0.0,Deferred,2025-04-15
+CR-1213,FY2025-26,Children's Foundation Annual Grant,117020.0,117020.0,Funded,2025-04-15
+CR-1162,FY2025-26,Riverstone Foundation Donor Fund,355940.0,0.0,Deferred,2025-04-15
+CR-1247,FY2025-26,Children's Foundation Annual Grant,159090.0,159090.0,Funded,2025-04-15
+CR-1196,FY2025-26,Province Year-End Fund,38640.0,0.0,Deferred,2025-04-15
+CR-1176,FY2025-26,Riverstone Foundation Donor Fund,42950.0,0.0,Deferred,2025-04-15
+CR-1299,FY2025-26,Province Year-End Fund,43540.0,43540.0,Funded,2025-04-15
+CR-1191,FY2025-26,Children's Foundation Annual Grant,294120.0,294120.0,Funded,2025-04-15
+CR-1253,FY2025-26,Province Minor Capital,174680.0,174680.0,Funded,2025-04-15
+CR-1197,FY2025-26,Province Major Capital,310480.0,0.0,Deferred,2025-04-15
+CR-1296,FY2025-26,Province Year-End Fund,135000.0,135000.0,Funded,2025-04-15
+CR-1260,FY2025-26,Children's Foundation Annual Grant,140830.0,140830.0,Funded,2025-04-15
+CR-1294,FY2025-26,Province Major Capital,154810.0,0.0,Deferred,2025-04-15
+CR-1179,FY2025-26,Riverstone Foundation Donor Fund,76940.0,0.0,Deferred,2025-04-15
+CR-1257,FY2025-26,Lakeview Foundation,116820.0,116820.0,Funded,2025-04-15
+CR-1173,FY2025-26,Province Year-End Fund,24090.0,24090.0,Funded,2025-04-15
+CR-1256,FY2025-26,Province Minor Capital,145940.0,145940.0,Funded,2025-04-15
+CR-1286,FY2025-26,Province Year-End Fund,135790.0,135790.0,Funded,2025-04-15
+CR-1187,FY2025-26,Province Year-End Fund,94020.0,94020.0,Funded,2025-04-15
+CR-1201,FY2025-26,Province Year-End Fund,135330.0,0.0,Deferred,2025-04-15
+CR-1195,FY2025-26,Province Major Capital,256060.0,0.0,Deferred,2025-04-15
+CR-1220,FY2025-26,Children's Foundation Annual Grant,23150.0,23150.0,Funded,2025-04-15
+CR-1229,FY2025-26,Province Year-End Fund,24180.0,24180.0,Funded,2025-04-15
+CR-1278,FY2025-26,Province Year-End Fund,42780.0,0.0,Deferred,2025-04-15
+CR-1167,FY2025-26,Province Year-End Fund,23230.0,0.0,Deferred,2025-04-15
+CR-1192,FY2025-26,Children's Foundation Annual Grant,120040.0,105800.0,Partially Funded,2025-04-15
+CR-1188,FY2025-26,Children's Foundation Annual Grant,100690.0,0.0,Deferred,2025-04-15
+CR-1259,FY2025-26,Province Year-End Fund,27050.0,0.0,Deferred,2025-04-15
+CR-1269,FY2025-26,Province Major Capital,191750.0,0.0,Deferred,2025-04-15
+CR-1181,FY2025-26,Province Year-End Fund,29670.0,0.0,Deferred,2025-04-15
+CR-1163,FY2025-26,Province Major Capital,618110.0,0.0,Deferred,2025-04-15
+CR-1288,FY2025-26,Lakeview Foundation,29010.0,29010.0,Funded,2025-04-15
+CR-1279,FY2025-26,Children's Foundation Annual Grant,160350.0,0.0,Deferred,2025-04-15
+CR-1255,FY2025-26,Province Major Capital,225570.0,0.0,Deferred,2025-04-15
+CR-1306,FY2025-26,Riverstone Foundation Donor Fund,44020.0,0.0,Deferred,2025-04-15
+CR-1199,FY2025-26,Province Digital Fund,137060.0,137060.0,Funded,2025-04-15
+CR-1307,FY2025-26,Province Major Capital,375580.0,0.0,Deferred,2025-04-15
+CR-1151,FY2025-26,Province Year-End Fund,82480.0,0.0,Deferred,2025-04-15
+CR-1174,FY2025-26,Province Major Capital,277240.0,0.0,Deferred,2025-04-15
+CR-1274,FY2025-26,Riverstone Foundation Donor Fund,131690.0,0.0,Deferred,2025-04-15
+CR-1171,FY2025-26,Province Minor Capital,33290.0,33290.0,Funded,2025-04-15
+CR-1185,FY2025-26,Province Year-End Fund,101570.0,0.0,Deferred,2025-04-15
+CR-1178,FY2025-26,Riverstone Foundation Donor Fund,30020.0,0.0,Deferred,2025-04-15
+CR-1161,FY2025-26,Province Year-End Fund,40060.0,0.0,Deferred,2025-04-15
+CR-1153,FY2025-26,Province Major Capital,403420.0,0.0,Deferred,2025-04-15
+CR-1164,FY2025-26,Riverstone Foundation Donor Fund,88950.0,0.0,Deferred,2025-04-15
+CR-1313,FY2025-26,Province Major Capital,1086820.0,0.0,Deferred,2025-04-15
+CR-1154,FY2025-26,Province Year-End Fund,66140.0,0.0,Deferred,2025-04-15
+CR-1308,FY2025-26,Riverstone Foundation Donor Fund,35670.0,0.0,Deferred,2025-04-15
+CR-1169,FY2025-26,Province Minor Capital,85550.0,85550.0,Funded,2025-04-15
+CR-1175,FY2025-26,Province Minor Capital,141630.0,141630.0,Funded,2025-04-15
+CR-1282,FY2025-26,Province Year-End Fund,44810.0,0.0,Deferred,2025-04-15
+CR-1277,FY2025-26,Province Major Capital,589600.0,0.0,Deferred,2025-04-15
+CR-1157,FY2025-26,Province Major Capital,227270.0,0.0,Deferred,2025-04-15
+CR-1193,FY2025-26,Province Year-End Fund,73230.0,0.0,Deferred,2025-04-15
+CR-1264,FY2025-26,Province Minor Capital,46970.0,46970.0,Funded,2025-04-15
+CR-1158,FY2025-26,Province Year-End Fund,290210.0,0.0,Deferred,2025-04-15
+CR-1200,FY2025-26,Province Minor Capital,80200.0,80200.0,Funded,2025-04-15
+CR-1194,FY2025-26,Province Major Capital,782690.0,0.0,Deferred,2025-04-15
+CR-1305,FY2025-26,Children's Foundation Annual Grant,98400.0,0.0,Deferred,2025-04-15
+CR-1268,FY2025-26,Province Major Capital,960240.0,0.0,Deferred,2025-04-15
+CR-1315,FY2025-26,Province Year-End Fund,11960.0,0.0,Deferred,2025-04-15
+CR-1270,FY2025-26,Children's Foundation Annual Grant,120430.0,0.0,Deferred,2025-04-15
+CR-1284,FY2025-26,Children's Foundation Annual Grant,107440.0,0.0,Deferred,2025-04-15
+CR-1303,FY2025-26,Province Year-End Fund,83080.0,0.0,Deferred,2025-04-15
+CR-1248,FY2025-26,Children's Foundation Annual Grant,161460.0,0.0,Deferred,2025-04-15
+CR-1311,FY2025-26,Children's Foundation Annual Grant,325320.0,0.0,Deferred,2025-04-15
+CR-1203,FY2025-26,Province Minor Capital,15130.0,15130.0,Funded,2025-04-15
+CR-1186,FY2025-26,Province Year-End Fund,156310.0,0.0,Deferred,2025-04-15
+CR-1291,FY2025-26,Province Year-End Fund,97200.0,0.0,Deferred,2025-04-15
+CR-1251,FY2025-26,Province Year-End Fund,53590.0,0.0,Deferred,2025-04-15
+CR-1281,FY2025-26,Province Major Capital,1939680.0,0.0,Deferred,2025-04-15
+CR-1493,FY2026-27,Carryover Reserve,15980.0,0.0,Submitted,
+CR-1457,FY2026-27,Carryover Reserve,21320.0,0.0,Submitted,
+CR-1425,FY2026-27,Carryover Reserve,314030.0,0.0,Submitted,
+CR-1423,FY2026-27,Province Minor Capital,559520.0,0.0,Submitted,
+CR-1397,FY2026-27,Province Year-End Fund,54840.0,0.0,Submitted,
+CR-1412,FY2026-27,Province Minor Capital,123570.0,0.0,Submitted,
+CR-1416,FY2026-27,Province Major Capital,190250.0,0.0,Submitted,
+CR-1403,FY2026-27,Province Year-End Fund,30600.0,0.0,Submitted,
+CR-1384,FY2026-27,Province Year-End Fund,117790.0,0.0,Submitted,
+CR-1404,FY2026-27,Province Year-End Fund,38720.0,0.0,Submitted,
+CR-1398,FY2026-27,Province Year-End Fund,290860.0,0.0,Submitted,
+CR-1393,FY2026-27,Province Minor Capital,75460.0,0.0,Submitted,
+CR-1418,FY2026-27,Province Minor Capital,37400.0,0.0,Submitted,
+CR-1342,FY2026-27,Province Major Capital,361230.0,0.0,Submitted,
+CR-1410,FY2026-27,Province Year-End Fund,73520.0,0.0,Submitted,
+CR-1411,FY2026-27,Province Year-End Fund,31370.0,0.0,Submitted,
+CR-1367,FY2026-27,Province Major Capital,908590.0,0.0,Submitted,
+CR-1487,FY2026-27,Province Minor Capital,25130.0,0.0,Submitted,
+CR-1387,FY2026-27,Children's Foundation Annual Grant,271170.0,0.0,Submitted,
+CR-1426,FY2026-27,Province Major Capital,518550.0,0.0,Submitted,
+CR-1389,FY2026-27,Children's Foundation Annual Grant,354840.0,0.0,Submitted,
+CR-1382,FY2026-27,Province Major Capital,166640.0,0.0,Submitted,
+CR-1394,FY2026-27,Province Digital Fund,66350.0,0.0,Submitted,
+CR-1431,FY2026-27,Province Year-End Fund,175030.0,0.0,Submitted,
+CR-1400,FY2026-27,Province Minor Capital,31260.0,0.0,Submitted,
+CR-1386,FY2026-27,Province Minor Capital,33200.0,0.0,Submitted,
+CR-1472,FY2026-27,Province Year-End Fund,20400.0,0.0,Submitted,
+CR-1476,FY2026-27,Province Year-End Fund,30360.0,0.0,Submitted,
+CR-1358,FY2026-27,Riverstone Foundation Donor Fund,77160.0,0.0,Submitted,
+CR-1336,FY2026-27,Province Year-End Fund,28150.0,0.0,Submitted,
+CR-1366,FY2026-27,Children's Foundation Annual Grant,122440.0,0.0,Submitted,
+CR-1337,FY2026-27,Province Year-End Fund,23090.0,0.0,Submitted,
+CR-1361,FY2026-27,Province Year-End Fund,209330.0,0.0,Submitted,
+CR-1484,FY2026-27,Province Major Capital,437260.0,0.0,Submitted,
+CR-1392,FY2026-27,Province Major Capital,440300.0,0.0,Submitted,
+CR-1395,FY2026-27,Province Year-End Fund,102840.0,0.0,Submitted,
+CR-1330,FY2026-27,Province Minor Capital,43990.0,0.0,Submitted,
+CR-1369,FY2026-27,Province Year-End Fund,41870.0,0.0,Submitted,
+CR-1401,FY2026-27,Province Minor Capital,73400.0,0.0,Submitted,
+CR-1325,FY2026-27,Province Major Capital,701320.0,0.0,Submitted,
+CR-1360,FY2026-27,Riverstone Foundation Donor Fund,29550.0,0.0,Submitted,
+CR-1473,FY2026-27,Province Major Capital,443280.0,0.0,Submitted,
+CR-1436,FY2026-27,Children's Foundation Annual Grant,53410.0,0.0,Submitted,
+CR-1406,FY2026-27,Province Minor Capital,132320.0,0.0,Submitted,
+CR-1491,FY2026-27,Province Year-End Fund,29810.0,0.0,Submitted,
+CR-1373,FY2026-27,Province Minor Capital,29920.0,0.0,Submitted,
+CR-1324,FY2026-27,Province Year-End Fund,294040.0,0.0,Submitted,
+CR-1317,FY2026-27,Children's Foundation Annual Grant,78510.0,0.0,Submitted,
+CR-1335,FY2026-27,Province Major Capital,2773860.0,0.0,Submitted,
+CR-1391,FY2026-27,Province Digital Fund,93070.0,0.0,Submitted,
+CR-1331,FY2026-27,Riverstone Foundation Donor Fund,128430.0,0.0,Submitted,
+CR-1372,FY2026-27,Province Year-End Fund,101430.0,0.0,Submitted,
+CR-1420,FY2026-27,Province Year-End Fund,24360.0,0.0,Submitted,
+CR-1468,FY2026-27,Riverstone Foundation Donor Fund,247820.0,0.0,Submitted,
+CR-1407,FY2026-27,Province Minor Capital,59340.0,0.0,Submitted,
+CR-1354,FY2026-27,Province Year-End Fund,28740.0,0.0,Submitted,
+CR-1474,FY2026-27,Province Year-End Fund,387090.0,0.0,Submitted,
+CR-1334,FY2026-27,Riverstone Foundation Donor Fund,95490.0,0.0,Submitted,
+CR-1345,FY2026-27,Province Major Capital,305730.0,0.0,Submitted,
+CR-1464,FY2026-27,Province Year-End Fund,154100.0,0.0,Submitted,
+CR-1380,FY2026-27,Province Major Capital,517140.0,0.0,Submitted,
+CR-1452,FY2026-27,Province Major Capital,3360410.0,0.0,Submitted,
+CR-1422,FY2026-27,Province Major Capital,490380.0,0.0,Submitted,
+CR-1449,FY2026-27,Children's Foundation Annual Grant,219910.0,0.0,Submitted,
+CR-1332,FY2026-27,Province Major Capital,274620.0,0.0,Submitted,
+CR-1433,FY2026-27,Province Minor Capital,144230.0,0.0,Submitted,
+CR-1359,FY2026-27,Province Year-End Fund,113620.0,0.0,Submitted,
+CR-1481,FY2026-27,Province Minor Capital,202950.0,0.0,Submitted,
+CR-1448,FY2026-27,Province Major Capital,1059890.0,0.0,Submitted,
+CR-1381,FY2026-27,Province Major Capital,213530.0,0.0,Submitted,
+CR-1486,FY2026-27,Province Year-End Fund,61830.0,0.0,Submitted,
+CR-1424,FY2026-27,Riverstone Foundation Donor Fund,241810.0,0.0,Submitted,
+CR-1471,FY2026-27,Province Major Capital,459930.0,0.0,Submitted,
+CR-1340,FY2026-27,Province Minor Capital,84180.0,0.0,Submitted,
+CR-1374,FY2026-27,Province Major Capital,196540.0,0.0,Submitted,
+CR-1346,FY2026-27,Province Major Capital,665550.0,0.0,Submitted,
+CR-1319,FY2026-27,Province Major Capital,684260.0,0.0,Submitted,
+CR-1348,FY2026-27,Province Minor Capital,173760.0,0.0,Submitted,
+CR-1477,FY2026-27,Riverstone Foundation Donor Fund,315450.0,0.0,Submitted,
+CR-1322,FY2026-27,Province Minor Capital,11550.0,0.0,Submitted,
+CR-1453,FY2026-27,Province Year-End Fund,139330.0,0.0,Submitted,
+CR-1353,FY2026-27,Riverstone Foundation Donor Fund,55460.0,0.0,Submitted,
+CR-1351,FY2026-27,Province Year-End Fund,73510.0,0.0,Submitted,
+CR-1447,FY2026-27,Lakeview Foundation,125400.0,0.0,Submitted,
+CR-1488,FY2026-27,Province Year-End Fund,46950.0,0.0,Submitted,
+CR-1321,FY2026-27,Children's Foundation Annual Grant,124820.0,0.0,Submitted,
+CR-1339,FY2026-27,Province Year-End Fund,44160.0,0.0,Submitted,
+CR-1379,FY2026-27,Riverstone Foundation Donor Fund,64580.0,0.0,Submitted,
+CR-1467,FY2026-27,Province Major Capital,727570.0,0.0,Submitted,
+CR-1363,FY2026-27,Province Minor Capital,301690.0,0.0,Submitted,
+CR-1356,FY2026-27,Province Major Capital,471810.0,0.0,Submitted,
+CR-1349,FY2026-27,Province Minor Capital,254690.0,0.0,Submitted,
+CR-1329,FY2026-27,Province Year-End Fund,56120.0,0.0,Submitted,
+CR-1316,FY2026-27,Province Year-End Fund,45680.0,0.0,Submitted,
+CR-1479,FY2026-27,Province Major Capital,237070.0,0.0,Submitted,
+CR-1370,FY2026-27,Province Minor Capital,102330.0,0.0,Submitted,
+CR-1455,FY2026-27,Province Minor Capital,124660.0,0.0,Submitted,
+CR-1378,FY2026-27,Province Year-End Fund,54860.0,0.0,Submitted,
+CR-1446,FY2026-27,Province Year-End Fund,45040.0,0.0,Submitted,
+CR-1347,FY2026-27,Province Major Capital,261030.0,0.0,Submitted,
+CR-1490,FY2026-27,Province Minor Capital,112570.0,0.0,Submitted,
+CR-1439,FY2026-27,Province Year-End Fund,100120.0,0.0,Submitted,
+CR-1333,FY2026-27,Riverstone Foundation Donor Fund,211330.0,0.0,Submitted,
+CR-1341,FY2026-27,Province Year-End Fund,67990.0,0.0,Submitted,
+CR-1365,FY2026-27,Province Minor Capital,114790.0,0.0,Submitted,
+CR-1440,FY2026-27,Province Digital Fund,32210.0,0.0,Submitted,
+CR-1489,FY2026-27,Province Year-End Fund,205480.0,0.0,Submitted,
+CR-1338,FY2026-27,Province Major Capital,380730.0,0.0,Submitted,
+CR-1430,FY2026-27,Province Year-End Fund,113270.0,0.0,Submitted,
+CR-1343,FY2026-27,Province Year-End Fund,128570.0,0.0,Submitted,
+CR-1364,FY2026-27,Lakeview Foundation,37240.0,0.0,Submitted,
+CR-1450,FY2026-27,Province Major Capital,261540.0,0.0,Submitted,
+CR-1371,FY2026-27,Province Year-End Fund,44440.0,0.0,Submitted,
+CR-1483,FY2026-27,Province Minor Capital,37330.0,0.0,Submitted,
+CR-1429,FY2026-27,Riverstone Foundation Donor Fund,88060.0,0.0,Submitted,
+CR-1383,FY2026-27,Province Minor Capital,37240.0,0.0,Submitted,
+CR-1445,FY2026-27,Province Year-End Fund,169500.0,0.0,Submitted,
+CR-1357,FY2026-27,Province Major Capital,223970.0,0.0,Submitted,
+CR-1326,FY2026-27,Children's Foundation Annual Grant,83020.0,0.0,Submitted,
+CR-1443,FY2026-27,Province Year-End Fund,319890.0,0.0,Submitted,
+CR-1475,FY2026-27,Province Minor Capital,52450.0,0.0,Submitted,
+CR-1469,FY2026-27,Province Minor Capital,206910.0,0.0,Submitted,
+CR-1368,FY2026-27,Province Year-End Fund,98620.0,0.0,Submitted,
+CR-1318,FY2026-27,Province Major Capital,289940.0,0.0,Submitted,
+CR-1328,FY2026-27,Province Year-End Fund,155530.0,0.0,Submitted,
+CR-1432,FY2026-27,Riverstone Foundation Donor Fund,250880.0,0.0,Submitted,

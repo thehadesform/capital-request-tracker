@@ -1,0 +1,157 @@
+/// Calendar with a fiscal year that starts April 1. Marked as the date table.
+table Date
+	lineageTag: 3acf7bd0-f074-5db1-b2e5-01dab1640e5f
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isNameInferred
+		formatString: yyyy-mm-dd
+		lineageTag: 477ab7b6-ff69-5ec6-9ce2-f7e3a1b8de09
+		summarizeBy: none
+		sourceColumn: [Date]
+		isKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		isNameInferred
+		formatString: 0
+		lineageTag: 3e37cc36-6584-51e2-8646-f598152ec054
+		summarizeBy: none
+		sourceColumn: [Year]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number'
+		dataType: int64
+		isNameInferred
+		formatString: 0
+		lineageTag: 13af63f7-8800-58b3-a7a3-33c0f4b1e962
+		summarizeBy: none
+		sourceColumn: [Month Number]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		isNameInferred
+		lineageTag: c17b7956-ce2a-5ff9-9cb1-66398737155a
+		summarizeBy: none
+		sourceColumn: [Month]
+		sortByColumn: 'Fiscal Month Number'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Year'
+		dataType: string
+		isNameInferred
+		lineageTag: 36e66775-b5b9-5b80-8a15-7c32001acc4e
+		summarizeBy: none
+		sourceColumn: [Month Year]
+		sortByColumn: 'Month Key'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Key'
+		dataType: int64
+		isNameInferred
+		formatString: 0
+		lineageTag: 7db27ff5-0a92-5e80-b6f0-3afe470338bd
+		summarizeBy: none
+		sourceColumn: [Month Key]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Start'
+		dataType: dateTime
+		isNameInferred
+		formatString: mmm yyyy
+		lineageTag: 6ec48222-56ca-542d-81cd-ca2ae9566570
+		summarizeBy: none
+		sourceColumn: [Month Start]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Year Start'
+		dataType: int64
+		isNameInferred
+		formatString: 0
+		lineageTag: 8d6e10e0-c14d-507c-873f-0f90a4d27609
+		summarizeBy: none
+		sourceColumn: [Fiscal Year Start]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Year'
+		dataType: string
+		isNameInferred
+		lineageTag: 81ff0fb1-5cad-52b7-b569-1200bf384a70
+		summarizeBy: none
+		sourceColumn: [Fiscal Year]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Month Number'
+		dataType: int64
+		isNameInferred
+		formatString: 0
+		lineageTag: 3a912688-dacb-5302-b515-f9951728dda0
+		summarizeBy: none
+		sourceColumn: [Fiscal Month Number]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Quarter'
+		dataType: string
+		isNameInferred
+		lineageTag: 9b1d3c82-bf72-5d80-940f-58d0fa08a373
+		summarizeBy: none
+		sourceColumn: [Fiscal Quarter]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Week Start'
+		dataType: dateTime
+		isNameInferred
+		formatString: yyyy-mm-dd
+		lineageTag: e3b452ab-ab81-578f-a473-7cb50a1e67ec
+		summarizeBy: none
+		sourceColumn: [Week Start]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Is Weekday'
+		dataType: string
+		isNameInferred
+		lineageTag: d96bb16d-5f69-5757-8119-a6705fc7d777
+		summarizeBy: none
+		sourceColumn: [Is Weekday]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Date = calculated
+		mode: import
+		source =
+				VAR StartDate = DATE ( 2023, 4, 1 )
+				VAR EndDate = DATE ( 2027, 3, 31 )
+				RETURN
+				    ADDCOLUMNS (
+				        CALENDAR ( StartDate, EndDate ),
+				        "Year", YEAR ( [Date] ),
+				        "Month Number", MONTH ( [Date] ),
+				        "Month", FORMAT ( [Date], "mmm" ),
+				        "Month Year", FORMAT ( [Date], "mmm yyyy" ),
+				        "Month Key", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+				        "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+				        "Fiscal Year Start", IF ( MONTH ( [Date] ) >= 4, YEAR ( [Date] ), YEAR ( [Date] ) - 1 ),
+				        "Fiscal Year", "FY" & IF ( MONTH ( [Date] ) >= 4, YEAR ( [Date] ), YEAR ( [Date] ) - 1 ) & "-"
+				            & RIGHT ( IF ( MONTH ( [Date] ) >= 4, YEAR ( [Date] ) + 1, YEAR ( [Date] ) ), 2 ),
+				        "Fiscal Month Number", MOD ( MONTH ( [Date] ) + 8, 12 ) + 1,
+				        "Fiscal Quarter", "Q" & ROUNDUP ( ( MOD ( MONTH ( [Date] ) + 8, 12 ) + 1 ) / 3, 0 ),
+				        "Week Start", [Date] - WEEKDAY ( [Date], 3 ),
+				        "Is Weekday", IF ( WEEKDAY ( [Date], 2 ) <= 5, "Yes", "No" )
+				    )
+
+	annotation PBI_Id = aaad2ec319c755a2b1548b2bf1b4fa6e

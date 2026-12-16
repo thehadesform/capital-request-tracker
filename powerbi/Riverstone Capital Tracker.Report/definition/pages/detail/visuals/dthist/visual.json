@@ -1,0 +1,142 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "dthist",
+  "position": {
+    "x": 650,
+    "y": 230,
+    "z": 400,
+    "width": 610,
+    "height": 470,
+    "tabOrder": 400
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StageHistory"
+                    }
+                  },
+                  "Property": "Step"
+                }
+              },
+              "queryRef": "StageHistory.Step"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StageHistory"
+                    }
+                  },
+                  "Property": "From Status"
+                }
+              },
+              "queryRef": "StageHistory.From Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StageHistory"
+                    }
+                  },
+                  "Property": "To Status"
+                }
+              },
+              "queryRef": "StageHistory.To Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StageHistory"
+                    }
+                  },
+                  "Property": "Changed At"
+                }
+              },
+              "queryRef": "StageHistory.Changed At"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StageHistory"
+                    }
+                  },
+                  "Property": "Changed By Type"
+                }
+              },
+              "queryRef": "StageHistory.Changed By Type"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StageHistory"
+                    }
+                  },
+                  "Property": "Days In From Status"
+                }
+              },
+              "queryRef": "StageHistory.Days In From Status"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "StageHistory"
+                  }
+                },
+                "Property": "Step"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Stage history'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

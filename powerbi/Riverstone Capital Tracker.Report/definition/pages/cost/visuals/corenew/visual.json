@@ -1,0 +1,155 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "corenew",
+  "position": {
+    "x": 20,
+    "y": 465,
+    "z": 1200,
+    "width": 1240,
+    "height": 235,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Renewals"
+                    }
+                  },
+                  "Property": "Renewal ID"
+                }
+              },
+              "queryRef": "Renewals.Renewal ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Renewals"
+                    }
+                  },
+                  "Property": "Item"
+                }
+              },
+              "queryRef": "Renewals.Item"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Renewals"
+                    }
+                  },
+                  "Property": "Department"
+                }
+              },
+              "queryRef": "Renewals.Department"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Renewals"
+                    }
+                  },
+                  "Property": "Annual Cost"
+                }
+              },
+              "queryRef": "Renewals.Annual Cost"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Renewals"
+                    }
+                  },
+                  "Property": "Renewal Due Date"
+                }
+              },
+              "queryRef": "Renewals.Renewal Due Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Renewals"
+                    }
+                  },
+                  "Property": "Renewal Status"
+                }
+              },
+              "queryRef": "Renewals.Renewal Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Renewals"
+                    }
+                  },
+                  "Property": "Operating Budget Check"
+                }
+              },
+              "queryRef": "Renewals.Operating Budget Check"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Renewals"
+                  }
+                },
+                "Property": "Renewal Due Date"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Renewals paid from operating budgets'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,170 @@
+/// Biomed risk-scored assets issued each season.
+table BiomedRiskList
+	lineageTag: 3b9f41a2-28d0-5c93-9a91-3c40f60545ee
+
+	column 'Asset ID'
+		dataType: string
+		lineageTag: 17b0e41d-10b9-5eb0-8d3c-51de34ec1bea
+		summarizeBy: none
+		sourceColumn: Asset ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Season
+		dataType: string
+		lineageTag: ce605a5b-293f-524e-b389-84b0898938bd
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'List Issued'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 20297f23-1e77-54be-a74f-cc88d31d45a5
+		summarizeBy: none
+		sourceColumn: List Issued
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Site Code'
+		dataType: string
+		lineageTag: 87ae8181-b6a2-5bdb-89d4-084cf22663d1
+		summarizeBy: none
+		sourceColumn: Site Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Department
+		dataType: string
+		lineageTag: c43c21cf-37c7-5418-9f52-213f591e0677
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = Automatic
+
+	column Program
+		dataType: string
+		lineageTag: b67ecec5-0e79-5ad3-b071-2ffe25cb1c63
+		summarizeBy: none
+		sourceColumn: Program
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Device Type'
+		dataType: string
+		lineageTag: 6d83bc68-901a-5e4c-a37b-e796bb1a3439
+		summarizeBy: none
+		sourceColumn: Device Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Age Years'
+		dataType: int64
+		formatString: 0
+		lineageTag: 05f75f4d-cf28-59ea-ab1b-b771b78cffc8
+		summarizeBy: none
+		sourceColumn: Age Years
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Risk Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1037abdb-8345-57ca-9430-0e408a9e4b82
+		summarizeBy: none
+		sourceColumn: Risk Score
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Age Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: c4848cf0-3f73-5643-a3e8-ac63c667ea0a
+		summarizeBy: none
+		sourceColumn: Age Score
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Support Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: 31449b68-63e0-5c31-9cdd-1fa632e64ece
+		summarizeBy: none
+		sourceColumn: Support Score
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: fd4b45e3-5530-5a1a-b14c-db29f8e3b813
+		summarizeBy: none
+		sourceColumn: Total Score
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Replacement Cost'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: f991037f-f75e-569a-8560-75d78cf7f47d
+		summarizeBy: sum
+		sourceColumn: Replacement Cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column Recommended
+		dataType: string
+		lineageTag: 4953ce6e-0b36-5677-a52b-55c458d8e0fe
+		summarizeBy: none
+		sourceColumn: Recommended
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'PM Decision'
+		dataType: string
+		lineageTag: 9b108309-9d62-5d6f-ae63-98fc1886f5e3
+		summarizeBy: none
+		sourceColumn: PM Decision
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Linked Request ID'
+		dataType: string
+		lineageTag: fbb386b0-4116-5b70-98e9-d9c193339bd6
+		summarizeBy: none
+		sourceColumn: Linked Request ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Risk Band' =
+			SWITCH ( TRUE (),
+			    BiomedRiskList[Total Score] >= 80, "1 High",
+			    BiomedRiskList[Total Score] >= 60, "2 Medium",
+			    "3 Low" )
+		dataType: string
+		lineageTag: 3a7e0360-2b4b-51a7-a1fc-62adef217bac
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Has Request' = IF ( NOT ISBLANK ( BiomedRiskList[Linked Request ID] ), "Yes", "No" )
+		dataType: string
+		lineageTag: bea15484-22ef-5b53-a3d1-61379365bbe2
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition BiomedRiskList = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("biomed_risk_list"),
+				    Renamed = Table.RenameColumns(Source, {{"asset_id", "Asset ID"}, {"list_season", "Season"}, {"list_issued", "List Issued"}, {"site_code", "Site Code"}, {"department", "Department"}, {"program", "Program"}, {"device_type", "Device Type"}, {"age_years", "Age Years"}, {"risk_score", "Risk Score"}, {"age_score", "Age Score"}, {"support_score", "Support Score"}, {"total_score", "Total Score"}, {"replacement_cost", "Replacement Cost"}, {"recommended", "Recommended"}, {"pm_decision", "PM Decision"}, {"linked_request_id", "Linked Request ID"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Asset ID", type text}, {"Season", type text}, {"List Issued", type date}, {"Site Code", type text}, {"Department", type text}, {"Program", type text}, {"Device Type", type text}, {"Age Years", Int64.Type}, {"Risk Score", Int64.Type}, {"Age Score", Int64.Type}, {"Support Score", Int64.Type}, {"Total Score", Int64.Type}, {"Replacement Cost", type number}, {"Recommended", type text}, {"PM Decision", type text}, {"Linked Request ID", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

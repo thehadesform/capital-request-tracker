@@ -1,0 +1,87 @@
+/// Facilities estimate for requests that need space or utility work.
+table FacilitiesAssessments
+	lineageTag: 8fe608bf-b47a-56c4-a5e2-c27c0125a46e
+
+	column 'Request ID'
+		dataType: string
+		lineageTag: 96df1f17-fd99-5a5b-aac5-1b3631d6c811
+		summarizeBy: none
+		sourceColumn: Request ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Facilities Team'
+		dataType: string
+		lineageTag: f4a90669-f93c-5317-b588-35d23212c8ae
+		summarizeBy: none
+		sourceColumn: Facilities Team
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Work Type'
+		dataType: string
+		lineageTag: a30a967e-bd83-5169-a954-512c8f5eb27a
+		summarizeBy: none
+		sourceColumn: Work Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Requested Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: c9a7c688-3009-5715-bea6-8a15468a46cd
+		summarizeBy: none
+		sourceColumn: Requested Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Estimate
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 068c41be-17f8-5a8f-b181-9fa557a4b221
+		summarizeBy: sum
+		sourceColumn: Estimate
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quick Estimate'
+		dataType: string
+		lineageTag: 53f20988-60aa-5870-b20e-883c9ad0a471
+		summarizeBy: none
+		sourceColumn: Quick Estimate
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Completed Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 167fefac-600d-5f99-8013-f40213309387
+		summarizeBy: none
+		sourceColumn: Completed Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Days To Complete'
+		dataType: int64
+		formatString: 0
+		lineageTag: d755c06e-a6bd-5b94-8160-ddca2678e2b9
+		summarizeBy: none
+		sourceColumn: Days To Complete
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FacilitiesAssessments = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("facilities_assessments"),
+				    Renamed = Table.RenameColumns(Source, {{"request_id", "Request ID"}, {"facilities_team", "Facilities Team"}, {"work_type", "Work Type"}, {"requested_date", "Requested Date"}, {"estimate", "Estimate"}, {"quick_estimate", "Quick Estimate"}, {"completed_date", "Completed Date"}, {"days_to_complete", "Days To Complete"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Request ID", type text}, {"Facilities Team", type text}, {"Work Type", type text}, {"Requested Date", type date}, {"Estimate", type number}, {"Quick Estimate", type text}, {"Completed Date", type date}, {"Days To Complete", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

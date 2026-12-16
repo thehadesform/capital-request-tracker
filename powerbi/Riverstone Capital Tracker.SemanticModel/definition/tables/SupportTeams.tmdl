@@ -1,0 +1,48 @@
+/// The support teams that sign off requests, with their targets.
+table SupportTeams
+	lineageTag: 1f9f9af5-93cf-5049-a824-7211a949100e
+
+	column Team
+		dataType: string
+		lineageTag: 4913e9d6-c193-52d6-8b7d-f7a9a7049f67
+		summarizeBy: none
+		sourceColumn: Team
+
+		annotation SummarizationSetBy = Automatic
+
+	column Checks
+		dataType: string
+		lineageTag: d49064e0-e532-5d44-8028-a49dabedb33d
+		summarizeBy: none
+		sourceColumn: Checks
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Target Business Days'
+		dataType: int64
+		formatString: 0
+		lineageTag: 7d7acbe4-7e23-5453-9bd9-baf489677a29
+		summarizeBy: none
+		sourceColumn: Target Business Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Applies To'
+		dataType: string
+		lineageTag: bfbd83b7-e6e9-59b5-af76-7eb64866979e
+		summarizeBy: none
+		sourceColumn: Applies To
+
+		annotation SummarizationSetBy = Automatic
+
+	partition SupportTeams = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("support_teams"),
+				    Renamed = Table.RenameColumns(Source, {{"team", "Team"}, {"checks", "Checks"}, {"target_business_days", "Target Business Days"}, {"applies_to", "Applies To"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Team", type text}, {"Checks", type text}, {"Target Business Days", Int64.Type}, {"Applies To", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

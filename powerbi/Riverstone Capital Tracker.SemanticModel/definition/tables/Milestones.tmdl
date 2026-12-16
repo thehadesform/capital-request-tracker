@@ -1,0 +1,97 @@
+/// Season plan tasks.
+table Milestones
+	lineageTag: b2b5e662-4e41-5f2d-ac2d-70358b41c4af
+
+	column Season
+		dataType: string
+		lineageTag: 1a4e0ef2-5ee2-5809-988d-52b7120526f0
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Task ID'
+		dataType: string
+		lineageTag: 9ffa07ea-3786-5b76-abbc-4fa09f0f1d74
+		summarizeBy: none
+		sourceColumn: Task ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Phase
+		dataType: string
+		lineageTag: 07bdc2b8-131b-50d4-81ce-3841e42c3605
+		summarizeBy: none
+		sourceColumn: Phase
+
+		annotation SummarizationSetBy = Automatic
+
+	column Task
+		dataType: string
+		lineageTag: b86f0596-a687-5f36-ac38-d01d0e1c4bc7
+		summarizeBy: none
+		sourceColumn: Task
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Owner Role'
+		dataType: string
+		lineageTag: 47d244b2-d4c8-5542-9453-24a9b22b34f7
+		summarizeBy: none
+		sourceColumn: Owner Role
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Start Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: a98deecd-1d9d-5b0d-95f1-04b5fb8792da
+		summarizeBy: none
+		sourceColumn: Start Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Finish Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: d2582add-d621-52a1-b4ad-a412d0af4e98
+		summarizeBy: none
+		sourceColumn: Finish Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Forecast Finish Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: ae1443f9-51b1-5cf9-ae33-3a7e5840747b
+		summarizeBy: none
+		sourceColumn: Forecast Finish Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column '% Complete'
+		dataType: double
+		formatString: 0%
+		lineageTag: cbbbad3c-166d-56ce-82be-956ee7dbba22
+		summarizeBy: none
+		sourceColumn: % Complete
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Milestones = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("milestones"),
+				    Renamed = Table.RenameColumns(Source, {{"season", "Season"}, {"task_id", "Task ID"}, {"phase", "Phase"}, {"task", "Task"}, {"owner_role", "Owner Role"}, {"start_date", "Start Date"}, {"finish_date", "Finish Date"}, {"forecast_finish_date", "Forecast Finish Date"}, {"pct_complete", "% Complete"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Season", type text}, {"Task ID", type text}, {"Phase", type text}, {"Task", type text}, {"Owner Role", type text}, {"Start Date", type date}, {"Finish Date", type date}, {"Forecast Finish Date", type date}, {"% Complete", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,127 @@
+/// IT assessment for requests on the IT path.
+table ITAssessments
+	lineageTag: 58ddad2d-98e6-5339-926b-3e67434a7009
+
+	column 'Request ID'
+		dataType: string
+		lineageTag: 053c678e-6dbe-51bc-8a58-6e4661616a9a
+		summarizeBy: none
+		sourceColumn: Request ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Intake Ticket Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: fa731baa-e435-5842-89b8-1484c3cae8e8
+		summarizeBy: none
+		sourceColumn: Intake Ticket Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Os Fit'
+		dataType: string
+		lineageTag: ad50b037-0401-5dc1-8626-59b00c03b166
+		summarizeBy: none
+		sourceColumn: Os Fit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Network Drops'
+		dataType: string
+		lineageTag: e8a25c6e-1524-54e0-af60-653f6c5afad1
+		summarizeBy: none
+		sourceColumn: Network Drops
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Data Storage'
+		dataType: string
+		lineageTag: 452f1dc8-7c37-50e0-b3ad-3432a556e8ee
+		summarizeBy: none
+		sourceColumn: Data Storage
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Server Needs'
+		dataType: string
+		lineageTag: 0424846b-3dac-5483-aa12-fe84d82455ab
+		summarizeBy: none
+		sourceColumn: Server Needs
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Proposal Type'
+		dataType: string
+		lineageTag: cf3a9cb6-b6d5-5d2b-a276-ced0f3f23a67
+		summarizeBy: none
+		sourceColumn: Proposal Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IT Estimate'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 2c5fbcd3-95ee-5192-a6ec-52d477d67b6d
+		summarizeBy: sum
+		sourceColumn: IT Estimate
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Seed Funding Needed'
+		dataType: string
+		lineageTag: 090ad0a8-6f4f-55ea-98c4-39cf407609fe
+		summarizeBy: none
+		sourceColumn: Seed Funding Needed
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Privacy Review'
+		dataType: string
+		lineageTag: d4939a67-14a6-5490-a3ab-dc6ad603c359
+		summarizeBy: none
+		sourceColumn: Privacy Review
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Security Review'
+		dataType: string
+		lineageTag: e53633c8-d67a-5c36-8342-38a0a8c68375
+		summarizeBy: none
+		sourceColumn: Security Review
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Completed Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: cd5c55ac-11bc-5b22-b833-62c52b2df30a
+		summarizeBy: none
+		sourceColumn: Completed Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Days To Complete'
+		dataType: int64
+		formatString: 0
+		lineageTag: ec91aa2c-2ae3-52c4-93d2-bd4e4008c7aa
+		summarizeBy: none
+		sourceColumn: Days To Complete
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ITAssessments = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("it_assessments"),
+				    Renamed = Table.RenameColumns(Source, {{"request_id", "Request ID"}, {"intake_ticket_date", "Intake Ticket Date"}, {"os_fit", "Os Fit"}, {"network_drops", "Network Drops"}, {"data_storage", "Data Storage"}, {"server_needs", "Server Needs"}, {"proposal_type", "Proposal Type"}, {"it_estimate", "IT Estimate"}, {"seed_funding_needed", "Seed Funding Needed"}, {"privacy_review", "Privacy Review"}, {"security_review", "Security Review"}, {"completed_date", "Completed Date"}, {"days_to_complete", "Days To Complete"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Request ID", type text}, {"Intake Ticket Date", type date}, {"Os Fit", type text}, {"Network Drops", type text}, {"Data Storage", type text}, {"Server Needs", type text}, {"Proposal Type", type text}, {"IT Estimate", type number}, {"Seed Funding Needed", type text}, {"Privacy Review", type text}, {"Security Review", type text}, {"Completed Date", type date}, {"Days To Complete", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

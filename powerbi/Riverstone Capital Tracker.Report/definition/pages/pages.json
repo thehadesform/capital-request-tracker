@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "overview",
+    "intake",
+    "pipeline",
+    "approvals",
+    "dependencies",
+    "biomed",
+    "funding",
+    "cost",
+    "procurement",
+    "savings",
+    "workload",
+    "whatif",
+    "detail",
+    "sitetip"
+  ],
+  "activePageName": "overview"
+}

@@ -1,0 +1,578 @@
+/// One row per capital request: the request list.
+table Requests
+	lineageTag: 527573a2-6223-5222-a314-bed267bd8605
+
+	column 'Request ID'
+		dataType: string
+		lineageTag: 0d1ba1c4-469c-5f96-9fd3-4dfaa99429d5
+		summarizeBy: none
+		sourceColumn: Request ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Season
+		dataType: string
+		lineageTag: afc282fe-330d-588b-9702-e9a3d12e044c
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Season Index'
+		dataType: int64
+		formatString: 0
+		lineageTag: 718d2c18-fd01-5da9-ba02-edf95d8ade2c
+		summarizeBy: none
+		sourceColumn: Season Index
+
+		annotation SummarizationSetBy = Automatic
+
+	column Stream
+		dataType: string
+		lineageTag: dfd0c9fd-e764-5c37-a7f4-af42ee98310c
+		summarizeBy: none
+		sourceColumn: Stream
+
+		annotation SummarizationSetBy = Automatic
+
+	column Title
+		dataType: string
+		lineageTag: 127bfb07-5be1-5d37-8a5e-2317e5a6f152
+		summarizeBy: none
+		sourceColumn: Title
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Site Code'
+		dataType: string
+		lineageTag: 38207c32-7d95-541b-b34c-74cb85279095
+		summarizeBy: none
+		sourceColumn: Site Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Building
+		dataType: string
+		lineageTag: 4b0c534a-5e67-5258-896c-873173fa4fd3
+		summarizeBy: none
+		sourceColumn: Building
+
+		annotation SummarizationSetBy = Automatic
+
+	column Department
+		dataType: string
+		lineageTag: f2b4fe28-c767-57de-990f-4700cbe8da7d
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = Automatic
+
+	column Program
+		dataType: string
+		lineageTag: 05b372ac-6313-52f5-b85c-c0a465602fad
+		summarizeBy: none
+		sourceColumn: Program
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Device Type'
+		dataType: string
+		lineageTag: 680e33ab-3965-55eb-8b86-9f163f5d9771
+		summarizeBy: none
+		sourceColumn: Device Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Vendor
+		dataType: string
+		lineageTag: 60834c1e-9711-5a5c-bbf2-2aa2ff3063d6
+		summarizeBy: none
+		sourceColumn: Vendor
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Need Type'
+		dataType: string
+		lineageTag: 85793a7e-2868-5a1c-9a63-ab62f560a7f5
+		summarizeBy: none
+		sourceColumn: Need Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 3596b064-3354-57ad-903c-5ba87cdd6811
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 5fe9fef9-186a-59c4-8289-9597e435490c
+		summarizeBy: none
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit Price'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 04a3fb5b-3a19-5588-adcb-360bb009b54b
+		summarizeBy: sum
+		sourceColumn: Unit Price
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Equipment Cost'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: d12f83a8-3607-5e03-98b9-d212f5231878
+		summarizeBy: sum
+		sourceColumn: Equipment Cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IT Cost'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: f135acab-2329-506a-959c-80595471bb55
+		summarizeBy: sum
+		sourceColumn: IT Cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Facilities Cost'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 5ade4929-d42b-5d4e-8fee-032e516727ff
+		summarizeBy: sum
+		sourceColumn: Facilities Cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Service Agreement Cost'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: cc939884-2e53-5c97-af5c-152f43ed2f40
+		summarizeBy: sum
+		sourceColumn: Service Agreement Cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Service Years'
+		dataType: int64
+		formatString: 0
+		lineageTag: a0988422-ad91-5a74-81c2-b95ecd0448e6
+		summarizeBy: none
+		sourceColumn: Service Years
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contingency
+		dataType: double
+		formatString: \$#,0
+		lineageTag: eb46172a-8f13-58f3-8a08-7a2d8235b658
+		summarizeBy: sum
+		sourceColumn: Contingency
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total Cost'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 2efe4b11-8fbe-55f5-9504-75e074852baf
+		summarizeBy: sum
+		sourceColumn: Total Cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Annual Opex'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 5588d5ce-778d-5304-9dbf-b18372b2d492
+		summarizeBy: sum
+		sourceColumn: Annual Opex
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Opex Type'
+		dataType: string
+		lineageTag: 16411578-3078-58cf-8ee1-5c391e0611e7
+		summarizeBy: none
+		sourceColumn: Opex Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Year 1 Consumables'
+		dataType: string
+		lineageTag: 05a01017-598a-54d3-adbc-d316670d3e4f
+		summarizeBy: none
+		sourceColumn: Year 1 Consumables
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Is Imaging'
+		dataType: string
+		lineageTag: 76694e35-67d9-5151-9305-80c00415ebc0
+		summarizeBy: none
+		sourceColumn: Is Imaging
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IT Path'
+		dataType: string
+		lineageTag: d6be65bf-63a1-5939-953a-1c5565049c0e
+		summarizeBy: none
+		sourceColumn: IT Path
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Facilities Path'
+		dataType: string
+		lineageTag: 1939f95d-35a7-578d-8817-8ddce74e74f6
+		summarizeBy: none
+		sourceColumn: Facilities Path
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Trial Type'
+		dataType: string
+		lineageTag: 6a3efb6e-07d8-59ef-ba1d-31970d4e3fb4
+		summarizeBy: none
+		sourceColumn: Trial Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Trial Status'
+		dataType: string
+		lineageTag: c3dd2020-6870-55f9-8a78-2c88f4ba1812
+		summarizeBy: none
+		sourceColumn: Trial Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Shared Fleet'
+		dataType: string
+		lineageTag: 60767aa4-6c6d-5e33-abb0-2a0def4841de
+		summarizeBy: none
+		sourceColumn: Shared Fleet
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fast Track'
+		dataType: string
+		lineageTag: eeb7684c-140c-58d2-a8bc-4308a3a17057
+		summarizeBy: none
+		sourceColumn: Fast Track
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Has Final Quote'
+		dataType: string
+		lineageTag: d16ebac2-c19f-5713-a0f8-fcd7824d7103
+		summarizeBy: none
+		sourceColumn: Has Final Quote
+
+		annotation SummarizationSetBy = Automatic
+
+	column Requestor
+		dataType: string
+		lineageTag: cc81b83f-bc6f-51b5-9fa1-b56201c3af1e
+		summarizeBy: none
+		sourceColumn: Requestor
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Program Manager'
+		dataType: string
+		lineageTag: 4c9da71b-d473-57ad-8c47-95aeb53b4337
+		summarizeBy: none
+		sourceColumn: Program Manager
+
+		annotation SummarizationSetBy = Automatic
+
+	column Coordinator
+		dataType: string
+		lineageTag: 1ceba2ef-2c66-5d9b-9b5a-b2d8cf4c6178
+		summarizeBy: none
+		sourceColumn: Coordinator
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Submitted Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 8db25185-9835-52c7-af8f-203d9650fe9c
+		summarizeBy: none
+		sourceColumn: Submitted Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Status
+		dataType: string
+		lineageTag: a4e1383f-38f6-502d-9c1d-28e2ea9ba10e
+		summarizeBy: none
+		sourceColumn: Status
+		sortByColumn: 'Status Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Status Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 45d9e919-6bc1-5201-999f-a97c3704d58f
+		summarizeBy: none
+		sourceColumn: Status Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Approved Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 7113af1f-4ee5-5994-926d-95442fe7d74b
+		summarizeBy: none
+		sourceColumn: Approved Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Hold Reason'
+		dataType: string
+		lineageTag: 9ce032c5-bde9-5c0a-a18d-9c5ac7322ee4
+		summarizeBy: none
+		sourceColumn: Hold Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Days Open'
+		dataType: int64
+		formatString: 0
+		lineageTag: c29c2f96-3050-55fe-8973-bc0f2b7143e1
+		summarizeBy: none
+		sourceColumn: Days Open
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Days In Status'
+		dataType: int64
+		formatString: 0
+		lineageTag: 352ce11d-9a33-5055-848f-1d4321a213e7
+		summarizeBy: none
+		sourceColumn: Days In Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Vetting %'
+		dataType: double
+		formatString: 0%
+		lineageTag: a1d65bb6-31d1-57a3-9afa-b7b8c932049f
+		summarizeBy: none
+		sourceColumn: Vetting %
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Support Approvals'
+		dataType: int64
+		formatString: 0
+		lineageTag: f0d1ac72-d70b-530b-88e9-a38b8ea988ca
+		summarizeBy: none
+		sourceColumn: Support Approvals
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SLA Status'
+		dataType: string
+		lineageTag: 36051fe0-58dc-557a-afbf-1ca57d5c12b1
+		summarizeBy: none
+		sourceColumn: SLA Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Late In Stage'
+		dataType: string
+		lineageTag: 8cfa77fa-3868-593c-bdb0-026ef26898b7
+		summarizeBy: none
+		sourceColumn: Late In Stage
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Priority Rank'
+		dataType: int64
+		formatString: 0
+		lineageTag: 22a26fed-36a8-53fe-a1bb-c6cce5dcbd74
+		summarizeBy: none
+		sourceColumn: Priority Rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Program Rank'
+		dataType: int64
+		formatString: 0
+		lineageTag: e581eea4-3ecd-5faa-91f0-01187223008b
+		summarizeBy: none
+		sourceColumn: Program Rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prioritization Outcome'
+		dataType: string
+		lineageTag: 80ca9148-aa05-598c-8ce4-1eb9d5a9cfab
+		summarizeBy: none
+		sourceColumn: Prioritization Outcome
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Funding Status'
+		dataType: string
+		lineageTag: 99d46747-f8d2-5571-8905-f9308cdf46af
+		summarizeBy: none
+		sourceColumn: Funding Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Funding Source'
+		dataType: string
+		lineageTag: b0f16eee-a68e-5fb2-ae76-838f8f4b9023
+		summarizeBy: none
+		sourceColumn: Funding Source
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Funded Amount'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 6cb4d7dc-b14f-5835-aefd-9231fe1575f1
+		summarizeBy: sum
+		sourceColumn: Funded Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Deferral Reason'
+		dataType: string
+		lineageTag: 4e38eeb4-5a04-5178-b3ec-8a1e0c2b8847
+		summarizeBy: none
+		sourceColumn: Deferral Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Procurement Stage'
+		dataType: string
+		lineageTag: b5ee06bf-d084-5f7f-b480-accda991e379
+		summarizeBy: none
+		sourceColumn: Procurement Stage
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Carried From ID'
+		dataType: string
+		lineageTag: dbbd66d0-14ca-56f7-bb29-5cca9c7c63d2
+		summarizeBy: none
+		sourceColumn: Carried From ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Carry Forward Count'
+		dataType: int64
+		formatString: 0
+		lineageTag: e480b5f8-3054-5217-87ac-58d8bbb5959d
+		summarizeBy: none
+		sourceColumn: Carry Forward Count
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Biomed Asset ID'
+		dataType: string
+		lineageTag: a4ed80ba-02c9-5f0d-992b-f5b36b21598d
+		summarizeBy: none
+		sourceColumn: Biomed Asset ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Effort Hours'
+		dataType: int64
+		formatString: 0
+		lineageTag: f58e96f5-e0ea-5239-9a24-8bae327059ec
+		summarizeBy: none
+		sourceColumn: Effort Hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Status Order' =
+			SWITCH ( Requests[Status],
+			    "Not Started", 1, "Pending- Request Initiation", 2, "Completed- Request Initiation", 3,
+			    "Pending- Clinical", 4, "Approved- Clinical", 5, "Vendor Engagement", 6,
+			    "Pending- Vendor Engagement", 7, "Completed- Vendor Engagement", 8,
+			    "Pending- Support Services", 9, "Approved- Support Services", 10,
+			    "Pending- Senior Leadership", 11, "Approved- Senior Leadership", 12,
+			    "On Hold", 13, "Cancelled", 14, 99 )
+		dataType: int64
+		formatString: 0
+		lineageTag: 5393de7d-26d8-5c01-b571-898c6f3a558c
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Stage =
+			SWITCH ( TRUE (),
+			    Requests[Status] = "On Hold", "On hold",
+			    Requests[Status] = "Cancelled", "Cancelled",
+			    Requests[Status] = "Approved- Senior Leadership", "Approved",
+			    CONTAINSSTRING ( Requests[Status], "Senior Leadership" ), "5 Senior Leadership",
+			    CONTAINSSTRING ( Requests[Status], "Support Services" ), "4 Support Services",
+			    CONTAINSSTRING ( Requests[Status], "Vendor" ), "3 Vendor Engagement",
+			    CONTAINSSTRING ( Requests[Status], "Clinical" ), "2 Clinical",
+			    "1 Request Initiation" )
+		dataType: string
+		lineageTag: d54c3cc3-8185-585b-a028-78370c79a2c6
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Band' =
+			SWITCH ( TRUE (),
+			    Requests[Total Cost] < 10000, "1 Under $10K",
+			    Requests[Total Cost] < 100000, "2 $10K to $100K",
+			    Requests[Total Cost] < 500000, "3 $100K to $500K",
+			    Requests[Total Cost] < 1000000, "4 $500K to $1M",
+			    "5 $1M and up" )
+		dataType: string
+		lineageTag: ae5214a4-d307-57c9-b535-df8023a540f5
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Days To Approve' =
+			IF ( NOT ISBLANK ( Requests[Approved Date] ),
+			    DATEDIFF ( Requests[Submitted Date], Requests[Approved Date], DAY ) )
+		dataType: int64
+		formatString: #,0
+		lineageTag: a799d0bf-aefe-58df-8864-e700555e9d4d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Is Carry Forward' = IF ( Requests[Carry Forward Count] > 0, "Yes", "No" )
+		dataType: string
+		lineageTag: a1440255-f762-5eb1-9885-d898daa3462e
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Requests = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("requests"),
+				    Renamed = Table.RenameColumns(Source, {{"request_id", "Request ID"}, {"season", "Season"}, {"season_index", "Season Index"}, {"stream", "Stream"}, {"title", "Title"}, {"site_code", "Site Code"}, {"building", "Building"}, {"department", "Department"}, {"program", "Program"}, {"device_type", "Device Type"}, {"vendor", "Vendor"}, {"need_type", "Need Type"}, {"category", "Category"}, {"quantity", "Quantity"}, {"unit_price", "Unit Price"}, {"equipment_cost", "Equipment Cost"}, {"it_cost", "IT Cost"}, {"facilities_cost", "Facilities Cost"}, {"service_agreement_cost", "Service Agreement Cost"}, {"service_years", "Service Years"}, {"contingency", "Contingency"}, {"total_cost", "Total Cost"}, {"annual_opex", "Annual Opex"}, {"opex_type", "Opex Type"}, {"year1_consumables", "Year 1 Consumables"}, {"is_imaging", "Is Imaging"}, {"it_path", "IT Path"}, {"facilities_path", "Facilities Path"}, {"trial_type", "Trial Type"}, {"trial_status", "Trial Status"}, {"shared_fleet", "Shared Fleet"}, {"fast_track", "Fast Track"}, {"has_final_quote", "Has Final Quote"}, {"requestor", "Requestor"}, {"program_manager", "Program Manager"}, {"coordinator", "Coordinator"}, {"submitted_date", "Submitted Date"}, {"status", "Status"}, {"status_date", "Status Date"}, {"approved_date", "Approved Date"}, {"hold_reason", "Hold Reason"}, {"days_open", "Days Open"}, {"days_in_status", "Days In Status"}, {"vetting_pct", "Vetting %"}, {"support_approvals", "Support Approvals"}, {"sla_status", "SLA Status"}, {"late_in_stage", "Late In Stage"}, {"priority_rank", "Priority Rank"}, {"program_rank", "Program Rank"}, {"prioritization_outcome", "Prioritization Outcome"}, {"funding_status", "Funding Status"}, {"funding_source", "Funding Source"}, {"funded_amount", "Funded Amount"}, {"deferral_reason", "Deferral Reason"}, {"procurement_stage", "Procurement Stage"}, {"carried_from_id", "Carried From ID"}, {"carry_forward_count", "Carry Forward Count"}, {"biomed_asset_id", "Biomed Asset ID"}, {"effort_hours", "Effort Hours"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Request ID", type text}, {"Season", type text}, {"Season Index", Int64.Type}, {"Stream", type text}, {"Title", type text}, {"Site Code", type text}, {"Building", type text}, {"Department", type text}, {"Program", type text}, {"Device Type", type text}, {"Vendor", type text}, {"Need Type", type text}, {"Category", type text}, {"Quantity", Int64.Type}, {"Unit Price", type number}, {"Equipment Cost", type number}, {"IT Cost", type number}, {"Facilities Cost", type number}, {"Service Agreement Cost", type number}, {"Service Years", Int64.Type}, {"Contingency", type number}, {"Total Cost", type number}, {"Annual Opex", type number}, {"Opex Type", type text}, {"Year 1 Consumables", type text}, {"Is Imaging", type text}, {"IT Path", type text}, {"Facilities Path", type text}, {"Trial Type", type text}, {"Trial Status", type text}, {"Shared Fleet", type text}, {"Fast Track", type text}, {"Has Final Quote", type text}, {"Requestor", type text}, {"Program Manager", type text}, {"Coordinator", type text}, {"Submitted Date", type date}, {"Status", type text}, {"Status Date", type date}, {"Approved Date", type date}, {"Hold Reason", type text}, {"Days Open", Int64.Type}, {"Days In Status", Int64.Type}, {"Vetting %", type number}, {"Support Approvals", Int64.Type}, {"SLA Status", type text}, {"Late In Stage", type text}, {"Priority Rank", Int64.Type}, {"Program Rank", Int64.Type}, {"Prioritization Outcome", type text}, {"Funding Status", type text}, {"Funding Source", type text}, {"Funded Amount", type number}, {"Deferral Reason", type text}, {"Procurement Stage", type text}, {"Carried From ID", type text}, {"Carry Forward Count", Int64.Type}, {"Biomed Asset ID", type text}, {"Effort Hours", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

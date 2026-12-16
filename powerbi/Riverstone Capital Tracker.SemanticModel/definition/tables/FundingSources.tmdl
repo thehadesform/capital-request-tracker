@@ -1,0 +1,82 @@
+/// Funding sources, rules and season envelopes.
+table FundingSources
+	lineageTag: 2ea6e943-b0b9-5b7b-88cc-74a52c2dd91b
+
+	column 'Funding Source'
+		dataType: string
+		lineageTag: e184601b-04a3-596b-b121-a9561f77db5d
+		summarizeBy: none
+		sourceColumn: Funding Source
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Source Type'
+		dataType: string
+		lineageTag: dc491a0a-9bb4-5a28-95a0-6e1491525cf0
+		summarizeBy: none
+		sourceColumn: Source Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Guaranteed
+		dataType: string
+		lineageTag: 6d897f50-d1fb-5fe8-855d-03e9a2ae185d
+		summarizeBy: none
+		sourceColumn: Guaranteed
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Spend By March 31'
+		dataType: string
+		lineageTag: 55dbdcbd-f44f-595d-913d-fc04350f4bb9
+		summarizeBy: none
+		sourceColumn: Spend By March 31
+
+		annotation SummarizationSetBy = Automatic
+
+	column Rule
+		dataType: string
+		lineageTag: 899e2037-1cf3-58ce-ab7a-414b3bec480b
+		summarizeBy: none
+		sourceColumn: Rule
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Envelope FY2024-25'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: a39e540f-c747-583b-bec7-cf6e95c817b5
+		summarizeBy: sum
+		sourceColumn: Envelope FY2024-25
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Envelope FY2025-26'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 65d782ff-f093-56b1-b337-1c994d27be3c
+		summarizeBy: sum
+		sourceColumn: Envelope FY2025-26
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Envelope FY2026-27'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 34725bfc-9fd2-5bd7-aea2-622416a9335f
+		summarizeBy: sum
+		sourceColumn: Envelope FY2026-27
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FundingSources = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("funding_sources"),
+				    Renamed = Table.RenameColumns(Source, {{"funding_source", "Funding Source"}, {"source_type", "Source Type"}, {"guaranteed", "Guaranteed"}, {"spend_by_march_31", "Spend By March 31"}, {"rule", "Rule"}, {"envelope_fy2024_25", "Envelope FY2024-25"}, {"envelope_fy2025_26", "Envelope FY2025-26"}, {"envelope_fy2026_27", "Envelope FY2026-27"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Funding Source", type text}, {"Source Type", type text}, {"Guaranteed", type text}, {"Spend By March 31", type text}, {"Rule", type text}, {"Envelope FY2024-25", type number}, {"Envelope FY2025-26", type number}, {"Envelope FY2026-27", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

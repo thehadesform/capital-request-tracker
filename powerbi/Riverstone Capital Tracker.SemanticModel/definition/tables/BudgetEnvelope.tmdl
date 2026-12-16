@@ -1,0 +1,23 @@
+/// What-if parameter: a budget from $5M to $45M in $500K steps.
+table BudgetEnvelope
+	lineageTag: 794b7e30-c8a3-5101-850f-fe4df34aaabe
+
+	column 'Budget Envelope'
+		dataType: double
+		isNameInferred
+		formatString: \$#,0
+		lineageTag: ae9fb295-2b2f-5301-925b-f1c7fdd47b8d
+		summarizeBy: none
+		sourceColumn: [Budget Envelope]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition BudgetEnvelope = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS (
+				    GENERATESERIES ( 5000000, 45000000, 500000 ),
+				    "Budget Envelope", [Value]
+				)
+
+	annotation PBI_Id = ef1835276f13528fa813bba07b5a4405

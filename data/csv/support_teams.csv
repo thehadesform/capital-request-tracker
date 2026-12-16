@@ -1,0 +1,9 @@
+team,checks,target_business_days,applies_to
+Biomed,"Service model, install, maintenance, warranty, training",10,All requests
+Clinical Technology,"Operating system, network drops, storage, servers",15,All requests
+Regional Digital Health,"Interfaces, records systems, hosting, privacy and security",20,All requests
+Facilities,"Space, power, utilities, mounting, structure",15,All requests
+Infection Prevention,Cleaning with approved hospital products,5,All requests
+Sterile Processing,Reprocessing of items that enter the body,7,All requests
+Equipment Depot,"Asset tagging, storage, loaner stock",5,All requests
+Imaging Biomed,Imaging review and imaging system link,10,Imaging requests only

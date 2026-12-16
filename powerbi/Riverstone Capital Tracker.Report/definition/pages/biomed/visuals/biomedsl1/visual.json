@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "biomedsl1",
+  "position": {
+    "x": 925,
+    "y": 10,
+    "z": 300,
+    "width": 315,
+    "height": 75,
+    "tabOrder": 300
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "BiomedRiskList"
+                    }
+                  },
+                  "Property": "Program"
+                }
+              },
+              "queryRef": "BiomedRiskList.Program"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

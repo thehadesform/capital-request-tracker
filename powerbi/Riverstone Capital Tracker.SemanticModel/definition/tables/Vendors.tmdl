@@ -1,0 +1,39 @@
+/// Fictional vendors.
+table Vendors
+	lineageTag: f7d0d044-fdf2-5ed1-99cd-4368cb891814
+
+	column Vendor
+		dataType: string
+		lineageTag: 7440c831-7ea1-56f8-bc47-ed0f5066e252
+		summarizeBy: none
+		sourceColumn: Vendor
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: 01f25e79-0a24-577e-a2f3-9143ed3d77ac
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Contract Status'
+		dataType: string
+		lineageTag: 2d7c2bae-1010-55f5-a1f0-e1206317eae9
+		summarizeBy: none
+		sourceColumn: Contract Status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Vendors = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("vendors"),
+				    Renamed = Table.RenameColumns(Source, {{"vendor", "Vendor"}, {"country", "Country"}, {"contract_status", "Contract Status"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Vendor", type text}, {"Country", type text}, {"Contract Status", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

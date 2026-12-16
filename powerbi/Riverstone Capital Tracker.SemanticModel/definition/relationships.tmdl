@@ -1,0 +1,101 @@
+relationship 46f56692-2799-5160-a78b-2cdd188938b6
+	fromColumn: Requests.'Site Code'
+	toColumn: Sites.'Site Code'
+
+relationship fb34d384-ab04-569a-b4ab-ebe9a5ed6bda
+	fromColumn: Requests.Department
+	toColumn: Departments.Department
+
+relationship 63ac64a1-5e11-524b-96f6-e5d18d42c77e
+	fromColumn: Requests.Program
+	toColumn: Programs.Program
+
+relationship 4b2e71de-9487-5f70-9968-f4de049d5e0f
+	fromColumn: Requests.Coordinator
+	toColumn: People.Person
+
+relationship 79a15fbd-dd34-548c-b0a0-22553dcc145f
+	fromColumn: Requests.Vendor
+	toColumn: Vendors.Vendor
+
+relationship 07f8e4ef-ab74-552a-9422-b7f8a4dd8bb2
+	fromColumn: Requests.Season
+	toColumn: Seasons.Season
+
+relationship 6573b804-010a-5549-8ebb-211a9a6b11e5
+	fromColumn: Requests.'Submitted Date'
+	toColumn: Date.Date
+
+relationship 7cdd21a0-c7ba-570b-84e5-6056f0fa1537
+	isActive: false
+	fromColumn: Requests.'Approved Date'
+	toColumn: Date.Date
+
+relationship 8d799343-f7fe-508f-b531-f8882ea438b5
+	fromColumn: StageHistory.'Request ID'
+	toColumn: Requests.'Request ID'
+
+relationship cf4f51e8-4f41-5c0e-8a45-5e8663d090e0
+	fromColumn: Approvals.'Request ID'
+	toColumn: Requests.'Request ID'
+
+relationship ef97757b-6447-5ffe-a388-545f3fc75434
+	fromColumn: Approvals.Team
+	toColumn: SupportTeams.Team
+
+relationship 9d473feb-e14e-5471-9899-8de88d8280da
+	fromColumn: Checklist.'Request ID'
+	toColumn: Requests.'Request ID'
+
+relationship db0888c8-5bf5-572c-b1ff-a16d1c63c64d
+	fromColumn: ITAssessments.'Request ID'
+	toColumn: Requests.'Request ID'
+
+relationship 85532c4a-87c2-53e0-a8c9-7b1cb8339c01
+	fromColumn: FacilitiesAssessments.'Request ID'
+	toColumn: Requests.'Request ID'
+
+relationship 1f418a57-6899-5f3c-81a8-a9e3177d1174
+	fromColumn: FundingDecisions.'Request ID'
+	toColumn: Requests.'Request ID'
+
+relationship 6190ee25-ebda-5c00-b08c-ba7f3c2e6d94
+	fromColumn: FundingDecisions.'Funding Source'
+	toColumn: FundingSources.'Funding Source'
+
+relationship fd0ffd50-4e90-5ea9-9c14-fdbe0904a4f6
+	fromColumn: Procurement.'Request ID'
+	toColumn: Requests.'Request ID'
+
+relationship dd827a06-407c-538e-8754-251dde4d6077
+	isActive: false
+	fromColumn: Procurement.'PO Date'
+	toColumn: Date.Date
+
+relationship abb2c436-ff10-51a3-8d6b-7f959152134a
+	fromColumn: BiomedRiskList.'Site Code'
+	toColumn: Sites.'Site Code'
+
+relationship e2b69262-5be1-5e41-85ba-8479721fde45
+	fromColumn: BiomedRiskList.Department
+	toColumn: Departments.Department
+
+relationship 415cf006-fe5a-5bd5-95b0-774508fc4b76
+	fromColumn: BiomedRiskList.Season
+	toColumn: Seasons.Season
+
+relationship b35588bd-4d41-57b6-986b-d571ae5b9cba
+	fromColumn: Renewals.'Site Code'
+	toColumn: Sites.'Site Code'
+
+relationship 1f7265dd-89cc-5c50-b069-ce06b8fb7b0c
+	fromColumn: Renewals.Department
+	toColumn: Departments.Department
+
+relationship a498504e-9cd4-5b89-b47a-581c579c83d0
+	fromColumn: Milestones.Season
+	toColumn: Seasons.Season
+
+relationship 55feec76-da9b-55bb-b532-1e7828215933
+	fromColumn: Snapshots.Season
+	toColumn: Seasons.Season

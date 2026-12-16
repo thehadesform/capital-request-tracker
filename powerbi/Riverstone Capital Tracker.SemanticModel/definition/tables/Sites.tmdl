@@ -1,0 +1,39 @@
+/// Riverstone Health Network sites.
+table Sites
+	lineageTag: c779797e-2f13-5b2f-a229-d872c3cd1e20
+
+	column 'Site Code'
+		dataType: string
+		lineageTag: 9b0797ad-69a0-5e95-8bb4-a82fd8779f0c
+		summarizeBy: none
+		sourceColumn: Site Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Site Name'
+		dataType: string
+		lineageTag: 88ee5c66-2f32-537e-ac27-04627684a560
+		summarizeBy: none
+		sourceColumn: Site Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Site Type'
+		dataType: string
+		lineageTag: be59f6cd-7cbc-5f76-8bcc-d0ba0f58ad9d
+		summarizeBy: none
+		sourceColumn: Site Type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Sites = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("sites"),
+				    Renamed = Table.RenameColumns(Source, {{"site_code", "Site Code"}, {"site_name", "Site Name"}, {"site_type", "Site Type"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Site Code", type text}, {"Site Name", type text}, {"Site Type", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

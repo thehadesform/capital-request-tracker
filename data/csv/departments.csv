@@ -1,0 +1,25 @@
+department,program
+Operating Rooms,Surgical Services
+Day Surgery,Surgical Services
+Anesthesia,Surgical Services
+Sterile Core,Surgical Services
+Adult ICU,Critical Care
+Pediatric ICU,Critical Care
+Neonatal ICU,Critical Care
+Emergency,Emergency and Trauma
+Trauma Bay,Emergency and Trauma
+Radiology,Medical Imaging
+Ultrasound,Medical Imaging
+Nuclear Medicine,Medical Imaging
+Cardiology,Medicine
+Respiratory Therapy,Medicine
+Medical Inpatients,Medicine
+Labour and Delivery,Women and Newborn
+Antepartum and Postpartum,Women and Newborn
+Pediatric Medicine,Pediatrics
+Pediatric Clinics,Pediatrics
+Rehabilitation,Rehab and Community
+Mental Health,Rehab and Community
+Ambulatory Clinics,Rehab and Community
+Laboratory,Diagnostics
+Pathology,Diagnostics

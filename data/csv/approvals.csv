@@ -1,0 +1,2287 @@
+request_id,team,requested_date,response_date,response,target_business_days,turnaround_business_days,within_target
+CR-1059,Biomed,2023-06-21,2023-06-29,Approve,10,6,Yes
+CR-1059,Clinical Technology,2023-06-21,2023-07-10,Approve,15,13,Yes
+CR-1059,Regional Digital Health,2023-06-21,2023-07-12,Approve,20,15,Yes
+CR-1059,Facilities,2023-06-21,2023-06-29,Approve,15,6,Yes
+CR-1059,Infection Prevention,2023-06-21,2023-06-26,Approve,5,3,Yes
+CR-1059,Sterile Processing,2023-06-21,2023-06-29,Approve,7,6,Yes
+CR-1059,Equipment Depot,2023-06-21,2023-06-26,Approve,5,3,Yes
+CR-1073,Biomed,2023-06-05,2023-06-21,Approve,10,12,No
+CR-1073,Clinical Technology,2023-06-05,2023-06-15,Approve,15,8,Yes
+CR-1073,Regional Digital Health,2023-06-05,2023-07-26,Approve,20,37,No
+CR-1073,Facilities,2023-06-05,2023-06-26,Approve,15,15,Yes
+CR-1073,Infection Prevention,2023-06-05,2023-06-07,Approve,5,2,Yes
+CR-1073,Sterile Processing,2023-06-05,2023-06-13,Approve,7,6,Yes
+CR-1073,Equipment Depot,2023-06-05,2023-06-16,Approve,5,9,No
+CR-1136,Biomed,2023-06-09,2023-06-26,Approve,10,11,No
+CR-1136,Clinical Technology,2023-06-09,2023-06-23,Approve,15,10,Yes
+CR-1136,Regional Digital Health,2023-06-09,2023-08-24,Approve,20,54,No
+CR-1136,Facilities,2023-06-09,2023-08-09,Approve,15,43,No
+CR-1136,Infection Prevention,2023-06-09,2023-06-13,Approve,5,2,Yes
+CR-1136,Sterile Processing,2023-06-09,2023-06-13,Approve,7,2,Yes
+CR-1136,Equipment Depot,2023-06-09,2023-06-14,Approve,5,3,Yes
+CR-1148,Biomed,2023-06-02,2023-06-09,Approve,10,5,Yes
+CR-1148,Clinical Technology,2023-06-02,2023-07-21,Approve,15,35,No
+CR-1148,Regional Digital Health,2023-06-02,2023-06-30,Approve,20,20,Yes
+CR-1148,Facilities,2023-06-02,2023-06-15,Approve,15,9,Yes
+CR-1148,Infection Prevention,2023-06-02,2023-06-08,Approve,5,4,Yes
+CR-1148,Sterile Processing,2023-06-02,2023-06-14,Approve,7,8,No
+CR-1148,Equipment Depot,2023-06-02,2023-06-07,Approve,5,3,Yes
+CR-1106,Biomed,2023-05-15,2023-06-09,Approve,10,19,No
+CR-1106,Clinical Technology,2023-05-15,2023-07-10,Approve,15,40,No
+CR-1106,Regional Digital Health,2023-05-15,2023-06-29,Approve,20,33,No
+CR-1106,Facilities,2023-05-15,2023-06-23,Approve,15,29,No
+CR-1106,Infection Prevention,2023-05-15,2023-05-19,Approve,5,4,Yes
+CR-1106,Sterile Processing,2023-05-15,2023-05-18,Approve,7,3,Yes
+CR-1106,Equipment Depot,2023-05-15,2023-05-18,Approve,5,3,Yes
+CR-1106,Imaging Biomed,2023-05-15,2023-05-22,Approve,10,5,Yes
+CR-1125,Biomed,2023-06-09,2023-06-23,Approve,10,10,Yes
+CR-1125,Clinical Technology,2023-06-09,2023-07-11,Approve,15,22,No
+CR-1125,Regional Digital Health,2023-06-09,2023-06-23,Approve,20,10,Yes
+CR-1125,Facilities,2023-06-09,2023-06-30,Approve,15,15,Yes
+CR-1125,Infection Prevention,2023-06-09,2023-06-14,Approve,5,3,Yes
+CR-1125,Sterile Processing,2023-06-09,2023-06-15,Approve,7,4,Yes
+CR-1125,Equipment Depot,2023-06-09,2023-06-16,Approve,5,5,Yes
+CR-1137,Biomed,2023-06-12,2023-06-22,Approve,10,8,Yes
+CR-1137,Clinical Technology,2023-06-12,2023-07-07,Approve,15,19,No
+CR-1137,Regional Digital Health,2023-06-12,2023-07-18,Approve,20,26,No
+CR-1137,Facilities,2023-06-12,2023-06-29,Approve,15,13,Yes
+CR-1137,Infection Prevention,2023-06-12,2023-06-14,Approve,5,2,Yes
+CR-1137,Sterile Processing,2023-06-12,2023-06-29,Approve,7,13,No
+CR-1137,Equipment Depot,2023-06-12,2023-06-14,Approve,5,2,Yes
+CR-1039,Biomed,2023-06-25,2023-06-30,Approve,10,5,Yes
+CR-1039,Clinical Technology,2023-06-25,2023-08-04,Approve,15,30,No
+CR-1039,Regional Digital Health,2023-06-25,2023-07-18,Approve,20,17,Yes
+CR-1039,Facilities,2023-06-25,2023-08-14,Approve,15,36,No
+CR-1039,Infection Prevention,2023-06-25,2023-06-27,Approve,5,2,Yes
+CR-1039,Sterile Processing,2023-06-25,2023-07-06,Approve,7,9,No
+CR-1039,Equipment Depot,2023-06-25,2023-06-28,Approve,5,3,Yes
+CR-1075,Biomed,2023-07-20,2023-07-26,Approve,10,4,Yes
+CR-1075,Clinical Technology,2023-07-20,2023-10-13,Approve,15,61,No
+CR-1075,Regional Digital Health,2023-07-20,2023-08-15,Approve,20,18,Yes
+CR-1075,Facilities,2023-07-20,2023-08-01,Reject,15,8,Yes
+CR-1075,Infection Prevention,2023-07-20,2023-07-31,Approve,5,7,No
+CR-1075,Sterile Processing,2023-07-20,2023-07-24,Approve,7,2,Yes
+CR-1075,Equipment Depot,2023-07-20,2023-07-25,Reject,5,3,Yes
+CR-1119,Biomed,2023-06-14,2023-06-27,Approve,10,9,Yes
+CR-1119,Clinical Technology,2023-06-14,2023-06-23,Approve,15,7,Yes
+CR-1119,Regional Digital Health,2023-06-14,2023-08-09,Approve,20,40,No
+CR-1119,Facilities,2023-06-14,2023-07-05,Approve,15,15,Yes
+CR-1119,Infection Prevention,2023-06-14,2023-06-21,Approve,5,5,Yes
+CR-1119,Sterile Processing,2023-06-14,2023-06-20,Approve,7,4,Yes
+CR-1119,Equipment Depot,2023-06-14,2023-06-19,Approve,5,3,Yes
+CR-1082,Biomed,2023-06-15,2023-06-30,Approve,10,11,No
+CR-1082,Clinical Technology,2023-06-15,2023-07-14,Approve,15,21,No
+CR-1082,Regional Digital Health,2023-06-15,2023-07-10,Approve,20,17,Yes
+CR-1082,Facilities,2023-06-15,2023-07-04,Approve,15,13,Yes
+CR-1082,Infection Prevention,2023-06-15,2023-06-22,Approve,5,5,Yes
+CR-1082,Sterile Processing,2023-06-15,2023-07-03,Approve,7,12,No
+CR-1082,Equipment Depot,2023-06-15,2023-06-19,Approve,5,2,Yes
+CR-1108,Biomed,2023-06-14,2023-06-16,Approve,10,2,Yes
+CR-1108,Clinical Technology,2023-06-14,2023-07-05,Approve,15,15,Yes
+CR-1108,Regional Digital Health,2023-06-14,2023-08-15,Approve,20,44,No
+CR-1108,Facilities,2023-06-14,2023-06-30,Approve,15,12,Yes
+CR-1108,Infection Prevention,2023-06-14,2023-06-26,Approve,5,8,No
+CR-1108,Sterile Processing,2023-06-14,2023-07-13,Approve,7,21,No
+CR-1108,Equipment Depot,2023-06-14,2023-06-16,Approve,5,2,Yes
+CR-1101,Biomed,2023-06-03,2023-06-21,Approve,10,13,No
+CR-1101,Clinical Technology,2023-06-03,2023-06-27,Approve,15,17,No
+CR-1101,Regional Digital Health,2023-06-03,2023-06-29,Approve,20,19,Yes
+CR-1101,Facilities,2023-06-03,2023-06-22,Approve,15,14,Yes
+CR-1101,Infection Prevention,2023-06-03,2023-06-08,Approve,5,4,Yes
+CR-1101,Sterile Processing,2023-06-03,2023-06-07,Approve,7,3,Yes
+CR-1101,Equipment Depot,2023-06-03,2023-06-08,Approve,5,4,Yes
+CR-1100,Biomed,2023-06-27,2023-06-30,Approve,10,3,Yes
+CR-1100,Clinical Technology,2023-06-27,2023-07-21,Approve,15,18,No
+CR-1100,Regional Digital Health,2023-06-27,2023-07-11,Approve,20,10,Yes
+CR-1100,Facilities,2023-06-27,2023-07-07,Approve,15,8,Yes
+CR-1100,Infection Prevention,2023-06-27,2023-06-30,Approve,5,3,Yes
+CR-1100,Sterile Processing,2023-06-27,2023-07-03,Approve,7,4,Yes
+CR-1100,Equipment Depot,2023-06-27,2023-07-04,Approve,5,5,Yes
+CR-1068,Biomed,2023-06-24,2023-07-06,Approve,10,9,Yes
+CR-1068,Clinical Technology,2023-06-24,2023-07-10,Approve,15,11,Yes
+CR-1068,Regional Digital Health,2023-06-24,2023-07-18,Approve,20,17,Yes
+CR-1068,Facilities,2023-06-24,2023-07-24,Approve,15,21,No
+CR-1068,Infection Prevention,2023-06-24,2023-06-28,Reject,5,3,Yes
+CR-1068,Sterile Processing,2023-06-24,2023-07-20,Approve,7,19,No
+CR-1068,Equipment Depot,2023-06-24,2023-06-27,Approve,5,2,Yes
+CR-1114,Biomed,2023-06-08,2023-06-16,Approve,10,6,Yes
+CR-1114,Clinical Technology,2023-06-08,2023-06-30,Approve,15,16,No
+CR-1114,Regional Digital Health,2023-06-08,2023-07-12,Approve,20,24,No
+CR-1114,Facilities,2023-06-08,2023-07-04,Approve,15,18,No
+CR-1114,Infection Prevention,2023-06-08,2023-06-15,Approve,5,5,Yes
+CR-1114,Sterile Processing,2023-06-08,2023-06-20,Approve,7,8,No
+CR-1114,Equipment Depot,2023-06-08,2023-06-16,Approve,5,6,No
+CR-1037,Biomed,2023-07-21,2023-07-28,Approve,10,5,Yes
+CR-1037,Clinical Technology,2023-07-21,2023-08-09,Approve,15,13,Yes
+CR-1037,Regional Digital Health,2023-07-21,2023-08-11,Approve,20,15,Yes
+CR-1037,Facilities,2023-07-21,2023-08-15,Approve,15,17,No
+CR-1037,Infection Prevention,2023-07-21,2023-07-27,Approve,5,4,Yes
+CR-1037,Sterile Processing,2023-07-21,2023-08-03,Approve,7,9,No
+CR-1037,Equipment Depot,2023-07-21,2023-07-28,Approve,5,5,Yes
+CR-1061,Biomed,2023-08-25,2023-09-06,Approve,10,8,Yes
+CR-1061,Clinical Technology,2023-08-25,2023-09-08,Approve,15,10,Yes
+CR-1061,Regional Digital Health,2023-08-25,2023-09-13,Approve,20,13,Yes
+CR-1061,Facilities,2023-08-25,2023-09-14,Approve,15,14,Yes
+CR-1061,Infection Prevention,2023-08-25,2023-08-29,Approve,5,2,Yes
+CR-1061,Sterile Processing,2023-08-25,2023-09-01,Approve,7,5,Yes
+CR-1061,Equipment Depot,2023-08-25,2023-08-28,Approve,5,1,Yes
+CR-1146,Biomed,2023-08-08,2023-08-15,Approve,10,5,Yes
+CR-1146,Clinical Technology,2023-08-08,2023-08-31,Approve,15,17,No
+CR-1146,Regional Digital Health,2023-08-08,2023-09-25,Approve,20,34,No
+CR-1146,Facilities,2023-08-08,2023-08-31,Approve,15,17,No
+CR-1146,Infection Prevention,2023-08-08,2023-08-11,Approve,5,3,Yes
+CR-1146,Sterile Processing,2023-08-08,2023-08-11,Approve,7,3,Yes
+CR-1146,Equipment Depot,2023-08-08,2023-08-14,Approve,5,4,Yes
+CR-1040,Biomed,2023-06-22,2023-06-30,Approve,10,6,Yes
+CR-1040,Clinical Technology,2023-06-22,2023-10-12,Approve,15,80,No
+CR-1040,Regional Digital Health,2023-06-22,2023-08-04,Approve,20,31,No
+CR-1040,Facilities,2023-06-22,2023-07-11,Approve,15,13,Yes
+CR-1040,Infection Prevention,2023-06-22,2023-07-05,Approve,5,9,No
+CR-1040,Sterile Processing,2023-06-22,2023-06-30,Approve,7,6,Yes
+CR-1040,Equipment Depot,2023-06-22,2023-06-23,Approve,5,1,Yes
+CR-1072,Biomed,2023-06-21,2023-06-29,Approve,10,6,Yes
+CR-1072,Clinical Technology,2023-06-21,2023-07-10,Approve,15,13,Yes
+CR-1072,Regional Digital Health,2023-06-21,2023-07-31,Approve,20,28,No
+CR-1072,Facilities,2023-06-21,2023-08-08,Approve,15,34,No
+CR-1072,Infection Prevention,2023-06-21,2023-06-27,Approve,5,4,Yes
+CR-1072,Sterile Processing,2023-06-21,2023-06-27,Approve,7,4,Yes
+CR-1072,Equipment Depot,2023-06-21,2023-06-29,Approve,5,6,No
+CR-1076,Biomed,2023-06-27,2023-07-11,Approve,10,10,Yes
+CR-1076,Clinical Technology,2023-06-27,2023-07-25,Approve,15,20,No
+CR-1076,Regional Digital Health,2023-06-27,2023-08-25,Approve,20,43,No
+CR-1076,Facilities,2023-06-27,2023-07-17,Approve,15,14,Yes
+CR-1076,Infection Prevention,2023-06-27,2023-06-29,Approve,5,2,Yes
+CR-1076,Sterile Processing,2023-06-27,2023-07-03,Approve,7,4,Yes
+CR-1076,Equipment Depot,2023-06-27,2023-06-29,Reject,5,2,Yes
+CR-1090,Biomed,2023-07-10,2023-07-25,Approve,10,11,No
+CR-1090,Clinical Technology,2023-07-10,2023-07-27,Approve,15,13,Yes
+CR-1090,Regional Digital Health,2023-07-10,2023-09-01,Approve,20,39,No
+CR-1090,Facilities,2023-07-10,2023-08-01,Approve,15,16,No
+CR-1090,Infection Prevention,2023-07-10,2023-07-14,Approve,5,4,Yes
+CR-1090,Sterile Processing,2023-07-10,2023-07-26,Approve,7,12,No
+CR-1090,Equipment Depot,2023-07-10,2023-07-12,Approve,5,2,Yes
+CR-1149,Biomed,2023-06-29,2023-07-18,Approve,10,13,No
+CR-1149,Clinical Technology,2023-06-29,2023-07-14,Approve,15,11,Yes
+CR-1149,Regional Digital Health,2023-06-29,2023-08-10,Approve,20,30,No
+CR-1149,Facilities,2023-06-29,2023-07-24,Approve,15,17,No
+CR-1149,Infection Prevention,2023-06-29,2023-07-03,Approve,5,2,Yes
+CR-1149,Sterile Processing,2023-06-29,2023-07-12,Reject,7,9,No
+CR-1149,Equipment Depot,2023-06-29,2023-06-30,Approve,5,1,Yes
+CR-1135,Biomed,2023-07-05,2023-07-13,Approve,10,6,Yes
+CR-1135,Clinical Technology,2023-07-05,2023-07-20,Approve,15,11,Yes
+CR-1135,Regional Digital Health,2023-07-05,2023-08-08,Approve,20,24,No
+CR-1135,Facilities,2023-07-05,2023-09-04,Approve,15,43,No
+CR-1135,Infection Prevention,2023-07-05,2023-07-07,Approve,5,2,Yes
+CR-1135,Sterile Processing,2023-07-05,2023-07-10,Approve,7,3,Yes
+CR-1135,Equipment Depot,2023-07-05,2023-07-12,Approve,5,5,Yes
+CR-1041,Biomed,2023-07-21,2023-08-03,Approve,10,9,Yes
+CR-1041,Clinical Technology,2023-07-21,2023-08-23,Approve,15,23,No
+CR-1041,Regional Digital Health,2023-07-21,2023-08-01,Approve,20,7,Yes
+CR-1041,Facilities,2023-07-21,2023-08-07,Approve,15,11,Yes
+CR-1041,Infection Prevention,2023-07-21,2023-07-27,Approve,5,4,Yes
+CR-1041,Sterile Processing,2023-07-21,2023-08-07,Approve,7,11,No
+CR-1041,Equipment Depot,2023-07-21,2023-07-25,Approve,5,2,Yes
+CR-1113,Biomed,2023-07-08,2023-08-31,Approve,10,39,No
+CR-1113,Clinical Technology,2023-07-08,2023-08-07,Approve,15,21,No
+CR-1113,Regional Digital Health,2023-07-08,2023-08-16,Approve,20,28,No
+CR-1113,Facilities,2023-07-08,2023-08-16,Approve,15,28,No
+CR-1113,Infection Prevention,2023-07-08,2023-07-13,Approve,5,4,Yes
+CR-1113,Sterile Processing,2023-07-08,2023-07-12,Approve,7,3,Yes
+CR-1113,Equipment Depot,2023-07-08,2023-07-12,Approve,5,3,Yes
+CR-1025,Biomed,2023-07-05,2023-07-17,Approve,10,8,Yes
+CR-1025,Clinical Technology,2023-07-05,2023-07-24,Approve,15,13,Yes
+CR-1025,Regional Digital Health,2023-07-05,2023-07-27,Approve,20,16,Yes
+CR-1025,Facilities,2023-07-05,2023-07-27,Approve,15,16,No
+CR-1025,Infection Prevention,2023-07-05,2023-07-10,Approve,5,3,Yes
+CR-1025,Sterile Processing,2023-07-05,2023-07-12,Approve,7,5,Yes
+CR-1025,Equipment Depot,2023-07-05,2023-07-07,Approve,5,2,Yes
+CR-1025,Imaging Biomed,2023-07-05,2023-07-19,Approve,10,10,Yes
+CR-1052,Biomed,2023-07-03,2023-07-13,Approve,10,8,Yes
+CR-1052,Clinical Technology,2023-07-03,2023-07-26,Approve,15,17,No
+CR-1052,Regional Digital Health,2023-07-03,2023-07-20,Approve,20,13,Yes
+CR-1052,Facilities,2023-07-03,2023-08-03,Approve,15,23,No
+CR-1052,Infection Prevention,2023-07-03,2023-07-06,Approve,5,3,Yes
+CR-1052,Sterile Processing,2023-07-03,2023-07-12,Approve,7,7,Yes
+CR-1052,Equipment Depot,2023-07-03,2023-07-06,Approve,5,3,Yes
+CR-1027,Biomed,2023-08-07,2023-08-22,Approve,10,11,No
+CR-1027,Clinical Technology,2023-08-07,2023-08-18,Approve,15,9,Yes
+CR-1027,Regional Digital Health,2023-08-07,2023-08-23,Approve,20,12,Yes
+CR-1027,Facilities,2023-08-07,2023-08-16,Approve,15,7,Yes
+CR-1027,Infection Prevention,2023-08-07,2023-08-16,Approve,5,7,No
+CR-1027,Sterile Processing,2023-08-07,2023-08-10,Approve,7,3,Yes
+CR-1027,Equipment Depot,2023-08-07,2023-08-11,Approve,5,4,Yes
+CR-1019,Biomed,2023-08-31,2023-09-06,Approve,10,4,Yes
+CR-1019,Clinical Technology,2023-08-31,2023-09-26,Approve,15,18,No
+CR-1019,Regional Digital Health,2023-08-31,2023-10-11,Approve,20,29,No
+CR-1019,Facilities,2023-08-31,2023-10-04,Approve,15,24,No
+CR-1019,Infection Prevention,2023-08-31,2023-09-06,Approve,5,4,Yes
+CR-1019,Sterile Processing,2023-08-31,2023-09-12,Approve,7,8,No
+CR-1019,Equipment Depot,2023-08-31,2023-09-11,Approve,5,7,No
+CR-1094,Biomed,2023-08-25,2023-09-12,Approve,10,12,No
+CR-1094,Clinical Technology,2023-08-25,2023-09-13,Approve,15,13,Yes
+CR-1094,Regional Digital Health,2023-08-25,2023-09-25,Approve,20,21,No
+CR-1094,Facilities,2023-08-25,2023-09-19,Approve,15,17,No
+CR-1094,Infection Prevention,2023-08-25,2023-08-31,Approve,5,4,Yes
+CR-1094,Sterile Processing,2023-08-25,2023-09-01,Approve,7,5,Yes
+CR-1094,Equipment Depot,2023-08-25,2023-08-31,Approve,5,4,Yes
+CR-1020,Biomed,2023-07-19,2023-07-26,Approve,10,5,Yes
+CR-1020,Clinical Technology,2023-07-19,2023-08-17,Approve,15,21,No
+CR-1020,Regional Digital Health,2023-07-19,2023-08-17,Approve,20,21,No
+CR-1020,Facilities,2023-07-19,2023-08-02,Approve,15,10,Yes
+CR-1020,Infection Prevention,2023-07-19,2023-07-24,Approve,5,3,Yes
+CR-1020,Sterile Processing,2023-07-19,2023-07-25,Approve,7,4,Yes
+CR-1020,Equipment Depot,2023-07-19,2023-07-25,Approve,5,4,Yes
+CR-1084,Biomed,2023-07-14,2023-07-24,Approve,10,6,Yes
+CR-1084,Clinical Technology,2023-07-14,2023-08-04,Approve,15,15,Yes
+CR-1084,Regional Digital Health,2023-07-14,2023-07-31,Approve,20,11,Yes
+CR-1084,Facilities,2023-07-14,2023-07-25,Approve,15,7,Yes
+CR-1084,Infection Prevention,2023-07-14,2023-07-21,Approve,5,5,Yes
+CR-1084,Sterile Processing,2023-07-14,2023-08-07,Approve,7,16,No
+CR-1084,Equipment Depot,2023-07-14,2023-07-17,Approve,5,1,Yes
+CR-1071,Biomed,2023-08-09,2023-08-21,Approve,10,8,Yes
+CR-1071,Clinical Technology,2023-08-09,2023-08-17,Approve,15,6,Yes
+CR-1071,Regional Digital Health,2023-08-09,2023-09-01,Reject,20,17,Yes
+CR-1071,Facilities,2023-08-09,2023-08-25,Approve,15,12,Yes
+CR-1071,Infection Prevention,2023-08-09,2023-08-14,Approve,5,3,Yes
+CR-1071,Sterile Processing,2023-08-09,2023-08-22,Approve,7,9,No
+CR-1071,Equipment Depot,2023-08-09,2023-08-10,Approve,5,1,Yes
+CR-1071,Imaging Biomed,2023-08-09,2023-08-22,Approve,10,9,Yes
+CR-1129,Biomed,2023-08-01,2023-08-07,Approve,10,4,Yes
+CR-1129,Clinical Technology,2023-08-01,2023-08-10,Approve,15,7,Yes
+CR-1129,Regional Digital Health,2023-08-01,2023-08-29,Approve,20,20,Yes
+CR-1129,Facilities,2023-08-01,2023-08-23,Approve,15,16,No
+CR-1129,Infection Prevention,2023-08-01,2023-08-03,Approve,5,2,Yes
+CR-1129,Sterile Processing,2023-08-01,2023-08-14,Approve,7,9,No
+CR-1129,Equipment Depot,2023-08-01,2023-08-07,Approve,5,4,Yes
+CR-1142,Biomed,2023-08-25,2023-09-06,Approve,10,8,Yes
+CR-1142,Clinical Technology,2023-08-25,2023-10-02,Approve,15,26,No
+CR-1142,Regional Digital Health,2023-08-25,2023-10-02,Approve,20,26,No
+CR-1142,Facilities,2023-08-25,2023-09-26,Approve,15,22,No
+CR-1142,Infection Prevention,2023-08-25,2023-08-29,Approve,5,2,Yes
+CR-1142,Sterile Processing,2023-08-25,2023-08-30,Approve,7,3,Yes
+CR-1142,Equipment Depot,2023-08-25,2023-08-30,Approve,5,3,Yes
+CR-1077,Biomed,2023-08-02,2023-08-07,Approve,10,3,Yes
+CR-1077,Clinical Technology,2023-08-02,2023-08-18,Approve,15,12,Yes
+CR-1077,Regional Digital Health,2023-08-02,2023-08-29,Approve,20,19,Yes
+CR-1077,Facilities,2023-08-02,2023-08-31,Approve,15,21,No
+CR-1077,Infection Prevention,2023-08-02,2023-08-04,Approve,5,2,Yes
+CR-1077,Sterile Processing,2023-08-02,2023-08-04,Approve,7,2,Yes
+CR-1077,Equipment Depot,2023-08-02,2023-08-15,Approve,5,9,No
+CR-1116,Biomed,2023-07-28,2023-08-10,Approve,10,9,Yes
+CR-1116,Clinical Technology,2023-07-28,2023-08-30,Approve,15,23,No
+CR-1116,Regional Digital Health,2023-07-28,2023-11-13,Approve,20,76,No
+CR-1116,Facilities,2023-07-28,2023-09-07,Approve,15,29,No
+CR-1116,Infection Prevention,2023-07-28,2023-08-04,Approve,5,5,Yes
+CR-1116,Sterile Processing,2023-07-28,2023-08-14,Approve,7,11,No
+CR-1116,Equipment Depot,2023-07-28,2023-08-01,Approve,5,2,Yes
+CR-1150,Biomed,2023-07-31,2023-08-16,Approve,10,12,No
+CR-1150,Clinical Technology,2023-07-31,2023-09-04,Approve,15,25,No
+CR-1150,Regional Digital Health,2023-07-31,2023-09-08,Approve,20,29,No
+CR-1150,Facilities,2023-07-31,2023-08-29,Approve,15,21,No
+CR-1150,Infection Prevention,2023-07-31,2023-08-03,Approve,5,3,Yes
+CR-1150,Sterile Processing,2023-07-31,2023-08-09,Reject,7,7,Yes
+CR-1150,Equipment Depot,2023-07-31,2023-08-02,Approve,5,2,Yes
+CR-1047,Biomed,2023-07-30,2023-08-04,Approve,10,5,Yes
+CR-1047,Clinical Technology,2023-07-30,2023-08-10,Approve,15,9,Yes
+CR-1047,Regional Digital Health,2023-07-30,2023-09-06,Approve,20,28,No
+CR-1047,Facilities,2023-07-30,2023-08-23,Approve,15,18,No
+CR-1047,Infection Prevention,2023-07-30,2023-08-07,Approve,5,6,No
+CR-1047,Sterile Processing,2023-07-30,2023-08-02,Approve,7,3,Yes
+CR-1047,Equipment Depot,2023-07-30,2023-08-04,Approve,5,5,Yes
+CR-1138,Biomed,2023-08-11,2023-09-19,Approve,10,27,No
+CR-1138,Clinical Technology,2023-08-11,2023-09-04,Approve,15,16,No
+CR-1138,Regional Digital Health,2023-08-11,2023-10-13,Approve,20,45,No
+CR-1138,Facilities,2023-08-11,2023-09-18,Approve,15,26,No
+CR-1138,Infection Prevention,2023-08-11,2023-08-15,Approve,5,2,Yes
+CR-1138,Sterile Processing,2023-08-11,2023-08-21,Approve,7,6,Yes
+CR-1138,Equipment Depot,2023-08-11,2023-08-18,Approve,5,5,Yes
+CR-1051,Biomed,2023-07-20,2023-07-28,Approve,10,6,Yes
+CR-1051,Clinical Technology,2023-07-20,2023-08-10,Approve,15,15,Yes
+CR-1051,Regional Digital Health,2023-07-20,2023-08-29,Approve,20,28,No
+CR-1051,Facilities,2023-07-20,2023-08-10,Approve,15,15,Yes
+CR-1051,Infection Prevention,2023-07-20,2023-07-24,Approve,5,2,Yes
+CR-1051,Sterile Processing,2023-07-20,2023-07-28,Approve,7,6,Yes
+CR-1051,Equipment Depot,2023-07-20,2023-07-26,Approve,5,4,Yes
+CR-1016,Biomed,2023-08-04,2023-08-22,Approve,10,12,No
+CR-1016,Clinical Technology,2023-08-04,2023-08-21,Approve,15,11,Yes
+CR-1016,Regional Digital Health,2023-08-04,2023-08-24,Approve,20,14,Yes
+CR-1016,Facilities,2023-08-04,2023-08-14,Approve,15,6,Yes
+CR-1016,Infection Prevention,2023-08-04,2023-08-07,Approve,5,1,Yes
+CR-1016,Sterile Processing,2023-08-04,2023-08-14,Approve,7,6,Yes
+CR-1016,Equipment Depot,2023-08-04,2023-08-09,Approve,5,3,Yes
+CR-1045,Biomed,2023-08-14,2023-08-16,Approve,10,2,Yes
+CR-1045,Clinical Technology,2023-08-14,2023-08-21,Approve,15,5,Yes
+CR-1045,Regional Digital Health,2023-08-14,2023-09-11,Approve,20,20,Yes
+CR-1045,Facilities,2023-08-14,2023-08-22,Approve,15,6,Yes
+CR-1045,Infection Prevention,2023-08-14,2023-08-21,Approve,5,5,Yes
+CR-1045,Sterile Processing,2023-08-14,2023-08-18,Approve,7,4,Yes
+CR-1045,Equipment Depot,2023-08-14,2023-08-17,Approve,5,3,Yes
+CR-1078,Biomed,2023-08-29,2023-09-22,Approve,10,18,No
+CR-1078,Clinical Technology,2023-08-29,2023-09-14,Approve,15,12,Yes
+CR-1078,Regional Digital Health,2023-08-29,2023-10-16,Approve,20,34,No
+CR-1078,Facilities,2023-08-29,2023-10-04,Approve,15,26,No
+CR-1078,Infection Prevention,2023-08-29,2023-09-11,Approve,5,9,No
+CR-1078,Sterile Processing,2023-08-29,2023-09-05,Approve,7,5,Yes
+CR-1078,Equipment Depot,2023-08-29,2023-08-31,Approve,5,2,Yes
+CR-1013,Biomed,2023-08-31,2023-09-14,Approve,10,10,Yes
+CR-1013,Clinical Technology,2023-08-31,2023-10-13,Approve,15,31,No
+CR-1013,Regional Digital Health,2023-08-31,2023-10-05,Approve,20,25,No
+CR-1013,Facilities,2023-08-31,2023-09-15,Approve,15,11,Yes
+CR-1013,Infection Prevention,2023-08-31,2023-09-08,Approve,5,6,No
+CR-1013,Sterile Processing,2023-08-31,2023-09-11,Approve,7,7,Yes
+CR-1013,Equipment Depot,2023-08-31,2023-09-06,Approve,5,4,Yes
+CR-1050,Biomed,2023-07-27,2023-08-11,Approve,10,11,No
+CR-1050,Clinical Technology,2023-07-27,2023-08-18,Approve,15,16,No
+CR-1050,Regional Digital Health,2023-07-27,2023-09-01,Approve,20,26,No
+CR-1050,Facilities,2023-07-27,2023-08-14,Approve,15,12,Yes
+CR-1050,Infection Prevention,2023-07-27,2023-08-07,Approve,5,7,No
+CR-1050,Sterile Processing,2023-07-27,2023-08-04,Approve,7,6,Yes
+CR-1050,Equipment Depot,2023-07-27,2023-07-28,Approve,5,1,Yes
+CR-1083,Biomed,2023-07-29,2023-08-07,Approve,10,6,Yes
+CR-1083,Clinical Technology,2023-07-29,2023-08-15,Approve,15,12,Yes
+CR-1083,Regional Digital Health,2023-07-29,2023-09-05,Approve,20,27,No
+CR-1083,Facilities,2023-07-29,2023-08-25,Approve,15,20,No
+CR-1083,Infection Prevention,2023-07-29,2023-08-01,Approve,5,2,Yes
+CR-1083,Sterile Processing,2023-07-29,2023-08-09,Approve,7,8,No
+CR-1083,Equipment Depot,2023-07-29,2023-08-03,Approve,5,4,Yes
+CR-1110,Biomed,2023-07-25,2023-07-27,Reject,10,2,Yes
+CR-1110,Clinical Technology,2023-07-25,2023-08-11,Approve,15,13,Yes
+CR-1110,Regional Digital Health,2023-07-25,2023-10-24,Approve,20,65,No
+CR-1110,Facilities,2023-07-25,2023-08-04,Approve,15,8,Yes
+CR-1110,Infection Prevention,2023-07-25,2023-07-28,Approve,5,3,Yes
+CR-1110,Sterile Processing,2023-07-25,2023-07-31,Approve,7,4,Yes
+CR-1110,Equipment Depot,2023-07-25,2023-07-31,Approve,5,4,Yes
+CR-1130,Biomed,2023-08-04,2023-08-22,Approve,10,12,No
+CR-1130,Clinical Technology,2023-08-04,2023-08-28,Approve,15,16,No
+CR-1130,Regional Digital Health,2023-08-04,2023-09-07,Approve,20,24,No
+CR-1130,Facilities,2023-08-04,2023-08-11,Approve,15,5,Yes
+CR-1130,Infection Prevention,2023-08-04,2023-08-08,Approve,5,2,Yes
+CR-1130,Sterile Processing,2023-08-04,2023-08-14,Approve,7,6,Yes
+CR-1130,Equipment Depot,2023-08-04,2023-08-09,Approve,5,3,Yes
+CR-1035,Biomed,2023-07-28,2023-08-03,Approve,10,4,Yes
+CR-1035,Clinical Technology,2023-07-28,2023-08-09,Approve,15,8,Yes
+CR-1035,Regional Digital Health,2023-07-28,2023-08-25,Approve,20,20,Yes
+CR-1035,Facilities,2023-07-28,2023-09-05,Approve,15,27,No
+CR-1035,Infection Prevention,2023-07-28,2023-08-03,Approve,5,4,Yes
+CR-1035,Sterile Processing,2023-07-28,2023-08-07,Approve,7,6,Yes
+CR-1035,Equipment Depot,2023-07-28,2023-08-01,Approve,5,2,Yes
+CR-1035,Imaging Biomed,2023-07-28,2023-08-10,Approve,10,9,Yes
+CR-1026,Biomed,2023-09-11,2023-09-21,Approve,10,8,Yes
+CR-1026,Clinical Technology,2023-09-11,2023-09-21,Approve,15,8,Yes
+CR-1026,Regional Digital Health,2023-09-11,2023-10-16,Approve,20,25,No
+CR-1026,Facilities,2023-09-11,2023-10-09,Approve,15,20,No
+CR-1026,Infection Prevention,2023-09-11,2023-09-13,Approve,5,2,Yes
+CR-1026,Sterile Processing,2023-09-11,2023-09-22,Approve,7,9,No
+CR-1026,Equipment Depot,2023-09-11,2023-09-19,Approve,5,6,No
+CR-1097,Biomed,2023-08-29,2023-09-07,Approve,10,7,Yes
+CR-1097,Clinical Technology,2023-08-29,2023-10-11,Approve,15,31,No
+CR-1097,Regional Digital Health,2023-08-29,2023-12-12,Reject,20,75,No
+CR-1097,Facilities,2023-08-29,2023-09-13,Approve,15,11,Yes
+CR-1097,Infection Prevention,2023-08-29,2023-09-04,Approve,5,4,Yes
+CR-1097,Sterile Processing,2023-08-29,2023-09-01,Approve,7,3,Yes
+CR-1097,Equipment Depot,2023-08-29,2023-09-04,Approve,5,4,Yes
+CR-1097,Imaging Biomed,2023-08-29,2023-09-07,Approve,10,7,Yes
+CR-1014,Biomed,2023-08-25,2023-09-05,Approve,10,7,Yes
+CR-1014,Clinical Technology,2023-08-25,2023-09-07,Approve,15,9,Yes
+CR-1014,Regional Digital Health,2023-08-25,2023-09-13,Approve,20,13,Yes
+CR-1014,Facilities,2023-08-25,2023-09-07,Approve,15,9,Yes
+CR-1014,Infection Prevention,2023-08-25,2023-08-29,Approve,5,2,Yes
+CR-1014,Sterile Processing,2023-08-25,2023-09-07,Approve,7,9,No
+CR-1014,Equipment Depot,2023-08-25,2023-08-28,Approve,5,1,Yes
+CR-1030,Biomed,2023-08-28,2023-09-05,Approve,10,6,Yes
+CR-1030,Clinical Technology,2023-08-28,2023-09-29,Approve,15,24,No
+CR-1030,Regional Digital Health,2023-08-28,2023-10-17,Approve,20,36,No
+CR-1030,Facilities,2023-08-28,2023-09-12,Approve,15,11,Yes
+CR-1030,Infection Prevention,2023-08-28,2023-09-12,Approve,5,11,No
+CR-1030,Sterile Processing,2023-08-28,2023-08-30,Approve,7,2,Yes
+CR-1030,Equipment Depot,2023-08-28,2023-08-30,Approve,5,2,Yes
+CR-1030,Imaging Biomed,2023-08-28,2023-09-05,Approve,10,6,Yes
+CR-1128,Biomed,2023-07-31,2023-08-14,Approve,10,10,Yes
+CR-1128,Clinical Technology,2023-07-31,2023-08-16,Approve,15,12,Yes
+CR-1128,Regional Digital Health,2023-07-31,2023-09-18,Approve,20,35,No
+CR-1128,Facilities,2023-07-31,2023-08-29,Approve,15,21,No
+CR-1128,Infection Prevention,2023-07-31,2023-08-08,Approve,5,6,No
+CR-1128,Sterile Processing,2023-07-31,2023-08-09,Approve,7,7,Yes
+CR-1128,Equipment Depot,2023-07-31,2023-08-02,Approve,5,2,Yes
+CR-1029,Biomed,2023-08-02,2023-08-24,Approve,10,16,No
+CR-1029,Clinical Technology,2023-08-02,2023-09-05,Reject,15,24,No
+CR-1029,Regional Digital Health,2023-08-02,2023-09-21,Approve,20,36,No
+CR-1029,Facilities,2023-08-02,2023-08-24,Approve,15,16,No
+CR-1029,Infection Prevention,2023-08-02,2023-08-07,Approve,5,3,Yes
+CR-1029,Sterile Processing,2023-08-02,2023-08-10,Approve,7,6,Yes
+CR-1029,Equipment Depot,2023-08-02,2023-08-08,Approve,5,4,Yes
+CR-1023,Biomed,2023-08-21,2023-08-25,Approve,10,4,Yes
+CR-1023,Clinical Technology,2023-08-21,2023-08-31,Approve,15,8,Yes
+CR-1023,Regional Digital Health,2023-08-21,2023-09-15,Approve,20,19,Yes
+CR-1023,Facilities,2023-08-21,2023-09-01,Approve,15,9,Yes
+CR-1023,Infection Prevention,2023-08-21,2023-08-24,Approve,5,3,Yes
+CR-1023,Sterile Processing,2023-08-21,2023-08-24,Approve,7,3,Yes
+CR-1023,Equipment Depot,2023-08-21,2023-08-25,Approve,5,4,Yes
+CR-1023,Imaging Biomed,2023-08-21,2023-08-31,Approve,10,8,Yes
+CR-1033,Biomed,2023-08-25,2023-09-11,Approve,10,11,No
+CR-1033,Clinical Technology,2023-08-25,2023-09-19,Approve,15,17,No
+CR-1033,Regional Digital Health,2023-08-25,2023-10-31,Approve,20,47,No
+CR-1033,Facilities,2023-08-25,2023-09-07,Approve,15,9,Yes
+CR-1033,Infection Prevention,2023-08-25,2023-08-30,Approve,5,3,Yes
+CR-1033,Sterile Processing,2023-08-25,2023-09-07,Approve,7,9,No
+CR-1033,Equipment Depot,2023-08-25,2023-08-30,Approve,5,3,Yes
+CR-1069,Biomed,2023-08-29,2023-09-20,Approve,10,16,No
+CR-1069,Clinical Technology,2023-08-29,2023-11-02,Approve,15,47,No
+CR-1069,Regional Digital Health,2023-08-29,2023-10-20,Approve,20,38,No
+CR-1069,Facilities,2023-08-29,2023-09-14,Approve,15,12,Yes
+CR-1069,Infection Prevention,2023-08-29,2023-09-05,Approve,5,5,Yes
+CR-1069,Sterile Processing,2023-08-29,2023-09-01,Approve,7,3,Yes
+CR-1069,Equipment Depot,2023-08-29,2023-09-04,Approve,5,4,Yes
+CR-1024,Biomed,2023-09-06,2023-09-12,Approve,10,4,Yes
+CR-1024,Clinical Technology,2023-09-06,2023-10-09,Approve,15,23,No
+CR-1024,Regional Digital Health,2023-09-06,2023-09-28,Approve,20,16,Yes
+CR-1024,Facilities,2023-09-06,2023-10-04,Approve,15,20,No
+CR-1024,Infection Prevention,2023-09-06,2023-09-11,Approve,5,3,Yes
+CR-1024,Sterile Processing,2023-09-06,2023-09-18,Approve,7,8,No
+CR-1024,Equipment Depot,2023-09-06,2023-09-11,Approve,5,3,Yes
+CR-1121,Biomed,2023-09-06,2023-09-19,Approve,10,9,Yes
+CR-1121,Clinical Technology,2023-09-06,2023-09-22,Approve,15,12,Yes
+CR-1121,Regional Digital Health,2023-09-06,2023-10-10,Approve,20,24,No
+CR-1121,Facilities,2023-09-06,2023-10-05,Approve,15,21,No
+CR-1121,Infection Prevention,2023-09-06,2023-09-07,Reject,5,1,Yes
+CR-1121,Sterile Processing,2023-09-06,2023-09-20,Approve,7,10,No
+CR-1121,Equipment Depot,2023-09-06,2023-09-11,Approve,5,3,Yes
+CR-1093,Biomed,2023-09-13,2023-09-25,Approve,10,8,Yes
+CR-1093,Clinical Technology,2023-09-13,2023-10-06,Approve,15,17,No
+CR-1093,Regional Digital Health,2023-09-13,2023-09-29,Approve,20,12,Yes
+CR-1093,Facilities,2023-09-13,2023-09-27,Approve,15,10,Yes
+CR-1093,Infection Prevention,2023-09-13,2023-09-20,Approve,5,5,Yes
+CR-1093,Sterile Processing,2023-09-13,2023-09-14,Approve,7,1,Yes
+CR-1093,Equipment Depot,2023-09-13,2023-09-21,Approve,5,6,No
+CR-1120,Biomed,2023-09-16,2023-09-28,Approve,10,9,Yes
+CR-1120,Clinical Technology,2023-09-16,2023-09-22,Approve,15,5,Yes
+CR-1120,Regional Digital Health,2023-09-16,2023-10-23,Approve,20,26,No
+CR-1120,Facilities,2023-09-16,2023-10-04,Approve,15,13,Yes
+CR-1120,Infection Prevention,2023-09-16,2023-09-19,Approve,5,2,Yes
+CR-1120,Sterile Processing,2023-09-16,2023-09-25,Approve,7,6,Yes
+CR-1120,Equipment Depot,2023-09-16,2023-09-21,Approve,5,4,Yes
+CR-1120,Imaging Biomed,2023-09-16,2023-10-06,Approve,10,15,No
+CR-1092,Biomed,2023-09-18,2023-09-26,Approve,10,6,Yes
+CR-1092,Clinical Technology,2023-09-18,2023-10-23,Approve,15,25,No
+CR-1092,Regional Digital Health,2023-09-18,2023-11-02,Approve,20,33,No
+CR-1092,Facilities,2023-09-18,2023-10-05,Approve,15,13,Yes
+CR-1092,Infection Prevention,2023-09-18,2023-09-20,Approve,5,2,Yes
+CR-1092,Sterile Processing,2023-09-18,2023-09-21,Approve,7,3,Yes
+CR-1092,Equipment Depot,2023-09-18,2023-09-25,Approve,5,5,Yes
+CR-1109,Biomed,2023-09-15,2023-09-25,Approve,10,6,Yes
+CR-1109,Clinical Technology,2023-09-15,2023-10-05,Approve,15,14,Yes
+CR-1109,Regional Digital Health,2023-09-15,2023-11-02,Approve,20,34,No
+CR-1109,Facilities,2023-09-15,2023-10-02,Approve,15,11,Yes
+CR-1109,Infection Prevention,2023-09-15,2023-09-19,Approve,5,2,Yes
+CR-1109,Sterile Processing,2023-09-15,2023-09-21,Approve,7,4,Yes
+CR-1109,Equipment Depot,2023-09-15,2023-09-19,Approve,5,2,Yes
+CR-1042,Biomed,2023-09-02,2023-10-05,Approve,10,24,No
+CR-1042,Clinical Technology,2023-09-02,2023-09-18,Approve,15,11,Yes
+CR-1042,Regional Digital Health,2023-09-02,2023-09-25,Approve,20,16,Yes
+CR-1042,Facilities,2023-09-02,2023-09-13,Approve,15,8,Yes
+CR-1042,Infection Prevention,2023-09-02,2023-09-06,Approve,5,3,Yes
+CR-1042,Sterile Processing,2023-09-02,2023-09-05,Approve,7,2,Yes
+CR-1042,Equipment Depot,2023-09-02,2023-09-06,Approve,5,3,Yes
+CR-1127,Biomed,2023-09-24,2023-10-10,Approve,10,12,No
+CR-1127,Clinical Technology,2023-09-24,2023-11-20,Approve,15,41,No
+CR-1127,Regional Digital Health,2023-09-24,2023-10-20,Approve,20,20,Yes
+CR-1127,Facilities,2023-09-24,2023-10-12,Approve,15,14,Yes
+CR-1127,Infection Prevention,2023-09-24,2023-10-03,Approve,5,7,No
+CR-1127,Sterile Processing,2023-09-24,2023-10-02,Approve,7,6,Yes
+CR-1127,Equipment Depot,2023-09-24,2023-09-29,Approve,5,5,Yes
+CR-1032,Biomed,2023-09-04,2023-09-15,Approve,10,9,Yes
+CR-1032,Clinical Technology,2023-09-04,2023-09-26,Approve,15,16,No
+CR-1032,Regional Digital Health,2023-09-04,2023-09-20,Approve,20,12,Yes
+CR-1032,Facilities,2023-09-04,2023-09-22,Approve,15,14,Yes
+CR-1032,Infection Prevention,2023-09-04,2023-09-11,Approve,5,5,Yes
+CR-1032,Sterile Processing,2023-09-04,2023-09-07,Approve,7,3,Yes
+CR-1032,Equipment Depot,2023-09-04,2023-09-11,Approve,5,5,Yes
+CR-1070,Biomed,2023-09-15,2023-09-21,Approve,10,4,Yes
+CR-1070,Clinical Technology,2023-09-15,2023-09-27,Approve,15,8,Yes
+CR-1070,Regional Digital Health,2023-09-15,2023-10-13,Approve,20,20,Yes
+CR-1070,Facilities,2023-09-15,2023-10-20,Approve,15,25,No
+CR-1070,Infection Prevention,2023-09-15,2023-09-25,Approve,5,6,No
+CR-1070,Sterile Processing,2023-09-15,2023-09-26,Approve,7,7,Yes
+CR-1070,Equipment Depot,2023-09-15,2023-09-21,Approve,5,4,Yes
+CR-1132,Biomed,2023-08-18,2023-08-28,Approve,10,6,Yes
+CR-1132,Clinical Technology,2023-08-18,2023-09-05,Approve,15,12,Yes
+CR-1132,Regional Digital Health,2023-08-18,2023-10-17,Approve,20,42,No
+CR-1132,Facilities,2023-08-18,2023-08-28,Approve,15,6,Yes
+CR-1132,Infection Prevention,2023-08-18,2023-08-23,Reject,5,3,Yes
+CR-1132,Sterile Processing,2023-08-18,2023-08-23,Approve,7,3,Yes
+CR-1132,Equipment Depot,2023-08-18,2023-08-25,Approve,5,5,Yes
+CR-1079,Biomed,2023-09-18,2023-09-25,Approve,10,5,Yes
+CR-1079,Clinical Technology,2023-09-18,2023-10-03,Reject,15,11,Yes
+CR-1079,Regional Digital Health,2023-09-18,2023-12-19,Approve,20,66,No
+CR-1079,Facilities,2023-09-18,2023-09-26,Approve,15,6,Yes
+CR-1079,Infection Prevention,2023-09-18,2023-09-21,Approve,5,3,Yes
+CR-1079,Sterile Processing,2023-09-18,2023-09-20,Approve,7,2,Yes
+CR-1079,Equipment Depot,2023-09-18,2023-09-20,Approve,5,2,Yes
+CR-1079,Imaging Biomed,2023-09-18,2023-10-10,Approve,10,16,No
+CR-1054,Biomed,2023-09-10,2023-09-25,Approve,10,11,No
+CR-1054,Clinical Technology,2023-09-10,2023-09-21,Approve,15,9,Yes
+CR-1054,Regional Digital Health,2023-09-10,2023-10-03,Approve,20,17,Yes
+CR-1054,Facilities,2023-09-10,2023-10-03,Approve,15,17,No
+CR-1054,Infection Prevention,2023-09-10,2023-09-14,Approve,5,4,Yes
+CR-1054,Sterile Processing,2023-09-10,2023-09-18,Approve,7,6,Yes
+CR-1054,Equipment Depot,2023-09-10,2023-09-22,Approve,5,10,No
+CR-1089,Biomed,2023-09-12,2023-10-03,Approve,10,15,No
+CR-1089,Clinical Technology,2023-09-12,2023-10-20,Approve,15,28,No
+CR-1089,Regional Digital Health,2023-09-12,2023-10-05,Approve,20,17,Yes
+CR-1089,Facilities,2023-09-12,2023-10-06,Approve,15,18,No
+CR-1089,Infection Prevention,2023-09-12,2023-09-15,Approve,5,3,Yes
+CR-1089,Sterile Processing,2023-09-12,2023-09-14,Approve,7,2,Yes
+CR-1089,Equipment Depot,2023-09-12,2023-09-14,Approve,5,2,Yes
+CR-1089,Imaging Biomed,2023-09-12,2023-09-20,Approve,10,6,Yes
+CR-1144,Biomed,2023-08-31,2023-09-13,Approve,10,9,Yes
+CR-1144,Clinical Technology,2023-08-31,2023-09-15,Approve,15,11,Yes
+CR-1144,Regional Digital Health,2023-08-31,2023-10-06,Approve,20,26,No
+CR-1144,Facilities,2023-08-31,2023-09-13,Approve,15,9,Yes
+CR-1144,Infection Prevention,2023-08-31,2023-09-05,Approve,5,3,Yes
+CR-1144,Sterile Processing,2023-08-31,2023-09-15,Approve,7,11,No
+CR-1144,Equipment Depot,2023-08-31,2023-09-05,Approve,5,3,Yes
+CR-1102,Biomed,2023-09-10,2023-09-19,Approve,10,7,Yes
+CR-1102,Clinical Technology,2023-09-10,2023-09-26,Approve,15,12,Yes
+CR-1102,Regional Digital Health,2023-09-10,2023-09-22,Approve,20,10,Yes
+CR-1102,Facilities,2023-09-10,2023-10-19,Approve,15,29,No
+CR-1102,Infection Prevention,2023-09-10,2023-09-15,Approve,5,5,Yes
+CR-1102,Sterile Processing,2023-09-10,2023-09-18,Approve,7,6,Yes
+CR-1102,Equipment Depot,2023-09-10,2023-09-13,Approve,5,3,Yes
+CR-1087,Biomed,2023-09-26,2023-10-06,Approve,10,8,Yes
+CR-1087,Clinical Technology,2023-09-26,2023-10-31,Approve,15,25,No
+CR-1087,Regional Digital Health,2023-09-26,2023-10-23,Approve,20,19,Yes
+CR-1087,Facilities,2023-09-26,2023-10-25,Approve,15,21,No
+CR-1087,Infection Prevention,2023-09-26,2023-09-27,Approve,5,1,Yes
+CR-1087,Sterile Processing,2023-09-26,2023-09-29,Approve,7,3,Yes
+CR-1087,Equipment Depot,2023-09-26,2023-10-02,Approve,5,4,Yes
+CR-1126,Biomed,2023-09-17,2023-09-27,Approve,10,8,Yes
+CR-1126,Clinical Technology,2023-09-17,2023-10-19,Approve,15,24,No
+CR-1126,Regional Digital Health,2023-09-17,2023-10-17,Approve,20,22,No
+CR-1126,Facilities,2023-09-17,2023-09-26,Approve,15,7,Yes
+CR-1126,Infection Prevention,2023-09-17,2023-09-21,Approve,5,4,Yes
+CR-1126,Sterile Processing,2023-09-17,2023-09-29,Approve,7,10,No
+CR-1126,Equipment Depot,2023-09-17,2023-09-19,Approve,5,2,Yes
+CR-1131,Biomed,2023-09-20,2023-09-26,Approve,10,4,Yes
+CR-1131,Clinical Technology,2023-09-20,2023-10-03,Approve,15,9,Yes
+CR-1131,Regional Digital Health,2023-09-20,2023-12-22,Approve,20,67,No
+CR-1131,Facilities,2023-09-20,2023-10-04,Approve,15,10,Yes
+CR-1131,Infection Prevention,2023-09-20,2023-09-21,Approve,5,1,Yes
+CR-1131,Sterile Processing,2023-09-20,2023-10-03,Approve,7,9,No
+CR-1131,Equipment Depot,2023-09-20,2023-09-27,Approve,5,5,Yes
+CR-1091,Biomed,2023-09-19,2023-10-05,Approve,10,12,No
+CR-1091,Clinical Technology,2023-09-19,2023-10-19,Approve,15,22,No
+CR-1091,Regional Digital Health,2023-09-19,2023-10-13,Approve,20,18,Yes
+CR-1091,Facilities,2023-09-19,2023-09-28,Approve,15,7,Yes
+CR-1091,Infection Prevention,2023-09-19,2023-09-21,Approve,5,2,Yes
+CR-1091,Sterile Processing,2023-09-19,2023-09-22,Approve,7,3,Yes
+CR-1091,Equipment Depot,2023-09-19,2023-09-22,Approve,5,3,Yes
+CR-1122,Biomed,2023-09-18,2023-09-28,Approve,10,8,Yes
+CR-1122,Clinical Technology,2023-09-18,2023-11-01,Approve,15,32,No
+CR-1122,Regional Digital Health,2023-09-18,2023-11-07,Approve,20,36,No
+CR-1122,Facilities,2023-09-18,2023-10-10,Approve,15,16,No
+CR-1122,Infection Prevention,2023-09-18,2023-09-28,Approve,5,8,No
+CR-1122,Sterile Processing,2023-09-18,2023-09-28,Approve,7,8,No
+CR-1122,Equipment Depot,2023-09-18,2023-09-20,Approve,5,2,Yes
+CR-1141,Biomed,2023-09-19,2023-10-11,Approve,10,16,No
+CR-1141,Clinical Technology,2023-09-19,2023-10-31,Approve,15,30,No
+CR-1141,Regional Digital Health,2023-09-19,2023-10-05,Approve,20,12,Yes
+CR-1141,Facilities,2023-09-19,2023-10-18,Approve,15,21,No
+CR-1141,Infection Prevention,2023-09-19,2023-09-22,Approve,5,3,Yes
+CR-1141,Sterile Processing,2023-09-19,2023-09-25,Approve,7,4,Yes
+CR-1141,Equipment Depot,2023-09-19,2023-09-22,Approve,5,3,Yes
+CR-1118,Biomed,2023-09-12,2023-10-04,Reject,10,16,No
+CR-1118,Clinical Technology,2023-09-12,2023-10-09,Approve,15,19,No
+CR-1118,Regional Digital Health,2023-09-12,2023-09-22,Approve,20,8,Yes
+CR-1118,Facilities,2023-09-12,2023-09-26,Approve,15,10,Yes
+CR-1118,Infection Prevention,2023-09-12,2023-09-15,Approve,5,3,Yes
+CR-1118,Sterile Processing,2023-09-12,2023-09-25,Approve,7,9,No
+CR-1118,Equipment Depot,2023-09-12,2023-09-20,Approve,5,6,No
+CR-1143,Biomed,2023-09-26,2023-10-12,Reject,10,12,No
+CR-1143,Clinical Technology,2023-09-26,2023-12-05,Approve,15,50,No
+CR-1143,Regional Digital Health,2023-09-26,2023-11-29,Approve,20,46,No
+CR-1143,Facilities,2023-09-26,2023-11-06,Approve,15,29,No
+CR-1143,Infection Prevention,2023-09-26,2023-10-02,Approve,5,4,Yes
+CR-1143,Sterile Processing,2023-09-26,2023-09-28,Approve,7,2,Yes
+CR-1143,Equipment Depot,2023-09-26,2023-10-02,Approve,5,4,Yes
+CR-1034,Biomed,2023-10-28,2023-11-06,Approve,10,6,Yes
+CR-1034,Clinical Technology,2023-10-28,2023-11-17,Approve,15,15,Yes
+CR-1034,Regional Digital Health,2023-10-28,2023-11-22,Approve,20,18,Yes
+CR-1034,Facilities,2023-10-28,2023-11-07,Approve,15,7,Yes
+CR-1034,Infection Prevention,2023-10-28,2023-11-01,Approve,5,3,Yes
+CR-1034,Sterile Processing,2023-10-28,2023-10-31,Approve,7,2,Yes
+CR-1034,Equipment Depot,2023-10-28,2023-11-01,Approve,5,3,Yes
+CR-1134,Biomed,2023-09-26,2023-10-04,Approve,10,6,Yes
+CR-1134,Clinical Technology,2023-09-26,2023-10-26,Approve,15,22,No
+CR-1134,Regional Digital Health,2023-09-26,2023-10-20,Approve,20,18,Yes
+CR-1134,Facilities,2023-09-26,2023-10-25,Approve,15,21,No
+CR-1134,Infection Prevention,2023-09-26,2023-10-04,Approve,5,6,No
+CR-1134,Sterile Processing,2023-09-26,2023-10-04,Approve,7,6,Yes
+CR-1134,Equipment Depot,2023-09-26,2023-10-05,Approve,5,7,No
+CR-1080,Biomed,2023-09-21,2023-09-29,Approve,10,6,Yes
+CR-1080,Clinical Technology,2023-09-21,2023-10-13,Approve,15,16,No
+CR-1080,Regional Digital Health,2023-09-21,2023-10-17,Approve,20,18,Yes
+CR-1080,Facilities,2023-09-21,2023-10-30,Approve,15,27,No
+CR-1080,Infection Prevention,2023-09-21,2023-10-02,Approve,5,7,No
+CR-1080,Sterile Processing,2023-09-21,2023-09-28,Approve,7,5,Yes
+CR-1080,Equipment Depot,2023-09-21,2023-09-25,Approve,5,2,Yes
+CR-1124,Biomed,2023-10-25,2023-11-03,Approve,10,7,Yes
+CR-1124,Clinical Technology,2023-10-25,2023-12-20,Approve,15,40,No
+CR-1124,Regional Digital Health,2023-10-25,2023-11-17,Approve,20,17,Yes
+CR-1124,Facilities,2023-10-25,2023-11-08,Approve,15,10,Yes
+CR-1124,Infection Prevention,2023-10-25,2023-11-08,Approve,5,10,No
+CR-1124,Sterile Processing,2023-10-25,2023-10-30,Approve,7,3,Yes
+CR-1124,Equipment Depot,2023-10-25,2023-10-27,Approve,5,2,Yes
+CR-1107,Biomed,2023-09-30,2023-10-05,Approve,10,4,Yes
+CR-1107,Clinical Technology,2023-09-30,2023-10-27,Approve,15,20,No
+CR-1107,Regional Digital Health,2023-09-30,2023-10-30,Approve,20,21,No
+CR-1107,Facilities,2023-09-30,2023-10-16,Approve,15,11,Yes
+CR-1107,Infection Prevention,2023-09-30,2023-10-03,Approve,5,2,Yes
+CR-1107,Sterile Processing,2023-09-30,2023-10-06,Approve,7,5,Yes
+CR-1107,Equipment Depot,2023-09-30,2023-10-05,Approve,5,4,Yes
+CR-1140,Biomed,2023-10-13,2023-10-25,Approve,10,8,Yes
+CR-1140,Clinical Technology,2023-10-13,2023-11-21,Approve,15,27,No
+CR-1140,Regional Digital Health,2023-10-13,2023-11-20,Approve,20,26,No
+CR-1140,Facilities,2023-10-13,2023-10-27,Approve,15,10,Yes
+CR-1140,Infection Prevention,2023-10-13,2023-10-19,Approve,5,4,Yes
+CR-1140,Sterile Processing,2023-10-13,2023-10-24,Approve,7,7,Yes
+CR-1140,Equipment Depot,2023-10-13,2023-10-17,Approve,5,2,Yes
+CR-1038,Biomed,2023-10-07,2023-10-19,Reject,10,9,Yes
+CR-1038,Clinical Technology,2023-10-07,2023-11-08,Approve,15,23,No
+CR-1038,Regional Digital Health,2023-10-07,2023-11-13,Approve,20,26,No
+CR-1038,Facilities,2023-10-07,2023-10-24,Approve,15,12,Yes
+CR-1038,Infection Prevention,2023-10-07,2023-10-17,Approve,5,7,No
+CR-1038,Sterile Processing,2023-10-07,2023-10-11,Approve,7,3,Yes
+CR-1038,Equipment Depot,2023-10-07,2023-10-19,Approve,5,9,No
+CR-1057,Biomed,2023-10-13,2023-10-27,Approve,10,10,Yes
+CR-1057,Clinical Technology,2023-10-13,2023-11-22,Approve,15,28,No
+CR-1057,Regional Digital Health,2023-10-13,2023-11-20,Approve,20,26,No
+CR-1057,Facilities,2023-10-13,2023-11-02,Approve,15,14,Yes
+CR-1057,Infection Prevention,2023-10-13,2023-10-17,Approve,5,2,Yes
+CR-1057,Sterile Processing,2023-10-13,2023-10-23,Approve,7,6,Yes
+CR-1057,Equipment Depot,2023-10-13,2023-10-17,Approve,5,2,Yes
+CR-1095,Biomed,2023-10-02,2023-10-09,Approve,10,5,Yes
+CR-1095,Clinical Technology,2023-10-02,2023-10-19,Approve,15,13,Yes
+CR-1095,Regional Digital Health,2023-10-02,2023-10-20,Approve,20,14,Yes
+CR-1095,Facilities,2023-10-02,2023-10-18,Approve,15,12,Yes
+CR-1095,Infection Prevention,2023-10-02,2023-10-05,Approve,5,3,Yes
+CR-1095,Sterile Processing,2023-10-02,2023-10-10,Approve,7,6,Yes
+CR-1095,Equipment Depot,2023-10-02,2023-10-09,Approve,5,5,Yes
+CR-1123,Biomed,2023-10-07,2023-10-18,Approve,10,8,Yes
+CR-1123,Clinical Technology,2023-10-07,2023-10-26,Approve,15,14,Yes
+CR-1123,Regional Digital Health,2023-10-07,2023-11-01,Approve,20,18,Yes
+CR-1123,Facilities,2023-10-07,2023-10-25,Approve,15,13,Yes
+CR-1123,Infection Prevention,2023-10-07,2023-10-11,Approve,5,3,Yes
+CR-1123,Sterile Processing,2023-10-07,2023-10-13,Approve,7,5,Yes
+CR-1123,Equipment Depot,2023-10-07,2023-10-10,Approve,5,2,Yes
+CR-1028,Biomed,2023-09-30,2023-10-06,Approve,10,5,Yes
+CR-1028,Clinical Technology,2023-09-30,2023-10-16,Approve,15,11,Yes
+CR-1028,Regional Digital Health,2023-09-30,2023-10-13,Approve,20,10,Yes
+CR-1028,Facilities,2023-09-30,2023-10-11,Approve,15,8,Yes
+CR-1028,Infection Prevention,2023-09-30,2023-10-05,Approve,5,4,Yes
+CR-1028,Sterile Processing,2023-09-30,2023-10-17,Approve,7,12,No
+CR-1028,Equipment Depot,2023-09-30,2023-10-04,Approve,5,3,Yes
+CR-1081,Biomed,2023-11-07,2023-11-17,Approve,10,8,Yes
+CR-1081,Clinical Technology,2023-11-07,2023-11-17,Approve,15,8,Yes
+CR-1081,Regional Digital Health,2023-11-07,2023-12-07,Approve,20,22,No
+CR-1081,Facilities,2023-11-07,2023-11-23,Approve,15,12,Yes
+CR-1081,Infection Prevention,2023-11-07,2023-11-13,Approve,5,4,Yes
+CR-1081,Sterile Processing,2023-11-07,2023-11-10,Approve,7,3,Yes
+CR-1081,Equipment Depot,2023-11-07,2023-11-10,Approve,5,3,Yes
+CR-1021,Biomed,2023-10-23,2023-11-23,Approve,10,23,No
+CR-1021,Clinical Technology,2023-10-23,2023-11-10,Approve,15,14,Yes
+CR-1021,Regional Digital Health,2023-10-23,2023-11-22,Approve,20,22,No
+CR-1021,Facilities,2023-10-23,2023-11-09,Approve,15,13,Yes
+CR-1021,Infection Prevention,2023-10-23,2023-10-25,Approve,5,2,Yes
+CR-1021,Sterile Processing,2023-10-23,2023-11-02,Approve,7,8,No
+CR-1021,Equipment Depot,2023-10-23,2023-10-25,Approve,5,2,Yes
+CR-1021,Imaging Biomed,2023-10-23,2023-11-03,Approve,10,9,Yes
+CR-1099,Biomed,2023-11-10,2023-11-16,Approve,10,4,Yes
+CR-1099,Clinical Technology,2023-11-10,2023-12-05,Approve,15,17,No
+CR-1099,Regional Digital Health,2023-11-10,2023-11-28,Approve,20,12,Yes
+CR-1099,Facilities,2023-11-10,2023-11-28,Reject,15,12,Yes
+CR-1099,Infection Prevention,2023-11-10,2023-11-15,Approve,5,3,Yes
+CR-1099,Sterile Processing,2023-11-10,2023-12-13,Approve,7,23,No
+CR-1099,Equipment Depot,2023-11-10,2023-11-16,Approve,5,4,Yes
+CR-1099,Imaging Biomed,2023-11-10,2023-11-29,Approve,10,13,No
+CR-1056,Biomed,2023-10-06,2023-10-19,Approve,10,9,Yes
+CR-1056,Clinical Technology,2023-10-06,2023-10-30,Approve,15,16,No
+CR-1056,Regional Digital Health,2023-10-06,2023-11-08,Approve,20,23,No
+CR-1056,Facilities,2023-10-06,2023-10-18,Approve,15,8,Yes
+CR-1056,Infection Prevention,2023-10-06,2023-10-13,Approve,5,5,Yes
+CR-1056,Sterile Processing,2023-10-06,2023-10-20,Approve,7,10,No
+CR-1056,Equipment Depot,2023-10-06,2023-10-12,Approve,5,4,Yes
+CR-1056,Imaging Biomed,2023-10-06,2023-10-19,Approve,10,9,Yes
+CR-1111,Biomed,2023-10-19,2023-11-03,Approve,10,11,No
+CR-1111,Clinical Technology,2023-10-19,2023-11-06,Approve,15,12,Yes
+CR-1111,Regional Digital Health,2023-10-19,2023-11-06,Approve,20,12,Yes
+CR-1111,Facilities,2023-10-19,2023-12-08,Approve,15,36,No
+CR-1111,Infection Prevention,2023-10-19,2023-10-24,Approve,5,3,Yes
+CR-1111,Sterile Processing,2023-10-19,2023-10-24,Approve,7,3,Yes
+CR-1111,Equipment Depot,2023-10-19,2023-10-23,Approve,5,2,Yes
+CR-1049,Biomed,2023-10-10,2023-10-19,Approve,10,7,Yes
+CR-1049,Clinical Technology,2023-10-10,2023-10-25,Approve,15,11,Yes
+CR-1049,Regional Digital Health,2023-10-10,2023-10-27,Approve,20,13,Yes
+CR-1049,Facilities,2023-10-10,2023-10-25,Approve,15,11,Yes
+CR-1049,Infection Prevention,2023-10-10,2023-10-13,Approve,5,3,Yes
+CR-1049,Sterile Processing,2023-10-10,2023-10-12,Approve,7,2,Yes
+CR-1049,Equipment Depot,2023-10-10,2023-10-12,Approve,5,2,Yes
+CR-1049,Imaging Biomed,2023-10-10,2023-10-24,Approve,10,10,Yes
+CR-1053,Biomed,2023-09-21,2023-10-10,Reject,10,13,No
+CR-1053,Clinical Technology,2023-09-21,2023-10-18,Approve,15,19,No
+CR-1053,Regional Digital Health,2023-09-21,2023-10-30,Approve,20,27,No
+CR-1053,Facilities,2023-09-21,2023-10-25,Approve,15,24,No
+CR-1053,Infection Prevention,2023-09-21,2023-09-25,Approve,5,2,Yes
+CR-1053,Sterile Processing,2023-09-21,2023-09-27,Approve,7,4,Yes
+CR-1053,Equipment Depot,2023-09-21,2023-09-25,Approve,5,2,Yes
+CR-1104,Biomed,2023-10-07,2023-10-11,Approve,10,3,Yes
+CR-1104,Clinical Technology,2023-10-07,2023-10-30,Approve,15,16,No
+CR-1104,Regional Digital Health,2023-10-07,2023-11-01,Approve,20,18,Yes
+CR-1104,Facilities,2023-10-07,2023-10-30,Approve,15,16,No
+CR-1104,Infection Prevention,2023-10-07,2023-10-11,Reject,5,3,Yes
+CR-1104,Sterile Processing,2023-10-07,2023-10-10,Approve,7,2,Yes
+CR-1104,Equipment Depot,2023-10-07,2023-10-11,Approve,5,3,Yes
+CR-1005,Biomed,2023-10-23,2023-11-09,Approve,10,13,No
+CR-1005,Clinical Technology,2023-10-23,2023-11-06,Approve,15,10,Yes
+CR-1005,Regional Digital Health,2023-10-23,2023-12-04,Approve,20,30,No
+CR-1005,Facilities,2023-10-23,2023-12-01,Approve,15,29,No
+CR-1005,Infection Prevention,2023-10-23,2023-10-27,Approve,5,4,Yes
+CR-1005,Sterile Processing,2023-10-23,2023-10-30,Approve,7,5,Yes
+CR-1005,Equipment Depot,2023-10-23,2023-11-01,Approve,5,7,No
+CR-1011,Biomed,2023-11-12,2023-11-17,Approve,10,5,Yes
+CR-1011,Clinical Technology,2023-11-12,2023-11-21,Approve,15,7,Yes
+CR-1011,Regional Digital Health,2023-11-12,2024-01-08,Approve,20,41,No
+CR-1011,Facilities,2023-11-12,2024-01-08,Approve,15,41,No
+CR-1011,Infection Prevention,2023-11-12,2023-11-13,Approve,5,1,Yes
+CR-1011,Sterile Processing,2023-11-12,2023-11-23,Approve,7,9,No
+CR-1011,Equipment Depot,2023-11-12,2023-11-14,Approve,5,2,Yes
+CR-1048,Biomed,2023-10-15,2023-10-27,Approve,10,10,Yes
+CR-1048,Clinical Technology,2023-10-15,2023-12-11,Approve,15,41,No
+CR-1048,Regional Digital Health,2023-10-15,2023-11-02,Approve,20,14,Yes
+CR-1048,Facilities,2023-10-15,2023-11-10,Approve,15,20,No
+CR-1048,Infection Prevention,2023-10-15,2023-10-20,Approve,5,5,Yes
+CR-1048,Sterile Processing,2023-10-15,2023-10-25,Approve,7,8,No
+CR-1048,Equipment Depot,2023-10-15,2023-10-20,Approve,5,5,Yes
+CR-1112,Biomed,2023-10-10,2023-10-23,Approve,10,9,Yes
+CR-1112,Clinical Technology,2023-10-10,2023-11-15,Approve,15,26,No
+CR-1112,Regional Digital Health,2023-10-10,2023-10-25,Approve,20,11,Yes
+CR-1112,Facilities,2023-10-10,2023-11-02,Approve,15,17,No
+CR-1112,Infection Prevention,2023-10-10,2023-10-12,Approve,5,2,Yes
+CR-1112,Sterile Processing,2023-10-10,2023-10-23,Approve,7,9,No
+CR-1112,Equipment Depot,2023-10-10,2023-10-12,Approve,5,2,Yes
+CR-1058,Biomed,2023-10-20,2023-10-30,Approve,10,6,Yes
+CR-1058,Clinical Technology,2023-10-20,2023-11-30,Approve,15,29,No
+CR-1058,Regional Digital Health,2023-10-20,2023-11-07,Approve,20,12,Yes
+CR-1058,Facilities,2023-10-20,2023-11-06,Approve,15,11,Yes
+CR-1058,Infection Prevention,2023-10-20,2023-10-24,Approve,5,2,Yes
+CR-1058,Sterile Processing,2023-10-20,2023-10-26,Approve,7,4,Yes
+CR-1058,Equipment Depot,2023-10-20,2023-10-25,Approve,5,3,Yes
+CR-1088,Biomed,2023-10-24,2023-12-08,Approve,10,33,No
+CR-1088,Clinical Technology,2023-10-24,2023-11-20,Approve,15,19,No
+CR-1088,Regional Digital Health,2023-10-24,2023-11-10,Approve,20,13,Yes
+CR-1088,Facilities,2023-10-24,2023-11-15,Approve,15,16,No
+CR-1088,Infection Prevention,2023-10-24,2023-10-27,Approve,5,3,Yes
+CR-1088,Sterile Processing,2023-10-24,2023-10-26,Approve,7,2,Yes
+CR-1088,Equipment Depot,2023-10-24,2023-10-26,Approve,5,2,Yes
+CR-1088,Imaging Biomed,2023-10-24,2023-11-03,Approve,10,8,Yes
+CR-1139,Biomed,2023-12-02,2023-12-28,Approve,10,19,No
+CR-1139,Clinical Technology,2023-12-02,2023-12-18,Approve,15,11,Yes
+CR-1139,Regional Digital Health,2023-12-02,2024-01-05,Approve,20,25,No
+CR-1139,Facilities,2023-12-02,2023-12-21,Approve,15,14,Yes
+CR-1139,Infection Prevention,2023-12-02,2023-12-07,Approve,5,4,Yes
+CR-1139,Sterile Processing,2023-12-02,2023-12-14,Approve,7,9,No
+CR-1139,Equipment Depot,2023-12-02,2023-12-07,Approve,5,4,Yes
+CR-1145,Biomed,2023-10-16,2023-10-25,Approve,10,7,Yes
+CR-1145,Clinical Technology,2023-10-16,2023-11-06,Approve,15,15,Yes
+CR-1145,Regional Digital Health,2023-10-16,2023-10-31,Approve,20,11,Yes
+CR-1145,Facilities,2023-10-16,2023-11-17,Approve,15,24,No
+CR-1145,Infection Prevention,2023-10-16,2023-10-23,Approve,5,5,Yes
+CR-1145,Sterile Processing,2023-10-16,2023-10-20,Approve,7,4,Yes
+CR-1145,Equipment Depot,2023-10-16,2023-10-20,Approve,5,4,Yes
+CR-1002,Biomed,2023-10-26,2023-10-31,Approve,10,3,Yes
+CR-1002,Clinical Technology,2023-10-26,2023-11-02,Approve,15,5,Yes
+CR-1002,Regional Digital Health,2023-10-26,2023-12-15,Approve,20,36,No
+CR-1002,Facilities,2023-10-26,2023-11-06,Approve,15,7,Yes
+CR-1002,Infection Prevention,2023-10-26,2023-11-08,Approve,5,9,No
+CR-1002,Sterile Processing,2023-10-26,2023-11-06,Approve,7,7,Yes
+CR-1002,Equipment Depot,2023-10-26,2023-11-01,Approve,5,4,Yes
+CR-1002,Imaging Biomed,2023-10-26,2023-11-02,Approve,10,5,Yes
+CR-1055,Biomed,2023-10-26,2023-10-31,Approve,10,3,Yes
+CR-1055,Clinical Technology,2023-10-26,2023-11-23,Approve,15,20,No
+CR-1055,Regional Digital Health,2023-10-26,2023-11-15,Approve,20,14,Yes
+CR-1055,Facilities,2023-10-26,2023-11-15,Approve,15,14,Yes
+CR-1055,Infection Prevention,2023-10-26,2023-11-02,Approve,5,5,Yes
+CR-1055,Sterile Processing,2023-10-26,2023-11-09,Approve,7,10,No
+CR-1055,Equipment Depot,2023-10-26,2023-11-02,Approve,5,5,Yes
+CR-1055,Imaging Biomed,2023-10-26,2023-11-09,Approve,10,10,Yes
+CR-1063,Biomed,2023-11-17,2023-11-28,Approve,10,7,Yes
+CR-1063,Clinical Technology,2023-11-17,2023-11-22,Approve,15,3,Yes
+CR-1063,Regional Digital Health,2023-11-17,2023-12-07,Approve,20,14,Yes
+CR-1063,Facilities,2023-11-17,2023-12-22,Approve,15,25,No
+CR-1063,Infection Prevention,2023-11-17,2023-11-29,Approve,5,8,No
+CR-1063,Sterile Processing,2023-11-17,2023-11-23,Approve,7,4,Yes
+CR-1063,Equipment Depot,2023-11-17,2023-11-21,Approve,5,2,Yes
+CR-1067,Biomed,2023-11-02,2023-11-13,Approve,10,7,Yes
+CR-1067,Clinical Technology,2023-11-02,2023-11-17,Approve,15,11,Yes
+CR-1067,Regional Digital Health,2023-11-02,2023-12-07,Approve,20,25,No
+CR-1067,Facilities,2023-11-02,2023-11-20,Approve,15,12,Yes
+CR-1067,Infection Prevention,2023-11-02,2023-11-14,Approve,5,8,No
+CR-1067,Sterile Processing,2023-11-02,2023-11-09,Approve,7,5,Yes
+CR-1067,Equipment Depot,2023-11-02,2023-11-07,Approve,5,3,Yes
+CR-1098,Biomed,2023-11-07,2023-12-01,Approve,10,18,No
+CR-1098,Clinical Technology,2023-11-07,2023-11-23,Approve,15,12,Yes
+CR-1098,Regional Digital Health,2023-11-07,2023-12-25,Approve,20,34,No
+CR-1098,Facilities,2023-11-07,2023-11-22,Approve,15,11,Yes
+CR-1098,Infection Prevention,2023-11-07,2023-11-15,Approve,5,6,No
+CR-1098,Sterile Processing,2023-11-07,2023-11-13,Approve,7,4,Yes
+CR-1098,Equipment Depot,2023-11-07,2023-11-09,Approve,5,2,Yes
+CR-1105,Biomed,2023-11-15,2023-11-23,Approve,10,6,Yes
+CR-1105,Clinical Technology,2023-11-15,2023-11-27,Approve,15,8,Yes
+CR-1105,Regional Digital Health,2023-11-15,2023-12-07,Approve,20,16,Yes
+CR-1105,Facilities,2023-11-15,2023-11-27,Approve,15,8,Yes
+CR-1105,Infection Prevention,2023-11-15,2023-11-20,Approve,5,3,Yes
+CR-1105,Sterile Processing,2023-11-15,2023-12-21,Approve,7,26,No
+CR-1105,Equipment Depot,2023-11-15,2023-11-20,Approve,5,3,Yes
+CR-1010,Biomed,2023-11-04,2023-11-15,Approve,10,8,Yes
+CR-1010,Clinical Technology,2023-11-04,2023-11-29,Approve,15,18,No
+CR-1010,Regional Digital Health,2023-11-04,2023-11-29,Reject,20,18,Yes
+CR-1010,Facilities,2023-11-04,2023-11-21,Approve,15,12,Yes
+CR-1010,Infection Prevention,2023-11-04,2023-11-08,Approve,5,3,Yes
+CR-1010,Sterile Processing,2023-11-04,2023-11-14,Approve,7,7,Yes
+CR-1010,Equipment Depot,2023-11-04,2023-11-15,Approve,5,8,No
+CR-1282,Biomed,2024-06-17,2024-06-25,Approve,10,6,Yes
+CR-1282,Clinical Technology,2024-06-17,2024-07-10,Approve,15,17,No
+CR-1282,Regional Digital Health,2024-06-17,2024-07-19,Approve,20,24,No
+CR-1282,Facilities,2024-06-17,2024-07-02,Approve,15,11,Yes
+CR-1282,Infection Prevention,2024-06-17,2024-06-24,Approve,5,5,Yes
+CR-1282,Sterile Processing,2024-06-17,2024-06-21,Approve,7,4,Yes
+CR-1282,Equipment Depot,2024-06-17,2024-06-20,Approve,5,3,Yes
+CR-1256,Biomed,2024-06-10,2024-07-05,Approve,10,19,No
+CR-1256,Clinical Technology,2024-06-10,2024-07-15,Approve,15,25,No
+CR-1256,Regional Digital Health,2024-06-10,2024-06-24,Approve,20,10,Yes
+CR-1256,Facilities,2024-06-10,2024-06-20,Approve,15,8,Yes
+CR-1256,Infection Prevention,2024-06-10,2024-06-14,Approve,5,4,Yes
+CR-1256,Sterile Processing,2024-06-10,2024-06-26,Approve,7,12,No
+CR-1256,Equipment Depot,2024-06-10,2024-06-12,Approve,5,2,Yes
+CR-1315,Biomed,2024-06-23,2024-07-09,Approve,10,12,No
+CR-1315,Clinical Technology,2024-06-23,2024-07-22,Approve,15,21,No
+CR-1315,Regional Digital Health,2024-06-23,2024-09-09,Approve,20,56,No
+CR-1315,Facilities,2024-06-23,2024-07-17,Approve,15,18,No
+CR-1315,Infection Prevention,2024-06-23,2024-06-26,Approve,5,3,Yes
+CR-1315,Sterile Processing,2024-06-23,2024-06-27,Approve,7,4,Yes
+CR-1315,Equipment Depot,2024-06-23,2024-06-26,Approve,5,3,Yes
+CR-1300,Biomed,2024-07-16,2024-07-23,Approve,10,5,Yes
+CR-1300,Clinical Technology,2024-07-16,2024-08-07,Approve,15,16,No
+CR-1300,Regional Digital Health,2024-07-16,2024-08-05,Approve,20,14,Yes
+CR-1300,Facilities,2024-07-16,2024-08-16,Reject,15,23,No
+CR-1300,Infection Prevention,2024-07-16,2024-07-22,Approve,5,4,Yes
+CR-1300,Sterile Processing,2024-07-16,2024-07-23,Approve,7,5,Yes
+CR-1300,Equipment Depot,2024-07-16,2024-07-22,Approve,5,4,Yes
+CR-1305,Biomed,2024-07-12,2024-07-22,Approve,10,6,Yes
+CR-1305,Clinical Technology,2024-07-12,2024-07-24,Approve,15,8,Yes
+CR-1305,Regional Digital Health,2024-07-12,2024-08-14,Approve,20,23,No
+CR-1305,Facilities,2024-07-12,2024-08-01,Approve,15,14,Yes
+CR-1305,Infection Prevention,2024-07-12,2024-07-17,Approve,5,3,Yes
+CR-1305,Sterile Processing,2024-07-12,2024-07-23,Approve,7,7,Yes
+CR-1305,Equipment Depot,2024-07-12,2024-07-22,Approve,5,6,No
+CR-1288,Biomed,2024-07-02,2024-07-12,Approve,10,8,Yes
+CR-1288,Clinical Technology,2024-07-02,2024-07-10,Approve,15,6,Yes
+CR-1288,Regional Digital Health,2024-07-02,2024-08-06,Approve,20,25,No
+CR-1288,Facilities,2024-07-02,2024-07-15,Approve,15,9,Yes
+CR-1288,Infection Prevention,2024-07-02,2024-07-05,Approve,5,3,Yes
+CR-1288,Sterile Processing,2024-07-02,2024-07-09,Approve,7,5,Yes
+CR-1288,Equipment Depot,2024-07-02,2024-07-05,Approve,5,3,Yes
+CR-1296,Biomed,2024-07-04,2024-07-19,Approve,10,11,No
+CR-1296,Clinical Technology,2024-07-04,2024-08-09,Approve,15,26,No
+CR-1296,Regional Digital Health,2024-07-04,2024-09-05,Approve,20,45,No
+CR-1296,Facilities,2024-07-04,2024-07-22,Approve,15,12,Yes
+CR-1296,Infection Prevention,2024-07-04,2024-07-09,Approve,5,3,Yes
+CR-1296,Sterile Processing,2024-07-04,2024-07-12,Approve,7,6,Yes
+CR-1296,Equipment Depot,2024-07-04,2024-07-09,Approve,5,3,Yes
+CR-1290,Biomed,2024-07-19,2024-08-05,Approve,10,11,No
+CR-1290,Clinical Technology,2024-07-19,2024-08-16,Approve,15,20,No
+CR-1290,Regional Digital Health,2024-07-19,2024-08-30,Approve,20,30,No
+CR-1290,Facilities,2024-07-19,2024-08-29,Approve,15,29,No
+CR-1290,Infection Prevention,2024-07-19,2024-07-29,Approve,5,6,No
+CR-1290,Sterile Processing,2024-07-19,2024-07-25,Approve,7,4,Yes
+CR-1290,Equipment Depot,2024-07-19,2024-07-25,Reject,5,4,Yes
+CR-1228,Biomed,2024-07-24,2024-07-26,Approve,10,2,Yes
+CR-1228,Clinical Technology,2024-07-24,2024-08-05,Approve,15,8,Yes
+CR-1228,Regional Digital Health,2024-07-24,2024-08-06,Approve,20,9,Yes
+CR-1228,Facilities,2024-07-24,2024-08-09,Approve,15,12,Yes
+CR-1228,Infection Prevention,2024-07-24,2024-07-30,Approve,5,4,Yes
+CR-1228,Sterile Processing,2024-07-24,2024-08-01,Approve,7,6,Yes
+CR-1228,Equipment Depot,2024-07-24,2024-07-29,Approve,5,3,Yes
+CR-1259,Biomed,2024-07-21,2024-07-29,Approve,10,6,Yes
+CR-1259,Clinical Technology,2024-07-21,2024-08-16,Approve,15,20,No
+CR-1259,Regional Digital Health,2024-07-21,2024-08-08,Approve,20,14,Yes
+CR-1259,Facilities,2024-07-21,2024-08-07,Approve,15,13,Yes
+CR-1259,Infection Prevention,2024-07-21,2024-07-24,Approve,5,3,Yes
+CR-1259,Sterile Processing,2024-07-21,2024-07-23,Approve,7,2,Yes
+CR-1259,Equipment Depot,2024-07-21,2024-07-29,Approve,5,6,No
+CR-1269,Biomed,2024-07-08,2024-07-17,Approve,10,7,Yes
+CR-1269,Clinical Technology,2024-07-08,2024-07-24,Approve,15,12,Yes
+CR-1269,Regional Digital Health,2024-07-08,2024-10-10,Approve,20,68,No
+CR-1269,Facilities,2024-07-08,2024-07-18,Approve,15,8,Yes
+CR-1269,Infection Prevention,2024-07-08,2024-07-11,Approve,5,3,Yes
+CR-1269,Sterile Processing,2024-07-08,2024-07-18,Approve,7,8,No
+CR-1269,Equipment Depot,2024-07-08,2024-07-11,Approve,5,3,Yes
+CR-1269,Imaging Biomed,2024-07-08,2024-07-29,Approve,10,15,No
+CR-1278,Biomed,2024-07-28,2024-08-09,Approve,10,10,Yes
+CR-1278,Clinical Technology,2024-07-28,2024-08-21,Approve,15,18,No
+CR-1278,Regional Digital Health,2024-07-28,2024-08-26,Approve,20,21,No
+CR-1278,Facilities,2024-07-28,2024-08-08,Approve,15,9,Yes
+CR-1278,Infection Prevention,2024-07-28,2024-08-02,Approve,5,5,Yes
+CR-1278,Sterile Processing,2024-07-28,2024-07-30,Approve,7,2,Yes
+CR-1278,Equipment Depot,2024-07-28,2024-08-05,Approve,5,6,No
+CR-1307,Biomed,2024-08-06,2024-08-20,Approve,10,10,Yes
+CR-1307,Clinical Technology,2024-08-06,2024-09-04,Approve,15,21,No
+CR-1307,Regional Digital Health,2024-08-06,2024-09-06,Approve,20,23,No
+CR-1307,Facilities,2024-08-06,2024-08-29,Approve,15,17,No
+CR-1307,Infection Prevention,2024-08-06,2024-08-08,Approve,5,2,Yes
+CR-1307,Sterile Processing,2024-08-06,2024-08-20,Approve,7,10,No
+CR-1307,Equipment Depot,2024-08-06,2024-08-09,Approve,5,3,Yes
+CR-1252,Biomed,2024-07-18,2024-07-29,Approve,10,7,Yes
+CR-1252,Clinical Technology,2024-07-18,2024-08-02,Approve,15,11,Yes
+CR-1252,Regional Digital Health,2024-07-18,2024-09-02,Approve,20,32,No
+CR-1252,Facilities,2024-07-18,2024-08-01,Approve,15,10,Yes
+CR-1252,Infection Prevention,2024-07-18,2024-07-24,Approve,5,4,Yes
+CR-1252,Sterile Processing,2024-07-18,2024-07-23,Approve,7,3,Yes
+CR-1252,Equipment Depot,2024-07-18,2024-07-31,Approve,5,9,No
+CR-1301,Biomed,2024-07-23,2024-08-06,Approve,10,10,Yes
+CR-1301,Clinical Technology,2024-07-23,2024-08-02,Approve,15,8,Yes
+CR-1301,Regional Digital Health,2024-07-23,2024-08-27,Approve,20,25,No
+CR-1301,Facilities,2024-07-23,2024-08-08,Reject,15,12,Yes
+CR-1301,Infection Prevention,2024-07-23,2024-07-30,Approve,5,5,Yes
+CR-1301,Sterile Processing,2024-07-23,2024-07-29,Approve,7,4,Yes
+CR-1301,Equipment Depot,2024-07-23,2024-08-01,Approve,5,7,No
+CR-1301,Imaging Biomed,2024-07-23,2024-08-07,Approve,10,11,No
+CR-1314,Biomed,2024-07-08,2024-07-15,Approve,10,5,Yes
+CR-1314,Clinical Technology,2024-07-08,2024-07-24,Approve,15,12,Yes
+CR-1314,Regional Digital Health,2024-07-08,2024-07-25,Approve,20,13,Yes
+CR-1314,Facilities,2024-07-08,2024-08-02,Approve,15,19,No
+CR-1314,Infection Prevention,2024-07-08,2024-07-11,Approve,5,3,Yes
+CR-1314,Sterile Processing,2024-07-08,2024-07-15,Approve,7,5,Yes
+CR-1314,Equipment Depot,2024-07-08,2024-07-10,Approve,5,2,Yes
+CR-1314,Imaging Biomed,2024-07-08,2024-08-20,Approve,10,31,No
+CR-1272,Biomed,2024-07-27,2024-08-06,Approve,10,7,Yes
+CR-1272,Clinical Technology,2024-07-27,2024-08-27,Reject,15,22,No
+CR-1272,Regional Digital Health,2024-07-27,2024-09-09,Approve,20,31,No
+CR-1272,Facilities,2024-07-27,2024-08-23,Approve,15,20,No
+CR-1272,Infection Prevention,2024-07-27,2024-07-30,Approve,5,2,Yes
+CR-1272,Sterile Processing,2024-07-27,2024-08-01,Approve,7,4,Yes
+CR-1272,Equipment Depot,2024-07-27,2024-07-31,Approve,5,3,Yes
+CR-1286,Biomed,2024-08-10,2024-08-19,Approve,10,6,Yes
+CR-1286,Clinical Technology,2024-08-10,2024-09-03,Approve,15,17,No
+CR-1286,Regional Digital Health,2024-08-10,2024-09-02,Approve,20,16,Yes
+CR-1286,Facilities,2024-08-10,2024-08-23,Approve,15,10,Yes
+CR-1286,Infection Prevention,2024-08-10,2024-08-15,Approve,5,4,Yes
+CR-1286,Sterile Processing,2024-08-10,2024-08-16,Approve,7,5,Yes
+CR-1286,Equipment Depot,2024-08-10,2024-08-14,Approve,5,3,Yes
+CR-1279,Biomed,2024-08-05,2024-08-12,Approve,10,5,Yes
+CR-1279,Clinical Technology,2024-08-05,2024-08-27,Approve,15,16,No
+CR-1279,Regional Digital Health,2024-08-05,2024-09-02,Approve,20,20,Yes
+CR-1279,Facilities,2024-08-05,2024-08-21,Approve,15,12,Yes
+CR-1279,Infection Prevention,2024-08-05,2024-08-07,Approve,5,2,Yes
+CR-1279,Sterile Processing,2024-08-05,2024-08-15,Approve,7,8,No
+CR-1279,Equipment Depot,2024-08-05,2024-08-07,Approve,5,2,Yes
+CR-1224,Biomed,2024-07-20,2024-08-05,Approve,10,11,No
+CR-1224,Clinical Technology,2024-07-20,2024-08-28,Approve,15,28,No
+CR-1224,Regional Digital Health,2024-07-20,2024-09-12,Approve,20,39,No
+CR-1224,Facilities,2024-07-20,2024-08-05,Approve,15,11,Yes
+CR-1224,Infection Prevention,2024-07-20,2024-07-24,Approve,5,3,Yes
+CR-1224,Sterile Processing,2024-07-20,2024-08-01,Approve,7,9,No
+CR-1224,Equipment Depot,2024-07-20,2024-07-25,Approve,5,4,Yes
+CR-1211,Biomed,2024-08-04,2024-08-12,Approve,10,6,Yes
+CR-1211,Clinical Technology,2024-08-04,2024-08-20,Approve,15,12,Yes
+CR-1211,Regional Digital Health,2024-08-04,2024-10-03,Approve,20,44,No
+CR-1211,Facilities,2024-08-04,2024-08-23,Approve,15,15,Yes
+CR-1211,Infection Prevention,2024-08-04,2024-08-06,Approve,5,2,Yes
+CR-1211,Sterile Processing,2024-08-04,2024-08-14,Approve,7,8,No
+CR-1211,Equipment Depot,2024-08-04,2024-08-08,Approve,5,4,Yes
+CR-1245,Biomed,2024-08-04,2024-08-14,Approve,10,8,Yes
+CR-1245,Clinical Technology,2024-08-04,2024-10-11,Approve,15,50,No
+CR-1245,Regional Digital Health,2024-08-04,2024-09-12,Approve,20,29,No
+CR-1245,Facilities,2024-08-04,2024-09-10,Approve,15,27,No
+CR-1245,Infection Prevention,2024-08-04,2024-08-06,Approve,5,2,Yes
+CR-1245,Sterile Processing,2024-08-04,2024-08-20,Approve,7,12,No
+CR-1245,Equipment Depot,2024-08-04,2024-08-09,Approve,5,5,Yes
+CR-1311,Biomed,2024-08-13,2024-08-26,Approve,10,9,Yes
+CR-1311,Clinical Technology,2024-08-13,2024-09-09,Approve,15,19,No
+CR-1311,Regional Digital Health,2024-08-13,2024-09-05,Approve,20,17,Yes
+CR-1311,Facilities,2024-08-13,2024-09-18,Approve,15,26,No
+CR-1311,Infection Prevention,2024-08-13,2024-08-21,Approve,5,6,No
+CR-1311,Sterile Processing,2024-08-13,2024-08-22,Approve,7,7,Yes
+CR-1311,Equipment Depot,2024-08-13,2024-08-16,Approve,5,3,Yes
+CR-1277,Biomed,2024-07-12,2024-07-19,Approve,10,5,Yes
+CR-1277,Clinical Technology,2024-07-12,2024-07-31,Approve,15,13,Yes
+CR-1277,Regional Digital Health,2024-07-12,2024-08-20,Approve,20,27,No
+CR-1277,Facilities,2024-07-12,2024-08-12,Approve,15,21,No
+CR-1277,Infection Prevention,2024-07-12,2024-07-17,Approve,5,3,Yes
+CR-1277,Sterile Processing,2024-07-12,2024-07-16,Approve,7,2,Yes
+CR-1277,Equipment Depot,2024-07-12,2024-07-22,Approve,5,6,No
+CR-1222,Biomed,2024-08-18,2024-09-04,Approve,10,13,No
+CR-1222,Clinical Technology,2024-08-18,2024-08-27,Approve,15,7,Yes
+CR-1222,Regional Digital Health,2024-08-18,2024-09-09,Approve,20,16,Yes
+CR-1222,Facilities,2024-08-18,2024-09-11,Approve,15,18,No
+CR-1222,Infection Prevention,2024-08-18,2024-08-21,Approve,5,3,Yes
+CR-1222,Sterile Processing,2024-08-18,2024-09-02,Approve,7,11,No
+CR-1222,Equipment Depot,2024-08-18,2024-08-23,Approve,5,5,Yes
+CR-1235,Biomed,2024-08-11,2024-08-16,Approve,10,5,Yes
+CR-1235,Clinical Technology,2024-08-11,2024-09-03,Approve,15,17,No
+CR-1235,Regional Digital Health,2024-08-11,2024-08-16,Approve,20,5,Yes
+CR-1235,Facilities,2024-08-11,2024-08-19,Approve,15,6,Yes
+CR-1235,Infection Prevention,2024-08-11,2024-08-22,Approve,5,9,No
+CR-1235,Sterile Processing,2024-08-11,2024-08-21,Approve,7,8,No
+CR-1235,Equipment Depot,2024-08-11,2024-08-16,Approve,5,5,Yes
+CR-1267,Biomed,2024-08-05,2024-08-07,Approve,10,2,Yes
+CR-1267,Clinical Technology,2024-08-05,2024-08-28,Approve,15,17,No
+CR-1267,Regional Digital Health,2024-08-05,2024-08-23,Approve,20,14,Yes
+CR-1267,Facilities,2024-08-05,2024-08-19,Approve,15,10,Yes
+CR-1267,Infection Prevention,2024-08-05,2024-08-09,Approve,5,4,Yes
+CR-1267,Sterile Processing,2024-08-05,2024-08-22,Approve,7,13,No
+CR-1267,Equipment Depot,2024-08-05,2024-08-08,Approve,5,3,Yes
+CR-1310,Biomed,2024-08-27,2024-09-03,Approve,10,5,Yes
+CR-1310,Clinical Technology,2024-08-27,2024-09-06,Approve,15,8,Yes
+CR-1310,Regional Digital Health,2024-08-27,2024-09-12,Approve,20,12,Yes
+CR-1310,Facilities,2024-08-27,2024-09-10,Reject,15,10,Yes
+CR-1310,Infection Prevention,2024-08-27,2024-08-29,Approve,5,2,Yes
+CR-1310,Sterile Processing,2024-08-27,2024-09-03,Approve,7,5,Yes
+CR-1310,Equipment Depot,2024-08-27,2024-08-29,Approve,5,2,Yes
+CR-1260,Biomed,2024-08-07,2024-08-14,Approve,10,5,Yes
+CR-1260,Clinical Technology,2024-08-07,2024-08-28,Approve,15,15,Yes
+CR-1260,Regional Digital Health,2024-08-07,2024-10-03,Approve,20,41,No
+CR-1260,Facilities,2024-08-07,2024-09-04,Approve,15,20,No
+CR-1260,Infection Prevention,2024-08-07,2024-08-13,Approve,5,4,Yes
+CR-1260,Sterile Processing,2024-08-07,2024-08-15,Approve,7,6,Yes
+CR-1260,Equipment Depot,2024-08-07,2024-08-09,Approve,5,2,Yes
+CR-1232,Biomed,2024-09-04,2024-09-17,Approve,10,9,Yes
+CR-1232,Clinical Technology,2024-09-04,2024-09-30,Approve,15,18,No
+CR-1232,Regional Digital Health,2024-09-04,2024-09-20,Approve,20,12,Yes
+CR-1232,Facilities,2024-09-04,2024-09-19,Approve,15,11,Yes
+CR-1232,Infection Prevention,2024-09-04,2024-09-12,Approve,5,6,No
+CR-1232,Sterile Processing,2024-09-04,2024-09-16,Approve,7,8,No
+CR-1232,Equipment Depot,2024-09-04,2024-09-06,Approve,5,2,Yes
+CR-1223,Biomed,2024-08-08,2024-08-27,Approve,10,13,No
+CR-1223,Clinical Technology,2024-08-08,2024-09-05,Approve,15,20,No
+CR-1223,Regional Digital Health,2024-08-08,2024-09-13,Approve,20,26,No
+CR-1223,Facilities,2024-08-08,2024-08-26,Approve,15,12,Yes
+CR-1223,Infection Prevention,2024-08-08,2024-08-12,Approve,5,2,Yes
+CR-1223,Sterile Processing,2024-08-08,2024-08-15,Approve,7,5,Yes
+CR-1223,Equipment Depot,2024-08-08,2024-08-13,Approve,5,3,Yes
+CR-1226,Biomed,2024-07-29,2024-08-09,Approve,10,9,Yes
+CR-1226,Clinical Technology,2024-07-29,2024-09-11,Approve,15,32,No
+CR-1226,Regional Digital Health,2024-07-29,2024-08-15,Approve,20,13,Yes
+CR-1226,Facilities,2024-07-29,2024-08-19,Approve,15,15,Yes
+CR-1226,Infection Prevention,2024-07-29,2024-08-02,Approve,5,4,Yes
+CR-1226,Sterile Processing,2024-07-29,2024-08-05,Approve,7,5,Yes
+CR-1226,Equipment Depot,2024-07-29,2024-07-30,Approve,5,1,Yes
+CR-1226,Imaging Biomed,2024-07-29,2024-08-28,Approve,10,22,No
+CR-1178,Biomed,2024-08-01,2024-08-19,Approve,10,12,No
+CR-1178,Clinical Technology,2024-08-01,2024-09-17,Approve,15,33,No
+CR-1178,Regional Digital Health,2024-08-01,2024-10-30,Approve,20,64,No
+CR-1178,Facilities,2024-08-01,2024-08-16,Approve,15,11,Yes
+CR-1178,Infection Prevention,2024-08-01,2024-08-07,Approve,5,4,Yes
+CR-1178,Sterile Processing,2024-08-01,2024-08-08,Approve,7,5,Yes
+CR-1178,Equipment Depot,2024-08-01,2024-08-08,Approve,5,5,Yes
+CR-1246,Biomed,2024-07-27,2024-08-02,Approve,10,5,Yes
+CR-1246,Clinical Technology,2024-07-27,2024-08-12,Approve,15,11,Yes
+CR-1246,Regional Digital Health,2024-07-27,2024-08-15,Approve,20,14,Yes
+CR-1246,Facilities,2024-07-27,2024-08-21,Approve,15,18,No
+CR-1246,Infection Prevention,2024-07-27,2024-08-02,Approve,5,5,Yes
+CR-1246,Sterile Processing,2024-07-27,2024-08-15,Approve,7,14,No
+CR-1246,Equipment Depot,2024-07-27,2024-08-02,Approve,5,5,Yes
+CR-1306,Biomed,2024-07-31,2024-08-13,Approve,10,9,Yes
+CR-1306,Clinical Technology,2024-07-31,2024-08-22,Approve,15,16,No
+CR-1306,Regional Digital Health,2024-07-31,2024-08-22,Approve,20,16,Yes
+CR-1306,Facilities,2024-07-31,2024-09-25,Approve,15,40,No
+CR-1306,Infection Prevention,2024-07-31,2024-08-07,Approve,5,5,Yes
+CR-1306,Sterile Processing,2024-07-31,2024-08-07,Approve,7,5,Yes
+CR-1306,Equipment Depot,2024-07-31,2024-08-06,Approve,5,4,Yes
+CR-1299,Biomed,2024-08-17,2024-08-21,Approve,10,3,Yes
+CR-1299,Clinical Technology,2024-08-17,2024-08-27,Approve,15,7,Yes
+CR-1299,Regional Digital Health,2024-08-17,2024-09-13,Approve,20,20,Yes
+CR-1299,Facilities,2024-08-17,2024-09-04,Approve,15,13,Yes
+CR-1299,Infection Prevention,2024-08-17,2024-08-23,Approve,5,5,Yes
+CR-1299,Sterile Processing,2024-08-17,2024-08-26,Approve,7,6,Yes
+CR-1299,Equipment Depot,2024-08-17,2024-08-20,Approve,5,2,Yes
+CR-1209,Biomed,2024-08-21,2024-09-11,Approve,10,15,No
+CR-1209,Clinical Technology,2024-08-21,2024-09-03,Approve,15,9,Yes
+CR-1209,Regional Digital Health,2024-08-21,2024-09-02,Approve,20,8,Yes
+CR-1209,Facilities,2024-08-21,2024-09-06,Approve,15,12,Yes
+CR-1209,Infection Prevention,2024-08-21,2024-08-26,Approve,5,3,Yes
+CR-1209,Sterile Processing,2024-08-21,2024-09-05,Approve,7,11,No
+CR-1209,Equipment Depot,2024-08-21,2024-08-27,Approve,5,4,Yes
+CR-1214,Biomed,2024-08-26,2024-09-03,Approve,10,6,Yes
+CR-1214,Clinical Technology,2024-08-26,2024-09-12,Approve,15,13,Yes
+CR-1214,Regional Digital Health,2024-08-26,2024-09-04,Approve,20,7,Yes
+CR-1214,Facilities,2024-08-26,2024-09-13,Approve,15,14,Yes
+CR-1214,Infection Prevention,2024-08-26,2024-08-29,Approve,5,3,Yes
+CR-1214,Sterile Processing,2024-08-26,2024-09-09,Reject,7,10,No
+CR-1214,Equipment Depot,2024-08-26,2024-08-30,Reject,5,4,Yes
+CR-1243,Biomed,2024-08-17,2024-08-23,Approve,10,5,Yes
+CR-1243,Clinical Technology,2024-08-17,2024-09-05,Approve,15,14,Yes
+CR-1243,Regional Digital Health,2024-08-17,2024-09-03,Approve,20,12,Yes
+CR-1243,Facilities,2024-08-17,2024-09-03,Approve,15,12,Yes
+CR-1243,Infection Prevention,2024-08-17,2024-09-03,Approve,5,12,No
+CR-1243,Sterile Processing,2024-08-17,2024-08-23,Approve,7,5,Yes
+CR-1243,Equipment Depot,2024-08-17,2024-08-20,Approve,5,2,Yes
+CR-1244,Biomed,2024-07-31,2024-08-05,Approve,10,3,Yes
+CR-1244,Clinical Technology,2024-07-31,2024-08-26,Approve,15,18,No
+CR-1244,Regional Digital Health,2024-07-31,2024-08-20,Reject,20,14,Yes
+CR-1244,Facilities,2024-07-31,2024-09-25,Approve,15,40,No
+CR-1244,Infection Prevention,2024-07-31,2024-08-02,Approve,5,2,Yes
+CR-1244,Sterile Processing,2024-07-31,2024-08-13,Approve,7,9,No
+CR-1244,Equipment Depot,2024-07-31,2024-08-01,Approve,5,1,Yes
+CR-1244,Imaging Biomed,2024-07-31,2024-08-06,Approve,10,4,Yes
+CR-1215,Biomed,2024-09-18,2024-09-30,Approve,10,8,Yes
+CR-1215,Clinical Technology,2024-09-18,2024-10-07,Approve,15,13,Yes
+CR-1215,Regional Digital Health,2024-09-18,2024-11-04,Approve,20,33,No
+CR-1215,Facilities,2024-09-18,2024-10-02,Approve,15,10,Yes
+CR-1215,Infection Prevention,2024-09-18,2024-09-25,Approve,5,5,Yes
+CR-1215,Sterile Processing,2024-09-18,2024-09-24,Approve,7,4,Yes
+CR-1215,Equipment Depot,2024-09-18,2024-09-25,Approve,5,5,Yes
+CR-1250,Biomed,2024-08-03,2024-08-23,Approve,10,15,No
+CR-1250,Clinical Technology,2024-08-03,2024-09-05,Approve,15,24,No
+CR-1250,Regional Digital Health,2024-08-03,2024-08-15,Approve,20,9,Yes
+CR-1250,Facilities,2024-08-03,2024-08-16,Approve,15,10,Yes
+CR-1250,Infection Prevention,2024-08-03,2024-08-06,Approve,5,2,Yes
+CR-1250,Sterile Processing,2024-08-03,2024-08-13,Approve,7,7,Yes
+CR-1250,Equipment Depot,2024-08-03,2024-08-08,Approve,5,4,Yes
+CR-1250,Imaging Biomed,2024-08-03,2024-08-15,Approve,10,9,Yes
+CR-1313,Biomed,2024-10-14,2024-10-18,Approve,10,4,Yes
+CR-1313,Clinical Technology,2024-10-14,2024-11-08,Approve,15,19,No
+CR-1313,Regional Digital Health,2024-10-14,2024-11-07,Approve,20,18,Yes
+CR-1313,Facilities,2024-10-14,2024-11-01,Approve,15,14,Yes
+CR-1313,Infection Prevention,2024-10-14,2024-10-17,Approve,5,3,Yes
+CR-1313,Sterile Processing,2024-10-14,2024-10-17,Approve,7,3,Yes
+CR-1313,Equipment Depot,2024-10-14,2024-10-16,Approve,5,2,Yes
+CR-1313,Imaging Biomed,2024-10-14,2024-10-22,Approve,10,6,Yes
+CR-1312,Biomed,2024-08-28,2024-09-26,Approve,10,21,No
+CR-1312,Clinical Technology,2024-08-28,2024-09-23,Reject,15,18,No
+CR-1312,Regional Digital Health,2024-08-28,2024-10-09,Approve,20,30,No
+CR-1312,Facilities,2024-08-28,2024-09-24,Approve,15,19,No
+CR-1312,Infection Prevention,2024-08-28,2024-08-30,Approve,5,2,Yes
+CR-1312,Sterile Processing,2024-08-28,2024-09-02,Approve,7,3,Yes
+CR-1312,Equipment Depot,2024-08-28,2024-09-06,Approve,5,7,No
+CR-1253,Biomed,2024-08-03,2024-08-28,Approve,10,18,No
+CR-1253,Clinical Technology,2024-08-03,2024-09-03,Approve,15,22,No
+CR-1253,Regional Digital Health,2024-08-03,2024-08-28,Approve,20,18,Yes
+CR-1253,Facilities,2024-08-03,2024-08-19,Approve,15,11,Yes
+CR-1253,Infection Prevention,2024-08-03,2024-08-14,Approve,5,8,No
+CR-1253,Sterile Processing,2024-08-03,2024-08-12,Approve,7,6,Yes
+CR-1253,Equipment Depot,2024-08-03,2024-08-06,Approve,5,2,Yes
+CR-1240,Biomed,2024-08-26,2024-09-19,Approve,10,18,No
+CR-1240,Clinical Technology,2024-08-26,2024-09-06,Approve,15,9,Yes
+CR-1240,Regional Digital Health,2024-08-26,2024-09-04,Approve,20,7,Yes
+CR-1240,Facilities,2024-08-26,2024-09-30,Approve,15,25,No
+CR-1240,Infection Prevention,2024-08-26,2024-09-03,Approve,5,6,No
+CR-1240,Sterile Processing,2024-08-26,2024-09-16,Approve,7,15,No
+CR-1240,Equipment Depot,2024-08-26,2024-09-02,Approve,5,5,Yes
+CR-1183,Biomed,2024-09-13,2024-09-26,Approve,10,9,Yes
+CR-1183,Clinical Technology,2024-09-13,2024-12-04,Approve,15,58,No
+CR-1183,Regional Digital Health,2024-09-13,2024-10-28,Approve,20,31,No
+CR-1183,Facilities,2024-09-13,2024-10-25,Approve,15,30,No
+CR-1183,Infection Prevention,2024-09-13,2024-09-17,Reject,5,2,Yes
+CR-1183,Sterile Processing,2024-09-13,2024-09-27,Approve,7,10,No
+CR-1183,Equipment Depot,2024-09-13,2024-09-19,Approve,5,4,Yes
+CR-1183,Imaging Biomed,2024-09-13,2024-10-02,Approve,10,13,No
+CR-1284,Biomed,2024-09-08,2024-09-18,Approve,10,8,Yes
+CR-1284,Clinical Technology,2024-09-08,2024-10-02,Approve,15,18,No
+CR-1284,Regional Digital Health,2024-09-08,2024-10-07,Approve,20,21,No
+CR-1284,Facilities,2024-09-08,2024-09-23,Approve,15,11,Yes
+CR-1284,Infection Prevention,2024-09-08,2024-09-16,Approve,5,6,No
+CR-1284,Sterile Processing,2024-09-08,2024-09-16,Approve,7,6,Yes
+CR-1284,Equipment Depot,2024-09-08,2024-09-09,Approve,5,1,Yes
+CR-1264,Biomed,2024-08-29,2024-09-23,Approve,10,17,No
+CR-1264,Clinical Technology,2024-08-29,2024-09-26,Approve,15,20,No
+CR-1264,Regional Digital Health,2024-08-29,2024-09-27,Approve,20,21,No
+CR-1264,Facilities,2024-08-29,2024-09-25,Approve,15,19,No
+CR-1264,Infection Prevention,2024-08-29,2024-08-30,Approve,5,1,Yes
+CR-1264,Sterile Processing,2024-08-29,2024-09-03,Approve,7,3,Yes
+CR-1264,Equipment Depot,2024-08-29,2024-09-05,Approve,5,5,Yes
+CR-1270,Biomed,2024-09-01,2024-09-16,Approve,10,11,No
+CR-1270,Clinical Technology,2024-09-01,2024-10-04,Approve,15,25,No
+CR-1270,Regional Digital Health,2024-09-01,2024-09-23,Approve,20,16,Yes
+CR-1270,Facilities,2024-09-01,2024-09-09,Approve,15,6,Yes
+CR-1270,Infection Prevention,2024-09-01,2024-09-05,Approve,5,4,Yes
+CR-1270,Sterile Processing,2024-09-01,2024-09-12,Approve,7,9,No
+CR-1270,Equipment Depot,2024-09-01,2024-09-05,Approve,5,4,Yes
+CR-1210,Biomed,2024-08-30,2024-09-12,Approve,10,9,Yes
+CR-1210,Clinical Technology,2024-08-30,2024-09-12,Approve,15,9,Yes
+CR-1210,Regional Digital Health,2024-08-30,2024-09-24,Approve,20,17,Yes
+CR-1210,Facilities,2024-08-30,2024-10-16,Approve,15,33,No
+CR-1210,Infection Prevention,2024-08-30,2024-09-05,Approve,5,4,Yes
+CR-1210,Sterile Processing,2024-08-30,2024-09-10,Approve,7,7,Yes
+CR-1210,Equipment Depot,2024-08-30,2024-09-05,Approve,5,4,Yes
+CR-1261,Biomed,2024-08-21,2024-08-28,Approve,10,5,Yes
+CR-1261,Clinical Technology,2024-08-21,2024-09-18,Approve,15,20,No
+CR-1261,Regional Digital Health,2024-08-21,2024-09-12,Approve,20,16,Yes
+CR-1261,Facilities,2024-08-21,2024-09-12,Approve,15,16,No
+CR-1261,Infection Prevention,2024-08-21,2024-08-29,Approve,5,6,No
+CR-1261,Sterile Processing,2024-08-21,2024-09-10,Approve,7,14,No
+CR-1261,Equipment Depot,2024-08-21,2024-08-26,Approve,5,3,Yes
+CR-1212,Biomed,2024-09-10,2024-10-01,Approve,10,15,No
+CR-1212,Clinical Technology,2024-09-10,2024-09-27,Approve,15,13,Yes
+CR-1212,Regional Digital Health,2024-09-10,2024-10-09,Approve,20,21,No
+CR-1212,Facilities,2024-09-10,2024-10-01,Approve,15,15,Yes
+CR-1212,Infection Prevention,2024-09-10,2024-09-13,Approve,5,3,Yes
+CR-1212,Sterile Processing,2024-09-10,2024-09-18,Approve,7,6,Yes
+CR-1212,Equipment Depot,2024-09-10,2024-09-16,Approve,5,4,Yes
+CR-1205,Biomed,2024-08-15,2024-09-06,Approve,10,16,No
+CR-1205,Clinical Technology,2024-08-15,2024-09-10,Approve,15,18,No
+CR-1205,Regional Digital Health,2024-08-15,2024-09-10,Approve,20,18,Yes
+CR-1205,Facilities,2024-08-15,2024-09-04,Approve,15,14,Yes
+CR-1205,Infection Prevention,2024-08-15,2024-08-22,Approve,5,5,Yes
+CR-1205,Sterile Processing,2024-08-15,2024-09-02,Approve,7,12,No
+CR-1205,Equipment Depot,2024-08-15,2024-08-19,Approve,5,2,Yes
+CR-1236,Biomed,2024-09-13,2024-10-08,Approve,10,17,No
+CR-1236,Clinical Technology,2024-09-13,2024-10-03,Approve,15,14,Yes
+CR-1236,Regional Digital Health,2024-09-13,2024-11-04,Approve,20,36,No
+CR-1236,Facilities,2024-09-13,2024-10-09,Approve,15,18,No
+CR-1236,Infection Prevention,2024-09-13,2024-09-18,Approve,5,3,Yes
+CR-1236,Sterile Processing,2024-09-13,2024-09-23,Approve,7,6,Yes
+CR-1236,Equipment Depot,2024-09-13,2024-09-19,Approve,5,4,Yes
+CR-1291,Biomed,2024-10-04,2024-10-21,Approve,10,11,No
+CR-1291,Clinical Technology,2024-10-04,2024-11-06,Approve,15,23,No
+CR-1291,Regional Digital Health,2024-10-04,2024-10-25,Approve,20,15,Yes
+CR-1291,Facilities,2024-10-04,2024-10-23,Approve,15,13,Yes
+CR-1291,Infection Prevention,2024-10-04,2024-10-14,Approve,5,6,No
+CR-1291,Sterile Processing,2024-10-04,2024-10-15,Approve,7,7,Yes
+CR-1291,Equipment Depot,2024-10-04,2024-10-10,Approve,5,4,Yes
+CR-1218,Biomed,2024-08-16,2024-09-02,Approve,10,11,No
+CR-1218,Clinical Technology,2024-08-16,2024-09-02,Approve,15,11,Yes
+CR-1218,Regional Digital Health,2024-08-16,2024-09-13,Approve,20,20,Yes
+CR-1218,Facilities,2024-08-16,2024-09-12,Approve,15,19,No
+CR-1218,Infection Prevention,2024-08-16,2024-08-23,Approve,5,5,Yes
+CR-1218,Sterile Processing,2024-08-16,2024-08-27,Approve,7,7,Yes
+CR-1218,Equipment Depot,2024-08-16,2024-08-21,Approve,5,3,Yes
+CR-1218,Imaging Biomed,2024-08-16,2024-09-09,Approve,10,16,No
+CR-1233,Biomed,2024-09-04,2024-09-18,Approve,10,10,Yes
+CR-1233,Clinical Technology,2024-09-04,2024-09-25,Approve,15,15,Yes
+CR-1233,Regional Digital Health,2024-09-04,2024-10-08,Approve,20,24,No
+CR-1233,Facilities,2024-09-04,2024-09-19,Approve,15,11,Yes
+CR-1233,Infection Prevention,2024-09-04,2024-09-11,Approve,5,5,Yes
+CR-1233,Sterile Processing,2024-09-04,2024-09-11,Approve,7,5,Yes
+CR-1233,Equipment Depot,2024-09-04,2024-09-12,Approve,5,6,No
+CR-1254,Biomed,2024-09-04,2024-10-01,Approve,10,19,No
+CR-1254,Clinical Technology,2024-09-04,2024-09-27,Approve,15,17,No
+CR-1254,Regional Digital Health,2024-09-04,2024-09-30,Approve,20,18,Yes
+CR-1254,Facilities,2024-09-04,2024-09-25,Approve,15,15,Yes
+CR-1254,Infection Prevention,2024-09-04,2024-09-09,Approve,5,3,Yes
+CR-1254,Sterile Processing,2024-09-04,2024-09-17,Approve,7,9,No
+CR-1254,Equipment Depot,2024-09-04,2024-09-06,Approve,5,2,Yes
+CR-1196,Biomed,2024-10-03,2024-10-30,Approve,10,19,No
+CR-1196,Clinical Technology,2024-10-03,2024-10-15,Approve,15,8,Yes
+CR-1196,Regional Digital Health,2024-10-03,2024-11-18,Approve,20,32,No
+CR-1196,Facilities,2024-10-03,2024-10-21,Approve,15,12,Yes
+CR-1196,Infection Prevention,2024-10-03,2024-10-07,Approve,5,2,Yes
+CR-1196,Sterile Processing,2024-10-03,2024-11-27,Approve,7,39,No
+CR-1196,Equipment Depot,2024-10-03,2024-10-14,Approve,5,7,No
+CR-1196,Imaging Biomed,2024-10-03,2024-10-17,Approve,10,10,Yes
+CR-1262,Biomed,2024-08-22,2024-09-02,Approve,10,7,Yes
+CR-1262,Clinical Technology,2024-08-22,2024-09-11,Approve,15,14,Yes
+CR-1262,Regional Digital Health,2024-08-22,2024-10-07,Approve,20,32,No
+CR-1262,Facilities,2024-08-22,2024-09-18,Approve,15,19,No
+CR-1262,Infection Prevention,2024-08-22,2024-08-26,Approve,5,2,Yes
+CR-1262,Sterile Processing,2024-08-22,2024-09-09,Approve,7,12,No
+CR-1262,Equipment Depot,2024-08-22,2024-08-27,Approve,5,3,Yes
+CR-1219,Biomed,2024-09-22,2024-09-26,Approve,10,4,Yes
+CR-1219,Clinical Technology,2024-09-22,2024-10-21,Approve,15,21,No
+CR-1219,Regional Digital Health,2024-09-22,2024-11-04,Approve,20,31,No
+CR-1219,Facilities,2024-09-22,2024-10-14,Approve,15,16,No
+CR-1219,Infection Prevention,2024-09-22,2024-09-27,Approve,5,5,Yes
+CR-1219,Sterile Processing,2024-09-22,2024-09-27,Approve,7,5,Yes
+CR-1219,Equipment Depot,2024-09-22,2024-09-23,Approve,5,1,Yes
+CR-1281,Biomed,2024-10-01,2024-10-04,Approve,10,3,Yes
+CR-1281,Clinical Technology,2024-10-01,2024-11-06,Approve,15,26,No
+CR-1281,Regional Digital Health,2024-10-01,2024-10-21,Approve,20,14,Yes
+CR-1281,Facilities,2024-10-01,2024-10-17,Approve,15,12,Yes
+CR-1281,Infection Prevention,2024-10-01,2024-10-04,Approve,5,3,Yes
+CR-1281,Sterile Processing,2024-10-01,2024-10-30,Approve,7,21,No
+CR-1281,Equipment Depot,2024-10-01,2024-10-03,Approve,5,2,Yes
+CR-1281,Imaging Biomed,2024-10-01,2024-10-14,Approve,10,9,Yes
+CR-1237,Biomed,2024-09-07,2024-09-18,Approve,10,8,Yes
+CR-1237,Clinical Technology,2024-09-07,2024-10-21,Approve,15,31,No
+CR-1237,Regional Digital Health,2024-09-07,2024-09-13,Approve,20,5,Yes
+CR-1237,Facilities,2024-09-07,2024-10-02,Approve,15,18,No
+CR-1237,Infection Prevention,2024-09-07,2024-09-19,Approve,5,9,No
+CR-1237,Sterile Processing,2024-09-07,2024-09-17,Approve,7,7,Yes
+CR-1237,Equipment Depot,2024-09-07,2024-09-13,Approve,5,5,Yes
+CR-1309,Biomed,2024-09-17,2024-10-10,Approve,10,17,No
+CR-1309,Clinical Technology,2024-09-17,2024-09-25,Approve,15,6,Yes
+CR-1309,Regional Digital Health,2024-09-17,2024-09-27,Approve,20,8,Yes
+CR-1309,Facilities,2024-09-17,2024-10-08,Approve,15,15,Yes
+CR-1309,Infection Prevention,2024-09-17,2024-09-23,Approve,5,4,Yes
+CR-1309,Sterile Processing,2024-09-17,2024-09-24,Approve,7,5,Yes
+CR-1309,Equipment Depot,2024-09-17,2024-09-19,Approve,5,2,Yes
+CR-1238,Biomed,2024-09-24,2024-10-02,Approve,10,6,Yes
+CR-1238,Clinical Technology,2024-09-24,2024-10-08,Approve,15,10,Yes
+CR-1238,Regional Digital Health,2024-09-24,2024-10-24,Approve,20,22,No
+CR-1238,Facilities,2024-09-24,2024-10-07,Approve,15,9,Yes
+CR-1238,Infection Prevention,2024-09-24,2024-09-26,Approve,5,2,Yes
+CR-1238,Sterile Processing,2024-09-24,2024-09-30,Approve,7,4,Yes
+CR-1238,Equipment Depot,2024-09-24,2024-09-25,Approve,5,1,Yes
+CR-1285,Biomed,2024-09-22,2024-09-30,Approve,10,6,Yes
+CR-1285,Clinical Technology,2024-09-22,2025-01-30,Reject,15,94,No
+CR-1285,Regional Digital Health,2024-09-22,2024-10-09,Approve,20,13,Yes
+CR-1285,Facilities,2024-09-22,2024-10-08,Approve,15,12,Yes
+CR-1285,Infection Prevention,2024-09-22,2024-09-25,Approve,5,3,Yes
+CR-1285,Sterile Processing,2024-09-22,2024-09-26,Approve,7,4,Yes
+CR-1285,Equipment Depot,2024-09-22,2024-09-23,Approve,5,1,Yes
+CR-1220,Biomed,2024-09-27,2024-10-07,Approve,10,6,Yes
+CR-1220,Clinical Technology,2024-09-27,2024-10-18,Approve,15,15,Yes
+CR-1220,Regional Digital Health,2024-09-27,2024-10-15,Approve,20,12,Yes
+CR-1220,Facilities,2024-09-27,2024-10-24,Approve,15,19,No
+CR-1220,Infection Prevention,2024-09-27,2024-10-04,Approve,5,5,Yes
+CR-1220,Sterile Processing,2024-09-27,2024-10-03,Approve,7,4,Yes
+CR-1220,Equipment Depot,2024-09-27,2024-10-02,Approve,5,3,Yes
+CR-1303,Biomed,2024-09-22,2024-10-10,Approve,10,14,No
+CR-1303,Clinical Technology,2024-09-22,2024-10-22,Approve,15,22,No
+CR-1303,Regional Digital Health,2024-09-22,2024-10-18,Approve,20,20,Yes
+CR-1303,Facilities,2024-09-22,2024-10-29,Approve,15,27,No
+CR-1303,Infection Prevention,2024-09-22,2024-09-25,Approve,5,3,Yes
+CR-1303,Sterile Processing,2024-09-22,2024-10-02,Approve,7,8,No
+CR-1303,Equipment Depot,2024-09-22,2024-09-27,Approve,5,5,Yes
+CR-1187,Biomed,2024-09-07,2024-09-20,Approve,10,10,Yes
+CR-1187,Clinical Technology,2024-09-07,2024-10-03,Approve,15,19,No
+CR-1187,Regional Digital Health,2024-09-07,2024-10-14,Approve,20,26,No
+CR-1187,Facilities,2024-09-07,2024-10-09,Approve,15,23,No
+CR-1187,Infection Prevention,2024-09-07,2024-09-13,Approve,5,5,Yes
+CR-1187,Sterile Processing,2024-09-07,2024-09-12,Approve,7,4,Yes
+CR-1187,Equipment Depot,2024-09-07,2024-09-13,Approve,5,5,Yes
+CR-1213,Biomed,2024-10-08,2024-10-30,Approve,10,16,No
+CR-1213,Clinical Technology,2024-10-08,2024-11-04,Approve,15,19,No
+CR-1213,Regional Digital Health,2024-10-08,2024-11-05,Approve,20,20,Yes
+CR-1213,Facilities,2024-10-08,2024-10-17,Approve,15,7,Yes
+CR-1213,Infection Prevention,2024-10-08,2024-10-15,Approve,5,5,Yes
+CR-1213,Sterile Processing,2024-10-08,2024-10-16,Approve,7,6,Yes
+CR-1213,Equipment Depot,2024-10-08,2024-10-14,Approve,5,4,Yes
+CR-1213,Imaging Biomed,2024-10-08,2024-10-29,Approve,10,15,No
+CR-1207,Biomed,2024-09-25,2024-10-04,Approve,10,7,Yes
+CR-1207,Clinical Technology,2024-09-25,2024-10-08,Approve,15,9,Yes
+CR-1207,Regional Digital Health,2024-09-25,2024-11-22,Approve,20,42,No
+CR-1207,Facilities,2024-09-25,2024-10-08,Approve,15,9,Yes
+CR-1207,Infection Prevention,2024-09-25,2024-10-01,Approve,5,4,Yes
+CR-1207,Sterile Processing,2024-09-25,2024-10-04,Approve,7,7,Yes
+CR-1207,Equipment Depot,2024-09-25,2024-09-30,Approve,5,3,Yes
+CR-1216,Biomed,2024-09-29,2024-10-08,Approve,10,7,Yes
+CR-1216,Clinical Technology,2024-09-29,2024-10-16,Approve,15,13,Yes
+CR-1216,Regional Digital Health,2024-09-29,2024-10-21,Reject,20,16,Yes
+CR-1216,Facilities,2024-09-29,2024-10-03,Approve,15,4,Yes
+CR-1216,Infection Prevention,2024-09-29,2024-10-02,Approve,5,3,Yes
+CR-1216,Sterile Processing,2024-09-29,2024-10-09,Approve,7,8,No
+CR-1216,Equipment Depot,2024-09-29,2024-10-01,Approve,5,2,Yes
+CR-1241,Biomed,2024-10-04,2024-10-16,Approve,10,8,Yes
+CR-1241,Clinical Technology,2024-10-04,2024-10-30,Approve,15,18,No
+CR-1241,Regional Digital Health,2024-10-04,2024-10-25,Approve,20,15,Yes
+CR-1241,Facilities,2024-10-04,2024-11-21,Approve,15,34,No
+CR-1241,Infection Prevention,2024-10-04,2024-10-14,Approve,5,6,No
+CR-1241,Sterile Processing,2024-10-04,2024-10-29,Approve,7,17,No
+CR-1241,Equipment Depot,2024-10-04,2024-10-09,Approve,5,3,Yes
+CR-1239,Biomed,2024-09-26,2024-10-01,Approve,10,3,Yes
+CR-1239,Clinical Technology,2024-09-26,2024-10-14,Approve,15,12,Yes
+CR-1239,Regional Digital Health,2024-09-26,2024-10-09,Approve,20,9,Yes
+CR-1239,Facilities,2024-09-26,2024-10-25,Approve,15,21,No
+CR-1239,Infection Prevention,2024-09-26,2024-09-30,Approve,5,2,Yes
+CR-1239,Sterile Processing,2024-09-26,2024-10-04,Approve,7,6,Yes
+CR-1239,Equipment Depot,2024-09-26,2024-10-03,Approve,5,5,Yes
+CR-1295,Biomed,2024-10-09,2024-10-16,Approve,10,5,Yes
+CR-1295,Clinical Technology,2024-10-09,2024-10-17,Approve,15,6,Yes
+CR-1295,Regional Digital Health,2024-10-09,2024-12-19,Approve,20,51,No
+CR-1295,Facilities,2024-10-09,2024-10-29,Approve,15,14,Yes
+CR-1295,Infection Prevention,2024-10-09,2024-10-15,Approve,5,4,Yes
+CR-1295,Sterile Processing,2024-10-09,2024-10-18,Approve,7,7,Yes
+CR-1295,Equipment Depot,2024-10-09,2024-10-10,Approve,5,1,Yes
+CR-1274,Biomed,2024-10-07,2024-10-30,Approve,10,17,No
+CR-1274,Clinical Technology,2024-10-07,2024-10-25,Approve,15,14,Yes
+CR-1274,Regional Digital Health,2024-10-07,2024-12-30,Approve,20,60,No
+CR-1274,Facilities,2024-10-07,2024-11-14,Approve,15,28,No
+CR-1274,Infection Prevention,2024-10-07,2024-10-14,Approve,5,5,Yes
+CR-1274,Sterile Processing,2024-10-07,2024-10-11,Approve,7,4,Yes
+CR-1274,Equipment Depot,2024-10-07,2024-10-17,Approve,5,8,No
+CR-1200,Biomed,2024-09-24,2024-09-27,Approve,10,3,Yes
+CR-1200,Clinical Technology,2024-09-24,2024-10-01,Approve,15,5,Yes
+CR-1200,Regional Digital Health,2024-09-24,2024-10-31,Approve,20,27,No
+CR-1200,Facilities,2024-09-24,2024-10-30,Approve,15,26,No
+CR-1200,Infection Prevention,2024-09-24,2024-10-01,Approve,5,5,Yes
+CR-1200,Sterile Processing,2024-09-24,2024-09-27,Approve,7,3,Yes
+CR-1200,Equipment Depot,2024-09-24,2024-10-03,Approve,5,7,No
+CR-1297,Biomed,2024-11-27,2024-12-10,Approve,10,9,Yes
+CR-1297,Clinical Technology,2024-11-27,2024-12-24,Approve,15,19,No
+CR-1297,Regional Digital Health,2024-11-27,2024-12-20,Approve,20,17,Yes
+CR-1297,Facilities,2024-11-27,2024-12-19,Approve,15,16,No
+CR-1297,Infection Prevention,2024-11-27,2024-12-02,Approve,5,3,Yes
+CR-1297,Sterile Processing,2024-11-27,2024-12-09,Approve,7,8,No
+CR-1297,Equipment Depot,2024-11-27,2024-11-29,Approve,5,2,Yes
+CR-1268,Biomed,2024-09-24,2024-10-01,Approve,10,5,Yes
+CR-1268,Clinical Technology,2024-09-24,2024-10-18,Approve,15,18,No
+CR-1268,Regional Digital Health,2024-09-24,2024-10-30,Approve,20,26,No
+CR-1268,Facilities,2024-09-24,2024-10-24,Approve,15,22,No
+CR-1268,Infection Prevention,2024-09-24,2024-10-02,Approve,5,6,No
+CR-1268,Sterile Processing,2024-09-24,2024-09-27,Approve,7,3,Yes
+CR-1268,Equipment Depot,2024-09-24,2024-09-27,Approve,5,3,Yes
+CR-1268,Imaging Biomed,2024-09-24,2024-10-04,Approve,10,8,Yes
+CR-1251,Biomed,2024-10-02,2024-10-11,Approve,10,7,Yes
+CR-1251,Clinical Technology,2024-10-02,2024-10-17,Approve,15,11,Yes
+CR-1251,Regional Digital Health,2024-10-02,2024-10-24,Approve,20,16,Yes
+CR-1251,Facilities,2024-10-02,2024-10-17,Approve,15,11,Yes
+CR-1251,Infection Prevention,2024-10-02,2024-10-14,Approve,5,8,No
+CR-1251,Sterile Processing,2024-10-02,2024-10-25,Approve,7,17,No
+CR-1251,Equipment Depot,2024-10-02,2024-10-10,Approve,5,6,No
+CR-1283,Biomed,2024-10-09,2024-10-25,Approve,10,12,No
+CR-1283,Clinical Technology,2024-10-09,2024-12-06,Approve,15,42,No
+CR-1283,Regional Digital Health,2024-10-09,2024-11-11,Approve,20,23,No
+CR-1283,Facilities,2024-10-09,2024-10-28,Approve,15,13,Yes
+CR-1283,Infection Prevention,2024-10-09,2024-10-17,Approve,5,6,No
+CR-1283,Sterile Processing,2024-10-09,2024-10-28,Reject,7,13,No
+CR-1283,Equipment Depot,2024-10-09,2024-10-15,Approve,5,4,Yes
+CR-1283,Imaging Biomed,2024-10-09,2024-10-17,Approve,10,6,Yes
+CR-1206,Biomed,2024-11-07,2024-11-25,Approve,10,12,No
+CR-1206,Clinical Technology,2024-11-07,2024-12-12,Approve,15,25,No
+CR-1206,Regional Digital Health,2024-11-07,2025-01-13,Approve,20,47,No
+CR-1206,Facilities,2024-11-07,2024-11-27,Approve,15,14,Yes
+CR-1206,Infection Prevention,2024-11-07,2024-11-12,Approve,5,3,Yes
+CR-1206,Sterile Processing,2024-11-07,2024-11-22,Approve,7,11,No
+CR-1206,Equipment Depot,2024-11-07,2024-11-11,Approve,5,2,Yes
+CR-1249,Biomed,2024-10-16,2024-11-08,Approve,10,17,No
+CR-1249,Clinical Technology,2024-10-16,2024-11-11,Approve,15,18,No
+CR-1249,Regional Digital Health,2024-10-16,2024-10-30,Approve,20,10,Yes
+CR-1249,Facilities,2024-10-16,2024-11-29,Approve,15,32,No
+CR-1249,Infection Prevention,2024-10-16,2024-10-29,Approve,5,9,No
+CR-1249,Sterile Processing,2024-10-16,2024-10-22,Approve,7,4,Yes
+CR-1249,Equipment Depot,2024-10-16,2024-10-24,Approve,5,6,No
+CR-1156,Biomed,2024-10-23,2024-11-13,Approve,10,15,No
+CR-1156,Clinical Technology,2024-10-23,2024-11-13,Approve,15,15,Yes
+CR-1156,Regional Digital Health,2024-10-23,2024-11-15,Reject,20,17,Yes
+CR-1156,Facilities,2024-10-23,2024-11-05,Approve,15,9,Yes
+CR-1156,Infection Prevention,2024-10-23,2024-10-29,Approve,5,4,Yes
+CR-1156,Sterile Processing,2024-10-23,2024-11-01,Approve,7,7,Yes
+CR-1156,Equipment Depot,2024-10-23,2024-11-05,Approve,5,9,No
+CR-1248,Biomed,2024-10-04,2024-10-17,Approve,10,9,Yes
+CR-1248,Clinical Technology,2024-10-04,2024-10-21,Approve,15,11,Yes
+CR-1248,Regional Digital Health,2024-10-04,2024-11-13,Approve,20,28,No
+CR-1248,Facilities,2024-10-04,2024-10-31,Approve,15,19,No
+CR-1248,Infection Prevention,2024-10-04,2024-10-09,Approve,5,3,Yes
+CR-1248,Sterile Processing,2024-10-04,2024-10-10,Approve,7,4,Yes
+CR-1248,Equipment Depot,2024-10-04,2024-10-10,Approve,5,4,Yes
+CR-1298,Biomed,2024-10-16,2024-11-07,Approve,10,16,No
+CR-1298,Clinical Technology,2024-10-16,2024-10-30,Approve,15,10,Yes
+CR-1298,Regional Digital Health,2024-10-16,2024-11-15,Approve,20,22,No
+CR-1298,Facilities,2024-10-16,2024-10-30,Reject,15,10,Yes
+CR-1298,Infection Prevention,2024-10-16,2024-10-17,Approve,5,1,Yes
+CR-1298,Sterile Processing,2024-10-16,2024-11-12,Approve,7,19,No
+CR-1298,Equipment Depot,2024-10-16,2024-10-21,Approve,5,3,Yes
+CR-1298,Imaging Biomed,2024-10-16,2024-11-04,Approve,10,13,No
+CR-1255,Biomed,2024-10-23,2024-11-14,Approve,10,16,No
+CR-1255,Clinical Technology,2024-10-23,2024-11-04,Approve,15,8,Yes
+CR-1255,Regional Digital Health,2024-10-23,2024-12-03,Approve,20,29,No
+CR-1255,Facilities,2024-10-23,2024-11-01,Approve,15,7,Yes
+CR-1255,Infection Prevention,2024-10-23,2024-10-28,Approve,5,3,Yes
+CR-1255,Sterile Processing,2024-10-23,2024-11-04,Approve,7,8,No
+CR-1255,Equipment Depot,2024-10-23,2024-10-31,Approve,5,6,No
+CR-1255,Imaging Biomed,2024-10-23,2024-11-01,Approve,10,7,Yes
+CR-1189,Biomed,2024-11-14,2024-11-22,Approve,10,6,Yes
+CR-1189,Clinical Technology,2024-11-14,2024-12-05,Approve,15,15,Yes
+CR-1189,Regional Digital Health,2024-11-14,2024-12-19,Approve,20,25,No
+CR-1189,Facilities,2024-11-14,2024-12-09,Approve,15,17,No
+CR-1189,Infection Prevention,2024-11-14,2024-11-21,Approve,5,5,Yes
+CR-1189,Sterile Processing,2024-11-14,2024-11-22,Reject,7,6,Yes
+CR-1189,Equipment Depot,2024-11-14,2024-11-20,Approve,5,4,Yes
+CR-1257,Biomed,2024-10-25,2024-11-08,Approve,10,10,Yes
+CR-1257,Clinical Technology,2024-10-25,2024-11-11,Approve,15,11,Yes
+CR-1257,Regional Digital Health,2024-10-25,2024-11-12,Approve,20,12,Yes
+CR-1257,Facilities,2024-10-25,2024-11-08,Approve,15,10,Yes
+CR-1257,Infection Prevention,2024-10-25,2024-10-30,Approve,5,3,Yes
+CR-1257,Sterile Processing,2024-10-25,2024-10-29,Approve,7,2,Yes
+CR-1257,Equipment Depot,2024-10-25,2024-10-29,Approve,5,2,Yes
+CR-1229,Biomed,2024-10-24,2024-11-04,Approve,10,7,Yes
+CR-1229,Clinical Technology,2024-10-24,2024-11-20,Approve,15,19,No
+CR-1229,Regional Digital Health,2024-10-24,2024-11-21,Approve,20,20,Yes
+CR-1229,Facilities,2024-10-24,2024-10-31,Approve,15,5,Yes
+CR-1229,Infection Prevention,2024-10-24,2024-10-29,Approve,5,3,Yes
+CR-1229,Sterile Processing,2024-10-24,2024-11-01,Approve,7,6,Yes
+CR-1229,Equipment Depot,2024-10-24,2024-10-28,Approve,5,2,Yes
+CR-1308,Biomed,2024-10-21,2024-11-11,Approve,10,15,No
+CR-1308,Clinical Technology,2024-10-21,2024-11-05,Approve,15,11,Yes
+CR-1308,Regional Digital Health,2024-10-21,2024-11-07,Approve,20,13,Yes
+CR-1308,Facilities,2024-10-21,2024-10-30,Approve,15,7,Yes
+CR-1308,Infection Prevention,2024-10-21,2024-10-29,Approve,5,6,No
+CR-1308,Sterile Processing,2024-10-21,2024-10-24,Approve,7,3,Yes
+CR-1308,Equipment Depot,2024-10-21,2024-10-22,Approve,5,1,Yes
+CR-1231,Biomed,2024-11-17,2024-11-28,Approve,10,9,Yes
+CR-1231,Clinical Technology,2024-11-17,2024-12-09,Approve,15,16,No
+CR-1231,Regional Digital Health,2024-11-17,2024-12-13,Approve,20,20,Yes
+CR-1231,Facilities,2024-11-17,2024-12-11,Approve,15,18,No
+CR-1231,Infection Prevention,2024-11-17,2024-11-19,Approve,5,2,Yes
+CR-1231,Sterile Processing,2024-11-17,2024-11-19,Approve,7,2,Yes
+CR-1231,Equipment Depot,2024-11-17,2024-11-20,Approve,5,3,Yes
+CR-1247,Biomed,2024-10-06,2024-10-28,Approve,10,16,No
+CR-1247,Clinical Technology,2024-10-06,2024-10-23,Approve,15,13,Yes
+CR-1247,Regional Digital Health,2024-10-06,2024-11-18,Approve,20,31,No
+CR-1247,Facilities,2024-10-06,2024-10-16,Approve,15,8,Yes
+CR-1247,Infection Prevention,2024-10-06,2024-10-09,Approve,5,3,Yes
+CR-1247,Sterile Processing,2024-10-06,2024-10-11,Approve,7,5,Yes
+CR-1247,Equipment Depot,2024-10-06,2024-10-09,Approve,5,3,Yes
+CR-1247,Imaging Biomed,2024-10-06,2024-10-11,Approve,10,5,Yes
+CR-1430,Biomed,2025-07-02,2025-07-31,Approve,10,21,No
+CR-1430,Clinical Technology,2025-07-02,2025-07-30,Approve,15,20,No
+CR-1430,Regional Digital Health,2025-07-02,2025-07-28,Approve,20,18,Yes
+CR-1430,Facilities,2025-07-02,2025-07-16,Approve,15,10,Yes
+CR-1430,Infection Prevention,2025-07-02,2025-07-15,Approve,5,9,No
+CR-1430,Sterile Processing,2025-07-02,2025-07-07,Approve,7,3,Yes
+CR-1430,Equipment Depot,2025-07-02,2025-07-07,Approve,5,3,Yes
+CR-1469,Biomed,2025-07-16,2025-08-06,Approve,10,15,No
+CR-1469,Clinical Technology,2025-07-16,2025-08-18,Approve,15,23,No
+CR-1469,Regional Digital Health,2025-07-16,2025-08-04,Approve,20,13,Yes
+CR-1469,Facilities,2025-07-16,2025-08-04,Approve,15,13,Yes
+CR-1469,Infection Prevention,2025-07-16,2025-07-21,Approve,5,3,Yes
+CR-1469,Sterile Processing,2025-07-16,2025-07-22,Approve,7,4,Yes
+CR-1469,Equipment Depot,2025-07-16,2025-07-29,Approve,5,9,No
+CR-1480,Biomed,2025-06-25,2025-07-04,Reject,10,7,Yes
+CR-1480,Clinical Technology,2025-06-25,2025-07-29,Approve,15,24,No
+CR-1480,Regional Digital Health,2025-06-25,2025-08-18,Approve,20,38,No
+CR-1480,Facilities,2025-06-25,2025-07-21,Approve,15,18,No
+CR-1480,Infection Prevention,2025-06-25,2025-07-04,Approve,5,7,No
+CR-1480,Sterile Processing,2025-06-25,2025-06-30,Approve,7,3,Yes
+CR-1480,Equipment Depot,2025-06-25,2025-07-09,Approve,5,10,No
+CR-1464,Biomed,2025-07-12,2025-07-18,Approve,10,5,Yes
+CR-1464,Clinical Technology,2025-07-12,2025-08-04,Approve,15,16,No
+CR-1464,Regional Digital Health,2025-07-12,2025-08-19,Approve,20,27,No
+CR-1464,Facilities,2025-07-12,2025-08-20,Approve,15,28,No
+CR-1464,Infection Prevention,2025-07-12,2025-07-18,Approve,5,5,Yes
+CR-1464,Sterile Processing,2025-07-12,2025-07-23,Approve,7,8,No
+CR-1464,Equipment Depot,2025-07-12,2025-07-17,Approve,5,4,Yes
+CR-1477,Biomed,2025-07-05,2025-07-22,Approve,10,12,No
+CR-1477,Clinical Technology,2025-07-05,2025-08-01,Approve,15,20,No
+CR-1477,Regional Digital Health,2025-07-05,2025-08-12,Approve,20,27,No
+CR-1477,Facilities,2025-07-05,2025-08-07,Approve,15,24,No
+CR-1477,Infection Prevention,2025-07-05,2025-07-14,Approve,5,6,No
+CR-1477,Sterile Processing,2025-07-05,2025-07-09,Approve,7,3,Yes
+CR-1477,Equipment Depot,2025-07-05,2025-07-09,Approve,5,3,Yes
+CR-1432,Biomed,2025-06-25,2025-07-11,Approve,10,12,No
+CR-1432,Clinical Technology,2025-06-25,2025-07-14,Approve,15,13,Yes
+CR-1432,Regional Digital Health,2025-06-25,2025-07-16,Approve,20,15,Yes
+CR-1432,Facilities,2025-06-25,2025-07-14,Approve,15,13,Yes
+CR-1432,Infection Prevention,2025-06-25,2025-07-02,Approve,5,5,Yes
+CR-1432,Sterile Processing,2025-06-25,2025-06-30,Approve,7,3,Yes
+CR-1432,Equipment Depot,2025-06-25,2025-06-30,Approve,5,3,Yes
+CR-1450,Biomed,2025-07-13,2025-08-13,Approve,10,23,No
+CR-1450,Clinical Technology,2025-07-13,2025-07-28,Approve,15,11,Yes
+CR-1450,Regional Digital Health,2025-07-13,2025-08-01,Approve,20,15,Yes
+CR-1450,Facilities,2025-07-13,2025-08-04,Approve,15,16,No
+CR-1450,Infection Prevention,2025-07-13,2025-07-18,Approve,5,5,Yes
+CR-1450,Sterile Processing,2025-07-13,2025-07-25,Approve,7,10,No
+CR-1450,Equipment Depot,2025-07-13,2025-07-15,Approve,5,2,Yes
+CR-1443,Biomed,2025-07-29,2025-08-08,Approve,10,8,Yes
+CR-1443,Clinical Technology,2025-07-29,2025-09-02,Approve,15,25,No
+CR-1443,Regional Digital Health,2025-07-29,2025-08-25,Approve,20,19,Yes
+CR-1443,Facilities,2025-07-29,2025-08-08,Approve,15,8,Yes
+CR-1443,Infection Prevention,2025-07-29,2025-08-07,Approve,5,7,No
+CR-1443,Sterile Processing,2025-07-29,2025-08-04,Approve,7,4,Yes
+CR-1443,Equipment Depot,2025-07-29,2025-07-31,Approve,5,2,Yes
+CR-1448,Biomed,2025-06-26,2025-07-11,Approve,10,11,No
+CR-1448,Clinical Technology,2025-06-26,2025-07-30,Approve,15,24,No
+CR-1448,Regional Digital Health,2025-06-26,2025-07-28,Approve,20,22,No
+CR-1448,Facilities,2025-06-26,2025-07-24,Approve,15,20,No
+CR-1448,Infection Prevention,2025-06-26,2025-07-03,Approve,5,5,Yes
+CR-1448,Sterile Processing,2025-06-26,2025-07-02,Approve,7,4,Yes
+CR-1448,Equipment Depot,2025-06-26,2025-07-03,Approve,5,5,Yes
+CR-1448,Imaging Biomed,2025-06-26,2025-07-16,Approve,10,14,No
+CR-1481,Biomed,2025-07-28,2025-08-14,Approve,10,13,No
+CR-1481,Clinical Technology,2025-07-28,2025-09-01,Approve,15,25,No
+CR-1481,Regional Digital Health,2025-07-28,2025-08-22,Approve,20,19,Yes
+CR-1481,Facilities,2025-07-28,2025-09-08,Approve,15,30,No
+CR-1481,Infection Prevention,2025-07-28,2025-07-31,Approve,5,3,Yes
+CR-1481,Sterile Processing,2025-07-28,2025-08-11,Approve,7,10,No
+CR-1481,Equipment Depot,2025-07-28,2025-07-31,Approve,5,3,Yes
+CR-1436,Biomed,2025-08-04,2025-08-25,Approve,10,15,No
+CR-1436,Clinical Technology,2025-08-04,2025-10-13,Approve,15,50,No
+CR-1436,Regional Digital Health,2025-08-04,2025-09-09,Approve,20,26,No
+CR-1436,Facilities,2025-08-04,2025-08-22,Approve,15,14,Yes
+CR-1436,Infection Prevention,2025-08-04,2025-08-13,Approve,5,7,No
+CR-1436,Sterile Processing,2025-08-04,2025-08-25,Approve,7,15,No
+CR-1436,Equipment Depot,2025-08-04,2025-08-12,Approve,5,6,No
+CR-1436,Imaging Biomed,2025-08-04,2025-08-19,Approve,10,11,No
+CR-1486,Biomed,2025-06-23,2025-07-08,Approve,10,11,No
+CR-1486,Clinical Technology,2025-06-23,2025-09-15,Approve,15,60,No
+CR-1486,Regional Digital Health,2025-06-23,2025-08-26,Approve,20,46,No
+CR-1486,Facilities,2025-06-23,2025-07-08,Approve,15,11,Yes
+CR-1486,Infection Prevention,2025-06-23,2025-07-01,Approve,5,6,No
+CR-1486,Sterile Processing,2025-06-23,2025-06-30,Approve,7,5,Yes
+CR-1486,Equipment Depot,2025-06-23,2025-06-30,Approve,5,5,Yes
+CR-1453,Biomed,2025-08-05,2025-08-13,Approve,10,6,Yes
+CR-1453,Clinical Technology,2025-08-05,2025-10-08,Approve,15,46,No
+CR-1453,Regional Digital Health,2025-08-05,2025-09-25,Approve,20,37,No
+CR-1453,Facilities,2025-08-05,2025-08-15,Approve,15,8,Yes
+CR-1453,Infection Prevention,2025-08-05,2025-08-12,Approve,5,5,Yes
+CR-1453,Sterile Processing,2025-08-05,2025-08-18,Approve,7,9,No
+CR-1453,Equipment Depot,2025-08-05,2025-08-14,Approve,5,7,No
+CR-1362,Biomed,2025-08-15,2025-08-29,Reject,10,10,Yes
+CR-1362,Clinical Technology,2025-08-15,2025-10-03,Approve,15,35,No
+CR-1362,Regional Digital Health,2025-08-15,2025-09-15,Approve,20,21,No
+CR-1362,Facilities,2025-08-15,2025-10-03,Approve,15,35,No
+CR-1362,Infection Prevention,2025-08-15,2025-08-20,Approve,5,3,Yes
+CR-1362,Sterile Processing,2025-08-15,2025-09-04,Approve,7,14,No
+CR-1362,Equipment Depot,2025-08-15,2025-08-21,Approve,5,4,Yes
+CR-1441,Biomed,2025-07-16,2025-07-22,Approve,10,4,Yes
+CR-1441,Clinical Technology,2025-07-16,2025-08-14,Approve,15,21,No
+CR-1441,Regional Digital Health,2025-07-16,2025-10-01,Approve,20,55,No
+CR-1441,Facilities,2025-07-16,2025-09-03,Approve,15,35,No
+CR-1441,Infection Prevention,2025-07-16,2025-07-25,Reject,5,7,No
+CR-1441,Sterile Processing,2025-07-16,2025-07-21,Approve,7,3,Yes
+CR-1441,Equipment Depot,2025-07-16,2025-07-29,Approve,5,9,No
+CR-1483,Biomed,2025-07-16,2025-07-25,Approve,10,7,Yes
+CR-1483,Clinical Technology,2025-07-16,2025-08-28,Approve,15,31,No
+CR-1483,Regional Digital Health,2025-07-16,2025-09-01,Approve,20,33,No
+CR-1483,Facilities,2025-07-16,2025-07-29,Approve,15,9,Yes
+CR-1483,Infection Prevention,2025-07-16,2025-07-22,Approve,5,4,Yes
+CR-1483,Sterile Processing,2025-07-16,2025-07-18,Approve,7,2,Yes
+CR-1483,Equipment Depot,2025-07-16,2025-07-25,Approve,5,7,No
+CR-1483,Imaging Biomed,2025-07-16,2025-08-04,Approve,10,13,No
+CR-1439,Biomed,2025-06-26,2025-07-17,Approve,10,15,No
+CR-1439,Clinical Technology,2025-06-26,2025-07-21,Approve,15,17,No
+CR-1439,Regional Digital Health,2025-06-26,2025-07-17,Approve,20,15,Yes
+CR-1439,Facilities,2025-06-26,2025-07-10,Approve,15,10,Yes
+CR-1439,Infection Prevention,2025-06-26,2025-07-08,Approve,5,8,No
+CR-1439,Sterile Processing,2025-06-26,2025-07-02,Approve,7,4,Yes
+CR-1439,Equipment Depot,2025-06-26,2025-07-02,Approve,5,4,Yes
+CR-1371,Biomed,2025-07-26,2025-08-06,Approve,10,8,Yes
+CR-1371,Clinical Technology,2025-07-26,2025-08-22,Approve,15,20,No
+CR-1371,Regional Digital Health,2025-07-26,2025-11-11,Approve,20,77,No
+CR-1371,Facilities,2025-07-26,2025-08-14,Approve,15,14,Yes
+CR-1371,Infection Prevention,2025-07-26,2025-08-04,Approve,5,6,No
+CR-1371,Sterile Processing,2025-07-26,2025-08-01,Approve,7,5,Yes
+CR-1371,Equipment Depot,2025-07-26,2025-07-31,Approve,5,4,Yes
+CR-1445,Biomed,2025-07-16,2025-08-07,Approve,10,16,No
+CR-1445,Clinical Technology,2025-07-16,2025-07-28,Approve,15,8,Yes
+CR-1445,Regional Digital Health,2025-07-16,2025-08-19,Approve,20,24,No
+CR-1445,Facilities,2025-07-16,2025-08-12,Approve,15,19,No
+CR-1445,Infection Prevention,2025-07-16,2025-07-25,Approve,5,7,No
+CR-1445,Sterile Processing,2025-07-16,2025-08-01,Approve,7,12,No
+CR-1445,Equipment Depot,2025-07-16,2025-07-22,Approve,5,4,Yes
+CR-1475,Biomed,2025-08-29,2025-09-12,Approve,10,10,Yes
+CR-1475,Clinical Technology,2025-08-29,2025-09-23,Approve,15,17,No
+CR-1475,Regional Digital Health,2025-08-29,2025-10-08,Approve,20,28,No
+CR-1475,Facilities,2025-08-29,2025-09-25,Approve,15,19,No
+CR-1475,Infection Prevention,2025-08-29,2025-09-05,Approve,5,5,Yes
+CR-1475,Sterile Processing,2025-08-29,2025-09-08,Approve,7,6,Yes
+CR-1475,Equipment Depot,2025-08-29,2025-09-04,Approve,5,4,Yes
+CR-1361,Biomed,2025-08-24,2025-09-25,Approve,10,24,No
+CR-1361,Clinical Technology,2025-08-24,2025-09-18,Approve,15,19,No
+CR-1361,Regional Digital Health,2025-08-24,2025-09-23,Approve,20,22,No
+CR-1361,Facilities,2025-08-24,2025-09-22,Approve,15,21,No
+CR-1361,Infection Prevention,2025-08-24,2025-08-26,Approve,5,2,Yes
+CR-1361,Sterile Processing,2025-08-24,2025-08-28,Approve,7,4,Yes
+CR-1361,Equipment Depot,2025-08-24,2025-08-26,Approve,5,2,Yes
+CR-1429,Biomed,2025-07-14,2025-07-22,Approve,10,6,Yes
+CR-1429,Clinical Technology,2025-07-14,2025-07-31,Approve,15,13,Yes
+CR-1429,Regional Digital Health,2025-07-14,2025-08-29,Approve,20,34,No
+CR-1429,Facilities,2025-07-14,2025-07-28,Approve,15,10,Yes
+CR-1429,Infection Prevention,2025-07-14,2025-07-23,Approve,5,7,No
+CR-1429,Sterile Processing,2025-07-14,2025-07-23,Approve,7,7,Yes
+CR-1429,Equipment Depot,2025-07-14,2025-07-21,Approve,5,5,Yes
+CR-1468,Biomed,2025-09-02,2025-09-11,Approve,10,7,Yes
+CR-1468,Clinical Technology,2025-09-02,2025-09-17,Approve,15,11,Yes
+CR-1468,Regional Digital Health,2025-09-02,2025-10-23,Approve,20,37,No
+CR-1468,Facilities,2025-09-02,2025-10-01,Approve,15,21,No
+CR-1468,Infection Prevention,2025-09-02,2025-09-08,Approve,5,4,Yes
+CR-1468,Sterile Processing,2025-09-02,2025-09-05,Approve,7,3,Yes
+CR-1468,Equipment Depot,2025-09-02,2025-09-09,Approve,5,5,Yes
+CR-1474,Biomed,2025-08-19,2025-09-09,Approve,10,15,No
+CR-1474,Clinical Technology,2025-08-19,2025-10-07,Approve,15,35,No
+CR-1474,Regional Digital Health,2025-08-19,2025-11-13,Approve,20,62,No
+CR-1474,Facilities,2025-08-19,2025-09-17,Approve,15,21,No
+CR-1474,Infection Prevention,2025-08-19,2025-08-26,Approve,5,5,Yes
+CR-1474,Sterile Processing,2025-08-19,2025-09-02,Approve,7,10,No
+CR-1474,Equipment Depot,2025-08-19,2025-08-22,Approve,5,3,Yes
+CR-1447,Biomed,2025-07-19,2025-07-31,Approve,10,9,Yes
+CR-1447,Clinical Technology,2025-07-19,2025-09-01,Approve,15,31,No
+CR-1447,Regional Digital Health,2025-07-19,2025-08-26,Approve,20,27,No
+CR-1447,Facilities,2025-07-19,2025-07-28,Approve,15,6,Yes
+CR-1447,Infection Prevention,2025-07-19,2025-07-22,Approve,5,2,Yes
+CR-1447,Sterile Processing,2025-07-19,2025-08-20,Approve,7,23,No
+CR-1447,Equipment Depot,2025-07-19,2025-07-23,Approve,5,3,Yes
+CR-1406,Biomed,2025-08-14,2025-08-25,Approve,10,7,Yes
+CR-1406,Clinical Technology,2025-08-14,2025-09-11,Approve,15,20,No
+CR-1406,Regional Digital Health,2025-08-14,2025-09-01,Approve,20,12,Yes
+CR-1406,Facilities,2025-08-14,2025-08-27,Approve,15,9,Yes
+CR-1406,Infection Prevention,2025-08-14,2025-08-22,Approve,5,6,No
+CR-1406,Sterile Processing,2025-08-14,2025-08-21,Approve,7,5,Yes
+CR-1406,Equipment Depot,2025-08-14,2025-08-26,Approve,5,8,No
+CR-1406,Imaging Biomed,2025-08-14,2025-08-20,Approve,10,4,Yes
+CR-1397,Biomed,2025-09-09,2025-09-29,Approve,10,14,No
+CR-1397,Clinical Technology,2025-09-09,2025-09-19,Approve,15,8,Yes
+CR-1397,Regional Digital Health,2025-09-09,2025-10-16,Approve,20,27,No
+CR-1397,Facilities,2025-09-09,2025-09-29,Approve,15,14,Yes
+CR-1397,Infection Prevention,2025-09-09,2025-09-17,Approve,5,6,No
+CR-1397,Sterile Processing,2025-09-09,2025-09-12,Approve,7,3,Yes
+CR-1397,Equipment Depot,2025-09-09,2025-09-15,Approve,5,4,Yes
+CR-1420,Biomed,2025-08-03,2025-08-22,Approve,10,15,No
+CR-1420,Clinical Technology,2025-08-03,2025-08-27,Approve,15,18,No
+CR-1420,Regional Digital Health,2025-08-03,2025-09-29,Approve,20,41,No
+CR-1420,Facilities,2025-08-03,2025-08-14,Approve,15,9,Yes
+CR-1420,Infection Prevention,2025-08-03,2025-08-27,Approve,5,18,No
+CR-1420,Sterile Processing,2025-08-03,2025-08-14,Approve,7,9,No
+CR-1420,Equipment Depot,2025-08-03,2025-08-08,Approve,5,5,Yes
+CR-1490,Biomed,2025-09-15,2025-10-03,Approve,10,14,No
+CR-1490,Clinical Technology,2025-09-15,2025-10-20,Approve,15,25,No
+CR-1490,Regional Digital Health,2025-09-15,2025-10-13,Approve,20,20,Yes
+CR-1490,Facilities,2025-09-15,2025-09-24,Approve,15,7,Yes
+CR-1490,Infection Prevention,2025-09-15,2025-09-22,Approve,5,5,Yes
+CR-1490,Sterile Processing,2025-09-15,2025-09-30,Approve,7,11,No
+CR-1490,Equipment Depot,2025-09-15,2025-09-17,Approve,5,2,Yes
+CR-1455,Biomed,2025-08-05,2025-08-13,Approve,10,6,Yes
+CR-1455,Clinical Technology,2025-08-05,2025-08-28,Approve,15,17,No
+CR-1455,Regional Digital Health,2025-08-05,2025-08-26,Approve,20,15,Yes
+CR-1455,Facilities,2025-08-05,2025-09-04,Approve,15,22,No
+CR-1455,Infection Prevention,2025-08-05,2025-08-11,Approve,5,4,Yes
+CR-1455,Sterile Processing,2025-08-05,2025-08-14,Approve,7,7,Yes
+CR-1455,Equipment Depot,2025-08-05,2025-08-12,Approve,5,5,Yes
+CR-1495,Biomed,2025-10-20,2025-10-27,Approve,10,5,Yes
+CR-1495,Clinical Technology,2025-10-20,2025-11-12,Approve,15,17,No
+CR-1495,Regional Digital Health,2025-10-20,2025-12-12,Approve,20,39,No
+CR-1495,Facilities,2025-10-20,2025-11-28,Approve,15,29,No
+CR-1495,Infection Prevention,2025-10-20,2025-10-29,Approve,5,7,No
+CR-1495,Sterile Processing,2025-10-20,2025-10-23,Approve,7,3,Yes
+CR-1495,Equipment Depot,2025-10-20,2025-10-30,Approve,5,8,No
+CR-1377,Biomed,2025-08-10,2025-08-25,Approve,10,11,No
+CR-1377,Clinical Technology,2025-08-10,2025-09-15,Approve,15,26,No
+CR-1377,Regional Digital Health,2025-08-10,2025-10-13,Approve,20,46,No
+CR-1377,Facilities,2025-08-10,2025-08-20,Approve,15,8,Yes
+CR-1377,Infection Prevention,2025-08-10,2025-08-12,Approve,5,2,Yes
+CR-1377,Sterile Processing,2025-08-10,2025-08-14,Reject,7,4,Yes
+CR-1377,Equipment Depot,2025-08-10,2025-08-13,Approve,5,3,Yes
+CR-1377,Imaging Biomed,2025-08-10,2025-08-28,Approve,10,14,No
+CR-1384,Biomed,2025-07-12,2025-08-13,Approve,10,23,No
+CR-1384,Clinical Technology,2025-07-12,2025-08-20,Approve,15,28,No
+CR-1384,Regional Digital Health,2025-07-12,2025-08-08,Approve,20,20,Yes
+CR-1384,Facilities,2025-07-12,2025-08-05,Approve,15,17,No
+CR-1384,Infection Prevention,2025-07-12,2025-07-16,Approve,5,3,Yes
+CR-1384,Sterile Processing,2025-07-12,2025-07-18,Approve,7,5,Yes
+CR-1384,Equipment Depot,2025-07-12,2025-07-17,Approve,5,4,Yes
+CR-1407,Biomed,2025-08-17,2025-08-29,Approve,10,10,Yes
+CR-1407,Clinical Technology,2025-08-17,2025-08-29,Approve,15,10,Yes
+CR-1407,Regional Digital Health,2025-08-17,2025-10-14,Approve,20,42,No
+CR-1407,Facilities,2025-08-17,2025-08-27,Approve,15,8,Yes
+CR-1407,Infection Prevention,2025-08-17,2025-08-22,Approve,5,5,Yes
+CR-1407,Sterile Processing,2025-08-17,2025-08-25,Approve,7,6,Yes
+CR-1407,Equipment Depot,2025-08-17,2025-08-20,Approve,5,3,Yes
+CR-1407,Imaging Biomed,2025-08-17,2025-08-22,Approve,10,5,Yes
+CR-1476,Biomed,2025-08-05,2025-08-19,Approve,10,10,Yes
+CR-1476,Clinical Technology,2025-08-05,2025-10-08,Approve,15,46,No
+CR-1476,Regional Digital Health,2025-08-05,2025-10-24,Approve,20,58,No
+CR-1476,Facilities,2025-08-05,2025-08-28,Approve,15,17,No
+CR-1476,Infection Prevention,2025-08-05,2025-08-18,Approve,5,9,No
+CR-1476,Sterile Processing,2025-08-05,2025-08-11,Approve,7,4,Yes
+CR-1476,Equipment Depot,2025-08-05,2025-08-08,Approve,5,3,Yes
+CR-1381,Biomed,2025-08-15,2025-09-04,Approve,10,14,No
+CR-1381,Clinical Technology,2025-08-15,2025-08-28,Approve,15,9,Yes
+CR-1381,Regional Digital Health,2025-08-15,2025-10-01,Approve,20,33,No
+CR-1381,Facilities,2025-08-15,2025-09-19,Approve,15,25,No
+CR-1381,Infection Prevention,2025-08-15,2025-08-21,Approve,5,4,Yes
+CR-1381,Sterile Processing,2025-08-15,2025-08-21,Approve,7,4,Yes
+CR-1381,Equipment Depot,2025-08-15,2025-08-22,Approve,5,5,Yes
+CR-1381,Imaging Biomed,2025-08-15,2025-08-22,Approve,10,5,Yes
+CR-1404,Biomed,2025-07-28,2025-08-07,Approve,10,8,Yes
+CR-1404,Clinical Technology,2025-07-28,2025-08-15,Approve,15,14,Yes
+CR-1404,Regional Digital Health,2025-07-28,2025-08-25,Approve,20,20,Yes
+CR-1404,Facilities,2025-07-28,2025-09-01,Approve,15,25,No
+CR-1404,Infection Prevention,2025-07-28,2025-08-01,Approve,5,4,Yes
+CR-1404,Sterile Processing,2025-07-28,2025-08-04,Approve,7,5,Yes
+CR-1404,Equipment Depot,2025-07-28,2025-07-30,Approve,5,2,Yes
+CR-1404,Imaging Biomed,2025-07-28,2025-08-14,Approve,10,13,No
+CR-1426,Biomed,2025-08-02,2025-08-13,Approve,10,8,Yes
+CR-1426,Clinical Technology,2025-08-02,2025-09-18,Approve,15,34,No
+CR-1426,Regional Digital Health,2025-08-02,2025-09-10,Approve,20,28,No
+CR-1426,Facilities,2025-08-02,2025-08-28,Approve,15,19,No
+CR-1426,Infection Prevention,2025-08-02,2025-08-06,Approve,5,3,Yes
+CR-1426,Sterile Processing,2025-08-02,2025-08-11,Approve,7,6,Yes
+CR-1426,Equipment Depot,2025-08-02,2025-08-05,Approve,5,2,Yes
+CR-1438,Biomed,2025-08-24,2025-09-05,Reject,10,10,Yes
+CR-1438,Clinical Technology,2025-08-24,2025-09-22,Approve,15,21,No
+CR-1438,Regional Digital Health,2025-08-24,2025-09-17,Approve,20,18,Yes
+CR-1438,Facilities,2025-08-24,2025-08-29,Approve,15,5,Yes
+CR-1438,Infection Prevention,2025-08-24,2025-08-27,Approve,5,3,Yes
+CR-1438,Sterile Processing,2025-08-24,2025-08-29,Approve,7,5,Yes
+CR-1438,Equipment Depot,2025-08-24,2025-08-28,Approve,5,4,Yes
+CR-1398,Biomed,2025-09-16,2025-09-19,Approve,10,3,Yes
+CR-1398,Clinical Technology,2025-09-16,2025-10-29,Approve,15,31,No
+CR-1398,Regional Digital Health,2025-09-16,2025-10-17,Approve,20,23,No
+CR-1398,Facilities,2025-09-16,2025-09-25,Approve,15,7,Yes
+CR-1398,Infection Prevention,2025-09-16,2025-09-22,Approve,5,4,Yes
+CR-1398,Sterile Processing,2025-09-16,2025-10-01,Approve,7,11,No
+CR-1398,Equipment Depot,2025-09-16,2025-09-24,Approve,5,6,No
+CR-1472,Biomed,2025-08-15,2025-09-08,Approve,10,16,No
+CR-1472,Clinical Technology,2025-08-15,2025-09-03,Approve,15,13,Yes
+CR-1472,Regional Digital Health,2025-08-15,2025-09-15,Approve,20,21,No
+CR-1472,Facilities,2025-08-15,2025-09-11,Approve,15,19,No
+CR-1472,Infection Prevention,2025-08-15,2025-08-20,Approve,5,3,Yes
+CR-1472,Sterile Processing,2025-08-15,2025-08-19,Approve,7,2,Yes
+CR-1472,Equipment Depot,2025-08-15,2025-08-22,Approve,5,5,Yes
+CR-1473,Biomed,2025-10-09,2025-10-29,Approve,10,14,No
+CR-1473,Clinical Technology,2025-10-09,2025-11-05,Approve,15,19,No
+CR-1473,Regional Digital Health,2025-10-09,2025-11-14,Approve,20,26,No
+CR-1473,Facilities,2025-10-09,2025-10-23,Approve,15,10,Yes
+CR-1473,Infection Prevention,2025-10-09,2025-10-15,Approve,5,4,Yes
+CR-1473,Sterile Processing,2025-10-09,2025-10-20,Approve,7,7,Yes
+CR-1473,Equipment Depot,2025-10-09,2025-10-15,Approve,5,4,Yes
+CR-1391,Biomed,2025-08-30,2025-09-24,Approve,10,18,No
+CR-1391,Clinical Technology,2025-08-30,2025-10-06,Approve,15,26,No
+CR-1391,Regional Digital Health,2025-08-30,2025-10-10,Approve,20,30,No
+CR-1391,Facilities,2025-08-30,2025-10-03,Approve,15,25,No
+CR-1391,Infection Prevention,2025-08-30,2025-09-04,Approve,5,4,Yes
+CR-1391,Sterile Processing,2025-08-30,2025-09-11,Approve,7,9,No
+CR-1391,Equipment Depot,2025-08-30,2025-09-05,Approve,5,5,Yes
+CR-1393,Biomed,2025-09-02,2025-09-19,Approve,10,13,No
+CR-1393,Clinical Technology,2025-09-02,2025-10-21,Approve,15,35,No
+CR-1393,Regional Digital Health,2025-09-02,2025-10-28,Approve,20,40,No
+CR-1393,Facilities,2025-09-02,2025-09-17,Approve,15,11,Yes
+CR-1393,Infection Prevention,2025-09-02,2025-09-09,Approve,5,5,Yes
+CR-1393,Sterile Processing,2025-09-02,2025-09-15,Approve,7,9,No
+CR-1393,Equipment Depot,2025-09-02,2025-09-04,Approve,5,2,Yes
+CR-1452,Biomed,2025-09-30,2025-10-07,Approve,10,5,Yes
+CR-1452,Clinical Technology,2025-09-30,2025-11-20,Approve,15,37,No
+CR-1452,Regional Digital Health,2025-09-30,2025-10-20,Approve,20,14,Yes
+CR-1452,Facilities,2025-09-30,2025-10-07,Approve,15,5,Yes
+CR-1452,Infection Prevention,2025-09-30,2025-10-08,Approve,5,6,No
+CR-1452,Sterile Processing,2025-09-30,2025-10-06,Approve,7,4,Yes
+CR-1452,Equipment Depot,2025-09-30,2025-10-07,Approve,5,5,Yes
+CR-1452,Imaging Biomed,2025-09-30,2025-10-08,Approve,10,6,Yes
+CR-1418,Biomed,2025-08-29,2025-09-10,Approve,10,8,Yes
+CR-1418,Clinical Technology,2025-08-29,2025-09-19,Approve,15,15,Yes
+CR-1418,Regional Digital Health,2025-08-29,2025-09-12,Approve,20,10,Yes
+CR-1418,Facilities,2025-08-29,2025-09-15,Approve,15,11,Yes
+CR-1418,Infection Prevention,2025-08-29,2025-09-05,Approve,5,5,Yes
+CR-1418,Sterile Processing,2025-08-29,2025-10-03,Approve,7,25,No
+CR-1418,Equipment Depot,2025-08-29,2025-09-04,Approve,5,4,Yes
+CR-1466,Biomed,2025-10-11,2025-11-13,Approve,10,24,No
+CR-1466,Clinical Technology,2025-10-11,,Pending,15,,
+CR-1466,Regional Digital Health,2025-10-11,,Pending,20,,
+CR-1466,Facilities,2025-10-11,2025-11-19,Approve,15,28,No
+CR-1466,Infection Prevention,2025-10-11,2025-10-17,Approve,5,5,Yes
+CR-1466,Sterile Processing,2025-10-11,2025-10-15,Approve,7,3,Yes
+CR-1466,Equipment Depot,2025-10-11,2025-10-28,Approve,5,12,No
+CR-1456,Biomed,2025-10-17,2025-11-04,Approve,10,12,No
+CR-1456,Clinical Technology,2025-10-17,2025-11-05,Reject,15,13,Yes
+CR-1456,Regional Digital Health,2025-10-17,2025-11-28,Approve,20,30,No
+CR-1456,Facilities,2025-10-17,2025-11-05,Approve,15,13,Yes
+CR-1456,Infection Prevention,2025-10-17,2025-10-21,Approve,5,2,Yes
+CR-1456,Sterile Processing,2025-10-17,2025-11-03,Approve,7,11,No
+CR-1456,Equipment Depot,2025-10-17,2025-10-23,Approve,5,4,Yes
+CR-1467,Biomed,2025-09-12,2025-09-19,Approve,10,5,Yes
+CR-1467,Clinical Technology,2025-09-12,2025-10-15,Approve,15,23,No
+CR-1467,Regional Digital Health,2025-09-12,2025-10-08,Approve,20,18,Yes
+CR-1467,Facilities,2025-09-12,2025-10-24,Approve,15,30,No
+CR-1467,Infection Prevention,2025-09-12,2025-09-15,Approve,5,1,Yes
+CR-1467,Sterile Processing,2025-09-12,2025-09-19,Approve,7,5,Yes
+CR-1467,Equipment Depot,2025-09-12,2025-09-19,Approve,5,5,Yes
+CR-1433,Biomed,2025-09-24,2025-10-09,Approve,10,11,No
+CR-1433,Clinical Technology,2025-09-24,2025-10-23,Approve,15,21,No
+CR-1433,Regional Digital Health,2025-09-24,2025-10-14,Approve,20,14,Yes
+CR-1433,Facilities,2025-09-24,2025-10-29,Approve,15,25,No
+CR-1433,Infection Prevention,2025-09-24,2025-10-01,Approve,5,5,Yes
+CR-1433,Sterile Processing,2025-09-24,2025-10-07,Approve,7,9,No
+CR-1433,Equipment Depot,2025-09-24,2025-09-30,Approve,5,4,Yes
+CR-1463,Biomed,2025-09-04,2025-09-25,Approve,10,15,No
+CR-1463,Clinical Technology,2025-09-04,2025-10-27,Approve,15,37,No
+CR-1463,Regional Digital Health,2025-09-04,2025-10-24,Approve,20,36,No
+CR-1463,Facilities,2025-09-04,2025-09-15,Approve,15,7,Yes
+CR-1463,Infection Prevention,2025-09-04,2025-09-08,Approve,5,2,Yes
+CR-1463,Sterile Processing,2025-09-04,2025-09-12,Reject,7,6,Yes
+CR-1463,Equipment Depot,2025-09-04,2025-09-10,Approve,5,4,Yes
+CR-1463,Imaging Biomed,2025-09-04,2025-09-12,Approve,10,6,Yes
+CR-1434,Biomed,2025-10-28,2025-11-11,Approve,10,10,Yes
+CR-1434,Clinical Technology,2025-10-28,2025-11-25,Approve,15,20,No
+CR-1434,Regional Digital Health,2025-10-28,2025-12-12,Approve,20,33,No
+CR-1434,Facilities,2025-10-28,2025-11-17,Approve,15,14,Yes
+CR-1434,Infection Prevention,2025-10-28,2025-11-04,Approve,5,5,Yes
+CR-1434,Sterile Processing,2025-10-28,2025-11-12,Approve,7,11,No
+CR-1434,Equipment Depot,2025-10-28,2025-10-31,Approve,5,3,Yes
+CR-1449,Biomed,2025-10-02,2025-10-08,Approve,10,4,Yes
+CR-1449,Clinical Technology,2025-10-02,2025-11-04,Approve,15,23,No
+CR-1449,Regional Digital Health,2025-10-02,2025-10-14,Approve,20,8,Yes
+CR-1449,Facilities,2025-10-02,2025-11-26,Approve,15,39,No
+CR-1449,Infection Prevention,2025-10-02,2025-10-10,Approve,5,6,No
+CR-1449,Sterile Processing,2025-10-02,2025-10-10,Approve,7,6,Yes
+CR-1449,Equipment Depot,2025-10-02,2025-10-08,Approve,5,4,Yes
+CR-1478,Biomed,2025-11-14,2025-12-03,Approve,10,13,No
+CR-1478,Clinical Technology,2025-11-14,,Pending,15,,
+CR-1478,Regional Digital Health,2025-11-14,,Pending,20,,
+CR-1478,Facilities,2025-11-14,2025-12-03,Approve,15,13,Yes
+CR-1478,Infection Prevention,2025-11-14,2025-11-21,Approve,5,5,Yes
+CR-1478,Sterile Processing,2025-11-14,2025-11-25,Approve,7,7,Yes
+CR-1478,Equipment Depot,2025-11-14,2025-11-19,Approve,5,3,Yes
+CR-1385,Biomed,2025-09-13,2025-09-29,Approve,10,11,No
+CR-1385,Clinical Technology,2025-09-13,2025-10-17,Approve,15,25,No
+CR-1385,Regional Digital Health,2025-09-13,2025-10-14,Reject,20,22,No
+CR-1385,Facilities,2025-09-13,2025-09-29,Approve,15,11,Yes
+CR-1385,Infection Prevention,2025-09-13,2025-09-17,Approve,5,3,Yes
+CR-1385,Sterile Processing,2025-09-13,2025-09-18,Approve,7,4,Yes
+CR-1385,Equipment Depot,2025-09-13,2025-09-17,Approve,5,3,Yes
+CR-1416,Biomed,2025-09-07,2025-09-17,Approve,10,8,Yes
+CR-1416,Clinical Technology,2025-09-07,2025-10-13,Approve,15,26,No
+CR-1416,Regional Digital Health,2025-09-07,2025-09-18,Approve,20,9,Yes
+CR-1416,Facilities,2025-09-07,2025-09-19,Approve,15,10,Yes
+CR-1416,Infection Prevention,2025-09-07,2025-09-10,Approve,5,3,Yes
+CR-1416,Sterile Processing,2025-09-07,2025-09-11,Approve,7,4,Yes
+CR-1416,Equipment Depot,2025-09-07,2025-09-09,Approve,5,2,Yes
+CR-1489,Biomed,2025-09-08,2025-09-29,Approve,10,15,No
+CR-1489,Clinical Technology,2025-09-08,2025-11-11,Approve,15,46,No
+CR-1489,Regional Digital Health,2025-09-08,2025-10-28,Approve,20,36,No
+CR-1489,Facilities,2025-09-08,2025-09-30,Approve,15,16,No
+CR-1489,Infection Prevention,2025-09-08,2025-09-09,Approve,5,1,Yes
+CR-1489,Sterile Processing,2025-09-08,2025-09-15,Approve,7,5,Yes
+CR-1489,Equipment Depot,2025-09-08,2025-09-12,Approve,5,4,Yes
+CR-1353,Biomed,2025-10-01,2025-10-22,Approve,10,15,No
+CR-1353,Clinical Technology,2025-10-01,2025-10-20,Approve,15,13,Yes
+CR-1353,Regional Digital Health,2025-10-01,2025-10-28,Approve,20,19,Yes
+CR-1353,Facilities,2025-10-01,2025-10-30,Approve,15,21,No
+CR-1353,Infection Prevention,2025-10-01,2025-10-13,Approve,5,8,No
+CR-1353,Sterile Processing,2025-10-01,2025-10-14,Approve,7,9,No
+CR-1353,Equipment Depot,2025-10-01,2025-10-06,Approve,5,3,Yes
+CR-1422,Biomed,2025-09-13,2025-09-23,Approve,10,7,Yes
+CR-1422,Clinical Technology,2025-09-13,2025-09-29,Approve,15,11,Yes
+CR-1422,Regional Digital Health,2025-09-13,2025-11-26,Approve,20,53,No
+CR-1422,Facilities,2025-09-13,2025-10-03,Approve,15,15,Yes
+CR-1422,Infection Prevention,2025-09-13,2025-09-17,Approve,5,3,Yes
+CR-1422,Sterile Processing,2025-09-13,2025-09-19,Approve,7,5,Yes
+CR-1422,Equipment Depot,2025-09-13,2025-09-18,Approve,5,4,Yes
+CR-1484,Biomed,2025-09-08,2025-09-12,Approve,10,4,Yes
+CR-1484,Clinical Technology,2025-09-08,2025-10-31,Approve,15,39,No
+CR-1484,Regional Digital Health,2025-09-08,2025-12-01,Approve,20,60,No
+CR-1484,Facilities,2025-09-08,2025-09-18,Approve,15,8,Yes
+CR-1484,Infection Prevention,2025-09-08,2025-09-10,Approve,5,2,Yes
+CR-1484,Sterile Processing,2025-09-08,2025-09-12,Approve,7,4,Yes
+CR-1484,Equipment Depot,2025-09-08,2025-09-18,Approve,5,8,No
+CR-1428,Biomed,2025-09-27,2025-10-10,Approve,10,10,Yes
+CR-1428,Clinical Technology,2025-09-27,2025-10-23,Approve,15,19,No
+CR-1428,Regional Digital Health,2025-09-27,2025-10-16,Reject,20,14,Yes
+CR-1428,Facilities,2025-09-27,2025-10-30,Approve,15,24,No
+CR-1428,Infection Prevention,2025-09-27,2025-10-02,Approve,5,4,Yes
+CR-1428,Sterile Processing,2025-09-27,2025-10-13,Approve,7,11,No
+CR-1428,Equipment Depot,2025-09-27,2025-09-30,Approve,5,2,Yes
+CR-1440,Biomed,2025-09-17,2025-09-26,Approve,10,7,Yes
+CR-1440,Clinical Technology,2025-09-17,2025-10-24,Approve,15,27,No
+CR-1440,Regional Digital Health,2025-09-17,2025-10-20,Approve,20,23,No
+CR-1440,Facilities,2025-09-17,2025-10-03,Approve,15,12,Yes
+CR-1440,Infection Prevention,2025-09-17,2025-09-30,Approve,5,9,No
+CR-1440,Sterile Processing,2025-09-17,2025-09-24,Approve,7,5,Yes
+CR-1440,Equipment Depot,2025-09-17,2025-09-26,Approve,5,7,No
+CR-1400,Biomed,2025-09-11,2025-09-24,Approve,10,9,Yes
+CR-1400,Clinical Technology,2025-09-11,2025-10-23,Approve,15,30,No
+CR-1400,Regional Digital Health,2025-09-11,2025-10-24,Approve,20,31,No
+CR-1400,Facilities,2025-09-11,2025-10-06,Approve,15,17,No
+CR-1400,Infection Prevention,2025-09-11,2025-09-17,Approve,5,4,Yes
+CR-1400,Sterile Processing,2025-09-11,2025-09-30,Approve,7,13,No
+CR-1400,Equipment Depot,2025-09-11,2025-09-16,Approve,5,3,Yes
+CR-1360,Biomed,2025-10-01,2025-10-30,Approve,10,21,No
+CR-1360,Clinical Technology,2025-10-01,2025-10-20,Approve,15,13,Yes
+CR-1360,Regional Digital Health,2025-10-01,2025-11-11,Approve,20,29,No
+CR-1360,Facilities,2025-10-01,2025-10-22,Approve,15,15,Yes
+CR-1360,Infection Prevention,2025-10-01,2025-10-15,Approve,5,10,No
+CR-1360,Sterile Processing,2025-10-01,2025-10-20,Approve,7,13,No
+CR-1360,Equipment Depot,2025-10-01,2025-10-07,Approve,5,4,Yes
+CR-1387,Biomed,2025-09-14,2025-10-15,Approve,10,23,No
+CR-1387,Clinical Technology,2025-09-14,2025-11-13,Approve,15,44,No
+CR-1387,Regional Digital Health,2025-09-14,2025-10-09,Approve,20,19,Yes
+CR-1387,Facilities,2025-09-14,2025-09-29,Approve,15,11,Yes
+CR-1387,Infection Prevention,2025-09-14,2025-09-17,Approve,5,3,Yes
+CR-1387,Sterile Processing,2025-09-14,2025-09-26,Approve,7,10,No
+CR-1387,Equipment Depot,2025-09-14,2025-09-17,Approve,5,3,Yes
+CR-1403,Biomed,2025-09-27,2025-10-27,Approve,10,21,No
+CR-1403,Clinical Technology,2025-09-27,2025-10-10,Approve,15,10,Yes
+CR-1403,Regional Digital Health,2025-09-27,2025-10-23,Approve,20,19,Yes
+CR-1403,Facilities,2025-09-27,2025-10-15,Approve,15,13,Yes
+CR-1403,Infection Prevention,2025-09-27,2025-10-02,Approve,5,4,Yes
+CR-1403,Sterile Processing,2025-09-27,2025-10-23,Approve,7,19,No
+CR-1403,Equipment Depot,2025-09-27,2025-10-03,Approve,5,5,Yes
+CR-1403,Imaging Biomed,2025-09-27,2025-10-07,Approve,10,7,Yes
+CR-1488,Biomed,2025-09-19,2025-10-02,Approve,10,9,Yes
+CR-1488,Clinical Technology,2025-09-19,2025-10-24,Approve,15,25,No
+CR-1488,Regional Digital Health,2025-09-19,2025-10-24,Approve,20,25,No
+CR-1488,Facilities,2025-09-19,2025-10-27,Approve,15,26,No
+CR-1488,Infection Prevention,2025-09-19,2025-09-24,Approve,5,3,Yes
+CR-1488,Sterile Processing,2025-09-19,2025-09-25,Approve,7,4,Yes
+CR-1488,Equipment Depot,2025-09-19,2025-09-29,Approve,5,6,No
+CR-1392,Biomed,2025-10-11,2025-10-30,Approve,10,14,No
+CR-1392,Clinical Technology,2025-10-11,2025-11-18,Approve,15,27,No
+CR-1392,Regional Digital Health,2025-10-11,2025-11-21,Approve,20,30,No
+CR-1392,Facilities,2025-10-11,2025-11-17,Approve,15,26,No
+CR-1392,Infection Prevention,2025-10-11,2025-10-21,Approve,5,7,No
+CR-1392,Sterile Processing,2025-10-11,2025-10-28,Approve,7,12,No
+CR-1392,Equipment Depot,2025-10-11,2025-10-20,Approve,5,6,No
+CR-1392,Imaging Biomed,2025-10-11,2025-10-22,Approve,10,8,Yes
+CR-1386,Biomed,2025-10-21,2025-11-04,Approve,10,10,Yes
+CR-1386,Clinical Technology,2025-10-21,2025-11-21,Approve,15,23,No
+CR-1386,Regional Digital Health,2025-10-21,2025-11-18,Approve,20,20,Yes
+CR-1386,Facilities,2025-10-21,2025-11-21,Approve,15,23,No
+CR-1386,Infection Prevention,2025-10-21,2025-10-24,Approve,5,3,Yes
+CR-1386,Sterile Processing,2025-10-21,2025-11-13,Approve,7,17,No
+CR-1386,Equipment Depot,2025-10-21,2025-10-24,Approve,5,3,Yes
+CR-1459,Biomed,2025-10-21,2025-11-03,Approve,10,9,Yes
+CR-1459,Clinical Technology,2025-10-21,2025-10-31,Approve,15,8,Yes
+CR-1459,Regional Digital Health,2025-10-21,2025-11-14,Approve,20,18,Yes
+CR-1459,Facilities,2025-10-21,2025-11-12,Approve,15,16,No
+CR-1459,Infection Prevention,2025-10-21,2025-10-29,Approve,5,6,No
+CR-1459,Sterile Processing,2025-10-21,2025-10-30,Approve,7,7,Yes
+CR-1459,Equipment Depot,2025-10-21,2025-10-23,Reject,5,2,Yes
+CR-1359,Biomed,2025-10-05,2025-10-27,Approve,10,16,No
+CR-1359,Clinical Technology,2025-10-05,2025-10-17,Approve,15,10,Yes
+CR-1359,Regional Digital Health,2025-10-05,2025-10-21,Approve,20,12,Yes
+CR-1359,Facilities,2025-10-05,2025-10-16,Approve,15,9,Yes
+CR-1359,Infection Prevention,2025-10-05,2025-10-09,Approve,5,4,Yes
+CR-1359,Sterile Processing,2025-10-05,2025-10-14,Approve,7,7,Yes
+CR-1359,Equipment Depot,2025-10-05,2025-10-09,Approve,5,4,Yes
+CR-1410,Biomed,2025-09-19,2025-09-29,Approve,10,6,Yes
+CR-1410,Clinical Technology,2025-09-19,2025-10-20,Approve,15,21,No
+CR-1410,Regional Digital Health,2025-09-19,2025-12-02,Approve,20,52,No
+CR-1410,Facilities,2025-09-19,2025-11-05,Approve,15,33,No
+CR-1410,Infection Prevention,2025-09-19,2025-09-24,Approve,5,3,Yes
+CR-1410,Sterile Processing,2025-09-19,2025-09-26,Approve,7,5,Yes
+CR-1410,Equipment Depot,2025-09-19,2025-09-25,Approve,5,4,Yes
+CR-1487,Biomed,2025-10-22,2025-10-29,Approve,10,5,Yes
+CR-1487,Clinical Technology,2025-10-22,2025-11-03,Approve,15,8,Yes
+CR-1487,Regional Digital Health,2025-10-22,2025-11-20,Approve,20,21,No
+CR-1487,Facilities,2025-10-22,2025-11-10,Approve,15,13,Yes
+CR-1487,Infection Prevention,2025-10-22,2025-10-29,Approve,5,5,Yes
+CR-1487,Sterile Processing,2025-10-22,2025-10-28,Approve,7,4,Yes
+CR-1487,Equipment Depot,2025-10-22,2025-10-29,Approve,5,5,Yes
+CR-1487,Imaging Biomed,2025-10-22,2025-11-07,Approve,10,12,No
+CR-1323,Biomed,2025-10-22,2025-10-27,Approve,10,3,Yes
+CR-1323,Clinical Technology,2025-10-22,,Pending,15,,
+CR-1323,Regional Digital Health,2025-10-22,,Pending,20,,
+CR-1323,Facilities,2025-10-22,2025-11-11,Reject,15,14,Yes
+CR-1323,Infection Prevention,2025-10-22,2025-10-27,Approve,5,3,Yes
+CR-1323,Sterile Processing,2025-10-22,2025-11-03,Approve,7,8,No
+CR-1323,Equipment Depot,2025-10-22,2025-10-28,Approve,5,4,Yes
+CR-1414,Biomed,2025-11-06,2025-11-14,Approve,10,6,Yes
+CR-1414,Clinical Technology,2025-11-06,2025-12-11,Approve,15,25,No
+CR-1414,Regional Digital Health,2025-11-06,2025-12-01,Approve,20,17,Yes
+CR-1414,Facilities,2025-11-06,2025-11-24,Approve,15,12,Yes
+CR-1414,Infection Prevention,2025-11-06,2025-11-12,Approve,5,4,Yes
+CR-1414,Sterile Processing,2025-11-06,2025-11-12,Approve,7,4,Yes
+CR-1414,Equipment Depot,2025-11-06,2025-11-10,Approve,5,2,Yes
+CR-1414,Imaging Biomed,2025-11-06,2025-11-21,Approve,10,11,No
+CR-1382,Biomed,2025-10-17,2025-11-05,Approve,10,13,No
+CR-1382,Clinical Technology,2025-10-17,2025-11-18,Approve,15,22,No
+CR-1382,Regional Digital Health,2025-10-17,2025-11-20,Approve,20,24,No
+CR-1382,Facilities,2025-10-17,2025-11-14,Approve,15,20,No
+CR-1382,Infection Prevention,2025-10-17,2025-10-23,Approve,5,4,Yes
+CR-1382,Sterile Processing,2025-10-17,2025-10-29,Approve,7,8,No
+CR-1382,Equipment Depot,2025-10-17,2025-10-21,Approve,5,2,Yes
+CR-1382,Imaging Biomed,2025-10-17,2025-11-17,Approve,10,21,No
+CR-1417,Biomed,2025-10-06,2025-10-20,Approve,10,10,Yes
+CR-1417,Clinical Technology,2025-10-06,2025-12-01,Approve,15,40,No
+CR-1417,Regional Digital Health,2025-10-06,,Pending,20,,
+CR-1417,Facilities,2025-10-06,2025-11-14,Approve,15,29,No
+CR-1417,Infection Prevention,2025-10-06,2025-10-13,Approve,5,5,Yes
+CR-1417,Sterile Processing,2025-10-06,2025-10-15,Approve,7,7,Yes
+CR-1417,Equipment Depot,2025-10-06,2025-10-10,Approve,5,4,Yes
+CR-1471,Biomed,2025-10-09,2025-10-21,Approve,10,8,Yes
+CR-1471,Clinical Technology,2025-10-09,2025-11-06,Approve,15,20,No
+CR-1471,Regional Digital Health,2025-10-09,2025-10-22,Approve,20,9,Yes
+CR-1471,Facilities,2025-10-09,2025-11-11,Approve,15,23,No
+CR-1471,Infection Prevention,2025-10-09,2025-10-16,Approve,5,5,Yes
+CR-1471,Sterile Processing,2025-10-09,2025-10-16,Approve,7,5,Yes
+CR-1471,Equipment Depot,2025-10-09,2025-10-20,Approve,5,7,No
+CR-1347,Biomed,2025-10-18,2025-11-03,Approve,10,11,No
+CR-1347,Clinical Technology,2025-10-18,2025-11-05,Approve,15,13,Yes
+CR-1347,Regional Digital Health,2025-10-18,2025-11-24,Approve,20,26,No
+CR-1347,Facilities,2025-10-18,2025-11-10,Approve,15,16,No
+CR-1347,Infection Prevention,2025-10-18,2025-10-21,Approve,5,2,Yes
+CR-1347,Sterile Processing,2025-10-18,2025-10-29,Approve,7,8,No
+CR-1347,Equipment Depot,2025-10-18,2025-10-28,Approve,5,7,No
+CR-1494,Biomed,2025-11-13,2025-12-15,Approve,10,22,No
+CR-1494,Clinical Technology,2025-11-13,,Pending,15,,
+CR-1494,Regional Digital Health,2025-11-13,2025-12-09,Approve,20,18,Yes
+CR-1494,Facilities,2025-11-13,,Pending,15,,
+CR-1494,Infection Prevention,2025-11-13,2025-11-18,Approve,5,3,Yes
+CR-1494,Sterile Processing,2025-11-13,2025-11-26,Approve,7,9,No
+CR-1494,Equipment Depot,2025-11-13,2025-11-26,Approve,5,9,No
+CR-1320,Biomed,2025-09-27,2025-10-21,Approve,10,17,No
+CR-1320,Clinical Technology,2025-09-27,2025-11-07,Approve,15,30,No
+CR-1320,Regional Digital Health,2025-09-27,2025-12-09,Approve,20,52,No
+CR-1320,Facilities,2025-09-27,2025-10-29,Approve,15,23,No
+CR-1320,Infection Prevention,2025-09-27,2025-09-30,Approve,5,2,Yes
+CR-1320,Sterile Processing,2025-09-27,2025-10-01,Approve,7,3,Yes
+CR-1320,Equipment Depot,2025-09-27,2025-09-30,Approve,5,2,Yes
+CR-1405,Biomed,2025-09-27,2025-10-17,Approve,10,15,No
+CR-1405,Clinical Technology,2025-09-27,2025-10-08,Approve,15,8,Yes
+CR-1405,Regional Digital Health,2025-09-27,,Pending,20,,
+CR-1405,Facilities,2025-09-27,2025-10-23,Approve,15,19,No
+CR-1405,Infection Prevention,2025-09-27,2025-10-06,Approve,5,6,No
+CR-1405,Sterile Processing,2025-09-27,2025-10-01,Approve,7,3,Yes
+CR-1405,Equipment Depot,2025-09-27,2025-10-07,Approve,5,7,No
+CR-1444,Biomed,2025-10-18,2025-10-24,Approve,10,5,Yes
+CR-1444,Clinical Technology,2025-10-18,2025-11-13,Approve,15,19,No
+CR-1444,Regional Digital Health,2025-10-18,2025-12-05,Approve,20,35,No
+CR-1444,Facilities,2025-10-18,2025-11-07,Approve,15,15,Yes
+CR-1444,Infection Prevention,2025-10-18,2025-10-20,Approve,5,1,Yes
+CR-1444,Sterile Processing,2025-10-18,2025-10-23,Approve,7,4,Yes
+CR-1444,Equipment Depot,2025-10-18,2025-10-29,Approve,5,8,No
+CR-1399,Biomed,2025-10-09,2025-10-21,Approve,10,8,Yes
+CR-1399,Clinical Technology,2025-10-09,2025-11-13,Approve,15,25,No
+CR-1399,Regional Digital Health,2025-10-09,2025-11-18,Approve,20,28,No
+CR-1399,Facilities,2025-10-09,2025-10-28,Approve,15,13,Yes
+CR-1399,Infection Prevention,2025-10-09,2025-10-17,Approve,5,6,No
+CR-1399,Sterile Processing,2025-10-09,2025-10-23,Approve,7,10,No
+CR-1399,Equipment Depot,2025-10-09,2025-10-13,Approve,5,2,Yes
+CR-1446,Biomed,2025-11-05,2025-11-11,Approve,10,4,Yes
+CR-1446,Clinical Technology,2025-11-05,2025-11-27,Approve,15,16,No
+CR-1446,Regional Digital Health,2025-11-05,2025-11-24,Approve,20,13,Yes
+CR-1446,Facilities,2025-11-05,2025-11-21,Approve,15,12,Yes
+CR-1446,Infection Prevention,2025-11-05,2025-11-07,Approve,5,2,Yes
+CR-1446,Sterile Processing,2025-11-05,2025-11-20,Approve,7,11,No
+CR-1446,Equipment Depot,2025-11-05,2025-11-10,Approve,5,3,Yes
+CR-1356,Biomed,2025-09-24,2025-10-13,Approve,10,13,No
+CR-1356,Clinical Technology,2025-09-24,2025-10-31,Approve,15,27,No
+CR-1356,Regional Digital Health,2025-09-24,2025-11-05,Approve,20,30,No
+CR-1356,Facilities,2025-09-24,2025-10-23,Approve,15,21,No
+CR-1356,Infection Prevention,2025-09-24,2025-10-01,Approve,5,5,Yes
+CR-1356,Sterile Processing,2025-09-24,2025-10-13,Approve,7,13,No
+CR-1356,Equipment Depot,2025-09-24,2025-10-01,Approve,5,5,Yes
+CR-1470,Biomed,2025-11-10,2025-12-11,Approve,10,23,No
+CR-1470,Clinical Technology,2025-11-10,2025-12-12,Approve,15,24,No
+CR-1470,Regional Digital Health,2025-11-10,2025-12-03,Approve,20,17,Yes
+CR-1470,Facilities,2025-11-10,,Pending,15,,
+CR-1470,Infection Prevention,2025-11-10,2025-11-19,Approve,5,7,No
+CR-1470,Sterile Processing,2025-11-10,2025-11-17,Approve,7,5,Yes
+CR-1470,Equipment Depot,2025-11-10,2025-11-13,Approve,5,3,Yes
+CR-1394,Biomed,2025-10-11,2025-11-11,Approve,10,22,No
+CR-1394,Clinical Technology,2025-10-11,2025-10-24,Approve,15,10,Yes
+CR-1394,Regional Digital Health,2025-10-11,2025-10-24,Approve,20,10,Yes
+CR-1394,Facilities,2025-10-11,2025-10-31,Approve,15,15,Yes
+CR-1394,Infection Prevention,2025-10-11,2025-10-15,Approve,5,3,Yes
+CR-1394,Sterile Processing,2025-10-11,2025-10-17,Approve,7,5,Yes
+CR-1394,Equipment Depot,2025-10-11,2025-10-17,Approve,5,5,Yes
+CR-1431,Biomed,2025-09-24,2025-10-15,Approve,10,15,No
+CR-1431,Clinical Technology,2025-09-24,2025-10-22,Approve,15,20,No
+CR-1431,Regional Digital Health,2025-09-24,2025-11-10,Approve,20,33,No
+CR-1431,Facilities,2025-09-24,2025-11-25,Approve,15,44,No
+CR-1431,Infection Prevention,2025-09-24,2025-10-06,Approve,5,8,No
+CR-1431,Sterile Processing,2025-09-24,2025-10-03,Approve,7,7,Yes
+CR-1431,Equipment Depot,2025-09-24,2025-09-30,Approve,5,4,Yes
+CR-1402,Biomed,2025-10-13,2025-11-19,Approve,10,27,No
+CR-1402,Clinical Technology,2025-10-13,2025-12-08,Approve,15,40,No
+CR-1402,Regional Digital Health,2025-10-13,2025-11-19,Approve,20,27,No
+CR-1402,Facilities,2025-10-13,2025-10-24,Approve,15,9,Yes
+CR-1402,Infection Prevention,2025-10-13,2025-10-17,Approve,5,4,Yes
+CR-1402,Sterile Processing,2025-10-13,2025-10-23,Approve,7,8,No
+CR-1402,Equipment Depot,2025-10-13,2025-10-20,Approve,5,5,Yes
+CR-1454,Biomed,2025-11-24,,Pending,10,,
+CR-1454,Clinical Technology,2025-11-24,2025-12-12,Approve,15,14,Yes
+CR-1454,Regional Digital Health,2025-11-24,2025-12-12,Approve,20,14,Yes
+CR-1454,Facilities,2025-11-24,,Pending,15,,
+CR-1454,Infection Prevention,2025-11-24,2025-11-27,Approve,5,3,Yes
+CR-1454,Sterile Processing,2025-11-24,2025-12-15,Approve,7,15,No
+CR-1454,Equipment Depot,2025-11-24,2025-11-26,Approve,5,2,Yes
+CR-1454,Imaging Biomed,2025-11-24,2025-12-09,Approve,10,11,No
+CR-1419,Biomed,2025-10-25,2025-10-31,Approve,10,5,Yes
+CR-1419,Clinical Technology,2025-10-25,2025-11-25,Approve,15,22,No
+CR-1419,Regional Digital Health,2025-10-25,2025-11-11,Approve,20,12,Yes
+CR-1419,Facilities,2025-10-25,2025-11-20,Approve,15,19,No
+CR-1419,Infection Prevention,2025-10-25,2025-10-28,Approve,5,2,Yes
+CR-1419,Sterile Processing,2025-10-25,2025-11-20,Approve,7,19,No
+CR-1419,Equipment Depot,2025-10-25,2025-10-31,Approve,5,5,Yes
+CR-1421,Biomed,2025-10-19,2025-10-28,Approve,10,7,Yes
+CR-1421,Clinical Technology,2025-10-19,2025-11-20,Approve,15,24,No
+CR-1421,Regional Digital Health,2025-10-19,,Pending,20,,
+CR-1421,Facilities,2025-10-19,2025-11-04,Approve,15,12,Yes
+CR-1421,Infection Prevention,2025-10-19,2025-10-24,Approve,5,5,Yes
+CR-1421,Sterile Processing,2025-10-19,2025-10-27,Approve,7,6,Yes
+CR-1421,Equipment Depot,2025-10-19,2025-10-22,Approve,5,3,Yes
+CR-1442,Biomed,2025-10-28,2025-11-06,Approve,10,7,Yes
+CR-1442,Clinical Technology,2025-10-28,2025-11-20,Approve,15,17,No
+CR-1442,Regional Digital Health,2025-10-28,2025-11-21,Reject,20,18,Yes
+CR-1442,Facilities,2025-10-28,2025-11-24,Approve,15,19,No
+CR-1442,Infection Prevention,2025-10-28,2025-11-14,Approve,5,13,No
+CR-1442,Sterile Processing,2025-10-28,2025-11-11,Approve,7,10,No
+CR-1442,Equipment Depot,2025-10-28,2025-10-31,Approve,5,3,Yes
+CR-1344,Biomed,2025-10-24,2025-11-18,Approve,10,17,No
+CR-1344,Clinical Technology,2025-10-24,2025-12-09,Approve,15,32,No
+CR-1344,Regional Digital Health,2025-10-24,2025-11-12,Approve,20,13,Yes
+CR-1344,Facilities,2025-10-24,2025-11-07,Approve,15,10,Yes
+CR-1344,Infection Prevention,2025-10-24,2025-10-29,Approve,5,3,Yes
+CR-1344,Sterile Processing,2025-10-24,2025-10-29,Approve,7,3,Yes
+CR-1344,Equipment Depot,2025-10-24,2025-10-29,Approve,5,3,Yes
+CR-1344,Imaging Biomed,2025-10-24,2025-11-10,Approve,10,11,No
+CR-1396,Biomed,2025-10-03,2025-10-30,Approve,10,19,No
+CR-1396,Clinical Technology,2025-10-03,2025-11-17,Approve,15,31,No
+CR-1396,Regional Digital Health,2025-10-03,2025-12-15,Approve,20,51,No
+CR-1396,Facilities,2025-10-03,2025-10-30,Approve,15,19,No
+CR-1396,Infection Prevention,2025-10-03,2025-10-16,Approve,5,9,No
+CR-1396,Sterile Processing,2025-10-03,2025-10-09,Approve,7,4,Yes
+CR-1396,Equipment Depot,2025-10-03,2025-10-08,Approve,5,3,Yes
+CR-1424,Biomed,2025-10-28,2025-11-14,Approve,10,13,No
+CR-1424,Clinical Technology,2025-10-28,2025-11-24,Approve,15,19,No
+CR-1424,Regional Digital Health,2025-10-28,2025-11-25,Approve,20,20,Yes
+CR-1424,Facilities,2025-10-28,2025-11-06,Approve,15,7,Yes
+CR-1424,Infection Prevention,2025-10-28,2025-11-04,Approve,5,5,Yes
+CR-1424,Sterile Processing,2025-10-28,2025-11-18,Approve,7,15,No
+CR-1424,Equipment Depot,2025-10-28,2025-11-03,Approve,5,4,Yes
+CR-1451,Biomed,2025-11-05,2025-12-15,Approve,10,28,No
+CR-1451,Clinical Technology,2025-11-05,2025-11-27,Approve,15,16,No
+CR-1451,Regional Digital Health,2025-11-05,2025-12-11,Approve,20,26,No
+CR-1451,Facilities,2025-11-05,2025-11-24,Approve,15,13,Yes
+CR-1451,Infection Prevention,2025-11-05,2025-11-11,Approve,5,4,Yes
+CR-1451,Sterile Processing,2025-11-05,2025-11-11,Approve,7,4,Yes
+CR-1451,Equipment Depot,2025-11-05,2025-11-10,Approve,5,3,Yes
+CR-1409,Biomed,2025-11-13,2025-12-03,Approve,10,14,No
+CR-1409,Clinical Technology,2025-11-13,,Pending,15,,
+CR-1409,Regional Digital Health,2025-11-13,,Pending,20,,
+CR-1409,Facilities,2025-11-13,2025-11-18,Approve,15,3,Yes
+CR-1409,Infection Prevention,2025-11-13,2025-11-20,Approve,5,5,Yes
+CR-1409,Sterile Processing,2025-11-13,2025-11-19,Approve,7,4,Yes
+CR-1409,Equipment Depot,2025-11-13,2025-11-20,Approve,5,5,Yes
+CR-1412,Biomed,2025-10-19,2025-10-30,Approve,10,9,Yes
+CR-1412,Clinical Technology,2025-10-19,2025-11-21,Approve,15,25,No
+CR-1412,Regional Digital Health,2025-10-19,2025-11-05,Approve,20,13,Yes
+CR-1412,Facilities,2025-10-19,2025-10-31,Approve,15,10,Yes
+CR-1412,Infection Prevention,2025-10-19,2025-10-27,Approve,5,6,No
+CR-1412,Sterile Processing,2025-10-19,2025-10-23,Approve,7,4,Yes
+CR-1412,Equipment Depot,2025-10-19,2025-10-22,Approve,5,3,Yes
+CR-1412,Imaging Biomed,2025-10-19,2025-11-20,Approve,10,24,No
+CR-1390,Biomed,2025-11-08,2025-11-17,Approve,10,6,Yes
+CR-1390,Clinical Technology,2025-11-08,2025-12-10,Approve,15,23,No
+CR-1390,Regional Digital Health,2025-11-08,2025-12-15,Approve,20,26,No
+CR-1390,Facilities,2025-11-08,2025-12-11,Approve,15,24,No
+CR-1390,Infection Prevention,2025-11-08,2025-11-21,Approve,5,10,No
+CR-1390,Sterile Processing,2025-11-08,2025-11-17,Approve,7,6,Yes
+CR-1390,Equipment Depot,2025-11-08,2025-11-13,Approve,5,4,Yes
+CR-1460,Biomed,2025-11-24,,Pending,10,,
+CR-1460,Clinical Technology,2025-11-24,2025-12-08,Approve,15,10,Yes
+CR-1460,Regional Digital Health,2025-11-24,,Pending,20,,
+CR-1460,Facilities,2025-11-24,2025-12-09,Approve,15,11,Yes
+CR-1460,Infection Prevention,2025-11-24,2025-12-01,Approve,5,5,Yes
+CR-1460,Sterile Processing,2025-11-24,2025-12-03,Approve,7,7,Yes
+CR-1460,Equipment Depot,2025-11-24,2025-11-28,Approve,5,4,Yes
+CR-1460,Imaging Biomed,2025-11-24,2025-12-05,Approve,10,9,Yes
+CR-1389,Biomed,2025-10-21,2025-11-10,Approve,10,14,No
+CR-1389,Clinical Technology,2025-10-21,2025-12-05,Approve,15,33,No
+CR-1389,Regional Digital Health,2025-10-21,2025-11-28,Approve,20,28,No
+CR-1389,Facilities,2025-10-21,2025-11-26,Approve,15,26,No
+CR-1389,Infection Prevention,2025-10-21,2025-11-03,Approve,5,9,No
+CR-1389,Sterile Processing,2025-10-21,2025-10-28,Approve,7,5,Yes
+CR-1389,Equipment Depot,2025-10-21,2025-10-23,Approve,5,2,Yes
+CR-1415,Biomed,2025-11-17,2025-11-26,Approve,10,7,Yes
+CR-1415,Clinical Technology,2025-11-17,,Pending,15,,
+CR-1415,Regional Digital Health,2025-11-17,2025-12-09,Approve,20,16,Yes
+CR-1415,Facilities,2025-11-17,,Pending,15,,
+CR-1415,Infection Prevention,2025-11-17,2025-11-20,Approve,5,3,Yes
+CR-1415,Sterile Processing,2025-11-17,2025-11-20,Approve,7,3,Yes
+CR-1415,Equipment Depot,2025-11-17,2025-11-19,Approve,5,2,Yes
+CR-1492,Biomed,2025-12-09,,Pending,10,,
+CR-1492,Clinical Technology,2025-12-09,,Pending,15,,
+CR-1492,Regional Digital Health,2025-12-09,,Pending,20,,
+CR-1492,Facilities,2025-12-09,,Pending,15,,
+CR-1492,Infection Prevention,2025-12-09,,Pending,5,,
+CR-1492,Sterile Processing,2025-12-09,2025-12-15,Approve,7,4,Yes
+CR-1492,Equipment Depot,2025-12-09,,Pending,5,,
+CR-1413,Biomed,2025-11-17,2025-12-03,Approve,10,12,No
+CR-1413,Clinical Technology,2025-11-17,,Pending,15,,
+CR-1413,Regional Digital Health,2025-11-17,,Pending,20,,
+CR-1413,Facilities,2025-11-17,2025-11-28,Approve,15,9,Yes
+CR-1413,Infection Prevention,2025-11-17,2025-11-19,Approve,5,2,Yes
+CR-1413,Sterile Processing,2025-11-17,,Pending,7,,
+CR-1413,Equipment Depot,2025-11-17,2025-11-21,Approve,5,4,Yes

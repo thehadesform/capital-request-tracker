@@ -1,0 +1,392 @@
+/// Pre-PO, PO, delivery, invoice and handover per funded request.
+table Procurement
+	lineageTag: f0a674c4-501a-5fd3-950e-dca459b8853f
+
+	column 'Request ID'
+		dataType: string
+		lineageTag: 61c9eb48-c2d2-5f1d-9a56-46be405f09b1
+		summarizeBy: none
+		sourceColumn: Request ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Season
+		dataType: string
+		lineageTag: 0a00463f-8a3e-5e63-b176-25d586ed7305
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Funding Source'
+		dataType: string
+		lineageTag: 9b663ab3-73b2-52ea-a41e-93908697ca27
+		summarizeBy: none
+		sourceColumn: Funding Source
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Funding Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 870f74f5-9a26-5873-9c29-333386952bf2
+		summarizeBy: none
+		sourceColumn: Funding Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Target Month'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 60bf9252-e9b7-5179-95c0-8581a02c1a37
+		summarizeBy: none
+		sourceColumn: Target Month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Requisition Type'
+		dataType: string
+		lineageTag: d0f36bd0-9a1c-5559-966a-cf2fe0914a7e
+		summarizeBy: none
+		sourceColumn: Requisition Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pre-PO Start Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 33ed9de9-6eb7-506d-9e71-fac9c56b7744
+		summarizeBy: none
+		sourceColumn: Pre-PO Start Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Requisition Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 9bc3862e-23a8-5bbf-a650-dd08042ea140
+		summarizeBy: none
+		sourceColumn: Requisition Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'PO Number'
+		dataType: string
+		lineageTag: 02bc08c2-e0a5-50b4-af68-2c1ccf70ea77
+		summarizeBy: none
+		sourceColumn: PO Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'PO Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 1297ea72-0796-5a14-a9f0-0788a537a488
+		summarizeBy: none
+		sourceColumn: PO Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Baseline Amount'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: a3103018-3d72-5514-9b6c-fe79773e5a3c
+		summarizeBy: sum
+		sourceColumn: Baseline Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'First Quote Amount'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: bcc83bf9-b778-58e9-8f49-abe9971f0fe2
+		summarizeBy: sum
+		sourceColumn: First Quote Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'PO Amount'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 86882b52-067c-5c20-9c91-3a9c7588ca99
+		summarizeBy: sum
+		sourceColumn: PO Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Negotiated Discount'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 5a449f0c-5b62-5974-86e4-d514bc4e350f
+		summarizeBy: sum
+		sourceColumn: Negotiated Discount
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Trade In Credit'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 32ff6497-37be-5b29-a653-897476c9d5cf
+		summarizeBy: sum
+		sourceColumn: Trade In Credit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bundling Discount'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: b725c0e6-4107-5af5-a041-e0a41bab9036
+		summarizeBy: sum
+		sourceColumn: Bundling Discount
+
+		annotation SummarizationSetBy = Automatic
+
+	column Overrun
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 37d11021-e44c-53e3-a79b-fd3cbb6c7f54
+		summarizeBy: sum
+		sourceColumn: Overrun
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Lead Time Days'
+		dataType: int64
+		formatString: 0
+		lineageTag: afa8d5fa-e2fa-5684-984c-4e3bbb4857c3
+		summarizeBy: none
+		sourceColumn: Lead Time Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ETA Original'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 874652ec-de8b-54cb-a2d6-8a1838d34a28
+		summarizeBy: none
+		sourceColumn: ETA Original
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'ETA Check Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 7897aa0a-2110-59c2-8f32-f0f621856079
+		summarizeBy: none
+		sourceColumn: ETA Check Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'ETA Current'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 4506cc83-9c69-5449-b2e8-3d94904a1ec6
+		summarizeBy: none
+		sourceColumn: ETA Current
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'ETA Slipped'
+		dataType: string
+		lineageTag: 964b1d61-4c80-541b-b511-6b83a14ea152
+		summarizeBy: none
+		sourceColumn: ETA Slipped
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Delivered Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 2852f548-e8e5-5121-8ece-1cd07fc90081
+		summarizeBy: none
+		sourceColumn: Delivered Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Inspection Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: d2b68253-e1c1-5750-9817-5f86637d06d1
+		summarizeBy: none
+		sourceColumn: Inspection Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'In Service Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: f0ef60be-d713-5f36-9249-feffef17fb28
+		summarizeBy: none
+		sourceColumn: In Service Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Invoice Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 7ebbba7e-c231-5cb7-974a-a4f315b76cad
+		summarizeBy: none
+		sourceColumn: Invoice Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Invoice Amount'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 500a232d-47b8-5981-9a53-d26b57c13552
+		summarizeBy: sum
+		sourceColumn: Invoice Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Paid Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b59ffb7c-be40-5802-a92e-f404a0ce9b66
+		summarizeBy: none
+		sourceColumn: Paid Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column '3-Way Match'
+		dataType: string
+		lineageTag: 4d7c2da9-2622-5b59-96f2-d5d122c274b4
+		summarizeBy: none
+		sourceColumn: 3-Way Match
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Handover Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b36107fa-b510-543b-aa72-9db9e092b919
+		summarizeBy: none
+		sourceColumn: Handover Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Surplus Action'
+		dataType: string
+		lineageTag: 7ed15780-82d9-511c-b8cb-ccc475212173
+		summarizeBy: none
+		sourceColumn: Surplus Action
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'US Vendor Exemption'
+		dataType: string
+		lineageTag: cbecaf40-e203-5eab-a388-0b0594add1f9
+		summarizeBy: none
+		sourceColumn: US Vendor Exemption
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Procurement Stage'
+		dataType: string
+		lineageTag: 1a0474e6-4d37-56a6-8938-3e47985153c6
+		summarizeBy: none
+		sourceColumn: Procurement Stage
+		sortByColumn: 'Stage Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Funding To PO Days' =
+			IF ( NOT ISBLANK ( Procurement[PO Date] ),
+			    DATEDIFF ( Procurement[Funding Date], Procurement[PO Date], DAY ) )
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0a6d584d-0c2f-5f76-b4a9-d00be2eba30b
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'PO To Delivery Days' =
+			IF ( NOT ISBLANK ( Procurement[Delivered Date] ),
+			    DATEDIFF ( Procurement[PO Date], Procurement[Delivered Date], DAY ) )
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0904a25e-f3d0-52a4-8a5d-248ac1d9c108
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Delivery To Payment Days' =
+			IF ( NOT ISBLANK ( Procurement[Paid Date] ),
+			    DATEDIFF ( Procurement[Delivered Date], Procurement[Paid Date], DAY ) )
+		dataType: int64
+		formatString: #,0
+		lineageTag: 7d08f7ca-25d4-52d4-a3d9-da8baf14da00
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Invoice To Payment Days' =
+			IF ( NOT ISBLANK ( Procurement[Paid Date] ),
+			    DATEDIFF ( Procurement[Invoice Date], Procurement[Paid Date], DAY ) )
+		dataType: int64
+		formatString: #,0
+		lineageTag: 049a7bd2-500d-5e7b-9bd1-c3d17039ee8d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Savings Amount' =
+			IF ( NOT ISBLANK ( Procurement[PO Amount] ),
+			    Procurement[Baseline Amount] - Procurement[PO Amount] )
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 1e1a5c4a-3ca4-518c-a46a-77e1efe57ed9
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Stage Order' =
+			SWITCH ( Procurement[Procurement Stage],
+			    "Pre-PO", 1, "Post-PO", 2, "Delivered", 3, "Payment", 4, "Reconciliation", 5,
+			    "Handover complete", 6, 9 )
+		dataType: int64
+		formatString: 0
+		lineageTag: c2b5c79b-8262-5c9c-9d1a-05d7bb8e9cd2
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Procurement = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("procurement"),
+				    Renamed = Table.RenameColumns(Source, {{"request_id", "Request ID"}, {"season", "Season"}, {"funding_source", "Funding Source"}, {"funding_date", "Funding Date"}, {"target_month", "Target Month"}, {"requisition_type", "Requisition Type"}, {"prepo_start_date", "Pre-PO Start Date"}, {"requisition_date", "Requisition Date"}, {"po_number", "PO Number"}, {"po_date", "PO Date"}, {"baseline_amount", "Baseline Amount"}, {"first_quote_amount", "First Quote Amount"}, {"po_amount", "PO Amount"}, {"negotiated_discount", "Negotiated Discount"}, {"trade_in_credit", "Trade In Credit"}, {"bundling_discount", "Bundling Discount"}, {"overrun", "Overrun"}, {"lead_time_days", "Lead Time Days"}, {"eta_original", "ETA Original"}, {"eta_check_date", "ETA Check Date"}, {"eta_current", "ETA Current"}, {"eta_slipped", "ETA Slipped"}, {"delivered_date", "Delivered Date"}, {"inspection_date", "Inspection Date"}, {"in_service_date", "In Service Date"}, {"invoice_date", "Invoice Date"}, {"invoice_amount", "Invoice Amount"}, {"paid_date", "Paid Date"}, {"three_way_match", "3-Way Match"}, {"handover_date", "Handover Date"}, {"surplus_action", "Surplus Action"}, {"us_vendor_exemption", "US Vendor Exemption"}, {"procurement_stage", "Procurement Stage"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Request ID", type text}, {"Season", type text}, {"Funding Source", type text}, {"Funding Date", type date}, {"Target Month", type date}, {"Requisition Type", type text}, {"Pre-PO Start Date", type date}, {"Requisition Date", type date}, {"PO Number", type text}, {"PO Date", type date}, {"Baseline Amount", type number}, {"First Quote Amount", type number}, {"PO Amount", type number}, {"Negotiated Discount", type number}, {"Trade In Credit", type number}, {"Bundling Discount", type number}, {"Overrun", type number}, {"Lead Time Days", Int64.Type}, {"ETA Original", type date}, {"ETA Check Date", type date}, {"ETA Current", type date}, {"ETA Slipped", type text}, {"Delivered Date", type date}, {"Inspection Date", type date}, {"In Service Date", type date}, {"Invoice Date", type date}, {"Invoice Amount", type number}, {"Paid Date", type date}, {"3-Way Match", type text}, {"Handover Date", type date}, {"Surplus Action", type text}, {"US Vendor Exemption", type text}, {"Procurement Stage", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

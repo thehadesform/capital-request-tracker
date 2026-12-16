@@ -1,0 +1,47 @@
+season,task_id,phase,task,owner_role,start_date,finish_date,forecast_finish_date,pct_complete
+FY2025-26,1,Initiation,Season charter and timeline,Capital Planning Lead,2024-04-07,2024-04-25,2024-04-25,1.0
+FY2025-26,1.1,Initiation,Charter review with Director,"Director, Capital Planning",2024-04-21,2024-04-25,2024-04-25,1.0
+FY2025-26,2,Planning,Coordinator onboarding and training,Capital Planning Lead,2024-04-28,2024-05-23,2024-05-23,1.0
+FY2025-26,2.1,Planning,Support team training sessions,Capital Planning Lead,2024-06-02,2024-06-13,2024-06-16,1.0
+FY2025-26,3,Intake,Carry-forward review with Program Managers,Capital Coordinators,2024-04-15,2024-07-18,2024-07-21,1.0
+FY2025-26,3.1,Intake,Carry-forward quote refresh,Capital Coordinators,2024-06-02,2024-07-31,2024-07-31,1.0
+FY2025-26,3.2,Intake,Biomed risk list issued,Biomed,2024-05-01,2024-05-01,2024-05-01,1.0
+FY2025-26,3.3,Intake,Biomed decisions with Program Managers,Capital Coordinators,2024-05-05,2024-08-15,2024-08-22,1.0
+FY2025-26,3.4,Intake,Submission portal announced,Capital Planning Lead,2024-06-02,2024-06-02,2024-06-05,1.0
+FY2025-26,3.5,Intake,Submission portal open,Capital Coordinators,2024-06-02,2024-08-29,2024-09-01,1.0
+FY2025-26,3.6,Intake,Program ranked lists received,Program Managers,2024-08-29,2024-09-05,2024-09-05,1.0
+FY2025-26,4,Vetting,Vendor engagement complete,Capital Coordinators,2024-06-09,2024-09-26,2024-09-29,1.0
+FY2025-26,4.1,Vetting,Support team engagement complete,Capital Coordinators,2024-07-07,2024-10-24,2024-10-24,1.0
+FY2025-26,4.2,Vetting,Senior leadership approvals,Capital Coordinators,2024-08-04,2024-10-24,2024-10-24,1.0
+FY2025-26,4.3,Vetting,Checklists reviewed and signed,Capital Planning Lead,2024-09-15,2024-10-31,2024-11-03,1.0
+FY2025-26,5,Prioritization,Draft priority list,Capital Planning Lead,2024-10-20,2024-10-24,2024-10-24,1.0
+FY2025-26,5.1,Prioritization,Foundation review of draft list,"Director, Capital Planning",2024-10-27,2024-10-31,2024-10-31,1.0
+FY2025-26,5.2,Prioritization,Prioritization meetings,"Director, Capital Planning",2024-11-05,2024-11-10,2024-11-13,1.0
+FY2025-26,5.3,Prioritization,COO endorsement,"Director, Capital Planning",2024-11-17,2024-11-18,2024-11-25,1.0
+FY2025-26,6,Submission,Foundation booklets,Capital Planning Lead,2024-11-10,2024-11-28,2024-12-01,1.0
+FY2025-26,6.1,Submission,Province budget package,Capital Planning Lead,2024-11-10,2024-11-28,2024-11-28,1.0
+FY2025-26,6.2,Submission,Final submission,"Director, Capital Planning",2024-12-01,2024-12-05,2024-12-05,1.0
+FY2025-26,7,Closing,Lessons learned and season report,Capital Planning Lead,2024-12-08,2024-12-19,2024-12-22,1.0
+FY2026-27,1,Initiation,Season charter and timeline,Capital Planning Lead,2025-04-07,2025-04-25,2025-04-25,1.0
+FY2026-27,1.1,Initiation,Charter review with Director,"Director, Capital Planning",2025-04-21,2025-04-25,2025-04-25,1.0
+FY2026-27,2,Planning,Coordinator onboarding and training,Capital Planning Lead,2025-04-28,2025-05-23,2025-05-23,1.0
+FY2026-27,2.1,Planning,Support team training sessions,Capital Planning Lead,2025-06-02,2025-06-13,2025-06-13,1.0
+FY2026-27,3,Intake,Carry-forward review with Program Managers,Capital Coordinators,2025-04-15,2025-07-18,2025-07-18,1.0
+FY2026-27,3.1,Intake,Carry-forward quote refresh,Capital Coordinators,2025-06-02,2025-07-31,2025-07-31,1.0
+FY2026-27,3.2,Intake,Biomed risk list issued,Biomed,2025-05-01,2025-05-01,2025-05-01,1.0
+FY2026-27,3.3,Intake,Biomed decisions with Program Managers,Capital Coordinators,2025-05-05,2025-08-15,2025-08-15,1.0
+FY2026-27,3.4,Intake,Submission portal announced,Capital Planning Lead,2025-06-02,2025-06-02,2025-06-02,1.0
+FY2026-27,3.5,Intake,Submission portal open,Capital Coordinators,2025-06-02,2025-08-29,2025-08-29,1.0
+FY2026-27,3.6,Intake,Program ranked lists received,Program Managers,2025-08-29,2025-09-05,2025-09-05,1.0
+FY2026-27,4,Vetting,Vendor engagement complete,Capital Coordinators,2025-06-09,2025-09-26,2025-09-30,1.0
+FY2026-27,4.1,Vetting,Support team engagement complete,Capital Coordinators,2025-07-07,2025-10-24,2025-10-24,1.0
+FY2026-27,4.2,Vetting,Senior leadership approvals,Capital Coordinators,2025-08-04,2025-10-24,2025-11-02,1.0
+FY2026-27,4.3,Vetting,Checklists reviewed and signed,Capital Planning Lead,2025-09-15,2025-10-31,2025-10-31,1.0
+FY2026-27,5,Prioritization,Draft priority list,Capital Planning Lead,2025-10-20,2025-10-24,2025-10-24,1.0
+FY2026-27,5.1,Prioritization,Foundation review of draft list,"Director, Capital Planning",2025-10-27,2025-10-31,2025-10-31,1.0
+FY2026-27,5.2,Prioritization,Prioritization meetings,"Director, Capital Planning",2025-11-05,2025-11-10,2025-11-25,1.0
+FY2026-27,5.3,Prioritization,COO endorsement,"Director, Capital Planning",2025-11-17,2025-11-18,2025-11-18,1.0
+FY2026-27,6,Submission,Foundation booklets,Capital Planning Lead,2025-11-10,2025-11-28,2025-11-28,1.0
+FY2026-27,6.1,Submission,Province budget package,Capital Planning Lead,2025-11-10,2025-11-28,2025-11-28,1.0
+FY2026-27,6.2,Submission,Final submission,"Director, Capital Planning",2025-12-01,2025-12-05,2025-12-05,1.0
+FY2026-27,7,Closing,Lessons learned and season report,Capital Planning Lead,2025-12-08,2025-12-19,2025-12-23,0.47

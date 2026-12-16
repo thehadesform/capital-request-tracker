@@ -1,0 +1,31 @@
+/// Departments and the program they belong to.
+table Departments
+	lineageTag: 83c128c5-7721-5a18-a940-d060cdbac109
+
+	column Department
+		dataType: string
+		lineageTag: 393ac218-5f9c-5a8e-badc-f2e08d69641e
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = Automatic
+
+	column Program
+		dataType: string
+		lineageTag: 91f595e8-1370-56f0-8bac-8a96369599b2
+		summarizeBy: none
+		sourceColumn: Program
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Departments = m
+		mode: import
+		source =
+				let
+				    Source = fnGetTable("departments"),
+				    Renamed = Table.RenameColumns(Source, {{"department", "Department"}, {"program", "Program"}}, MissingField.Ignore),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Department", type text}, {"Program", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
